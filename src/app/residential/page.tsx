@@ -343,7 +343,7 @@ export default function ResidentialPage() {
                 <Link href="/assessment">Diskusikan Rencana Rumah Anda</Link>
               </Button>
               <Button size="lg" variant="secondary" className="w-full sm:w-auto">
-                <Link href="https://wa.me/6281112345678" target="_blank" className="flex items-center gap-2">
+                <Link href="https://wa.me/6285128071580" target="_blank" className="flex items-center gap-2">
                   <MessageCircle className="w-4 h-4" /> Hubungi Kami via WhatsApp
                 </Link>
               </Button>

@@ -10,7 +10,7 @@ import { Container } from "@/components/ui/container";
  */
 export function LandingHeader() {
   return (
-    <header className="border-b border-[#E8DED0] bg-[#ECE8E1]">
+    <header className="border-b border-border bg-bg">
       <Container className="flex h-16 items-center justify-between">
         <Link href="/" aria-label="ARKAVENA">
           <Image
@@ -26,3 +26,5 @@ export function LandingHeader() {
     </header>
   );
 }
+
+

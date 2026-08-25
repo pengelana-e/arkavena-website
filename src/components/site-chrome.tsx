@@ -38,3 +38,4 @@ export function SiteWhatsAppButton() {
   if (pathname?.startsWith("/lp/")) return null;
   return <WhatsAppFloatingButton />;
 }
+

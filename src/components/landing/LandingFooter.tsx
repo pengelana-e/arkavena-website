@@ -9,8 +9,8 @@ export function LandingFooter() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-[#E8DED0] bg-[#ECE8E1] py-8">
-      <Container className="flex flex-col items-center gap-3 text-center text-xs text-[#68757D] sm:flex-row sm:justify-between">
+    <footer className="border-t border-border bg-bg py-8">
+      <Container className="flex flex-col items-center gap-3 text-center text-xs text-text-secondary sm:flex-row sm:justify-between">
         <p>&copy; {currentYear} ARKAVENA. Seluruh hak cipta dilindungi.</p>
         <nav className="flex gap-4">
           <a href="/kebijakan-privasi">Kebijakan Privasi</a>
@@ -20,3 +20,5 @@ export function LandingFooter() {
     </footer>
   );
 }
+
+

@@ -20,10 +20,10 @@ export function CostTable({ caption, dataAsOf, rows }: CostTableProps) {
 
   return (
     <figure className="my-8">
-      <div className="overflow-x-auto rounded-lg border border-[#E8DED0] bg-white">
+      <div className="overflow-x-auto rounded-lg border border-border bg-white">
         <table className="w-full min-w-[560px] border-collapse text-left text-sm">
           <caption className="sr-only">{caption}</caption>
-          <thead className="bg-[#1C2D38] text-white">
+          <thead className="bg-inverse text-white">
             <tr>
               <th scope="col" className="px-4 py-3 font-semibold">Item</th>
               <th scope="col" className="px-4 py-3 font-semibold">Satuan</th>
@@ -34,27 +34,29 @@ export function CostTable({ caption, dataAsOf, rows }: CostTableProps) {
           </thead>
           <tbody>
             {rows.map((row) => (
-              <tr key={row.item} className="border-t border-[#E8DED0] text-[#26333C]">
-                <th scope="row" className="px-4 py-3 font-medium text-[#0E1B26]">
+              <tr key={row.item} className="border-t border-border text-text-secondary">
+                <th scope="row" className="px-4 py-3 font-medium text-text">
                   {row.item}
                 </th>
                 <td className="px-4 py-3">{row.unit ?? "—"}</td>
-                <td className="px-4 py-3 font-[family-name:var(--font-ibm-plex-mono)]">
+                <td className="px-4 py-3 font-mono">
                   {row.low ?? "—"}
                 </td>
-                <td className="px-4 py-3 font-[family-name:var(--font-ibm-plex-mono)]">
+                <td className="px-4 py-3 font-mono">
                   {row.high ?? "—"}
                 </td>
-                <td className="px-4 py-3 text-[#68757D]">{row.note ?? "—"}</td>
+                <td className="px-4 py-3 text-text-secondary">{row.note ?? "—"}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <figcaption className="mt-2 text-sm text-[#68757D]">
+      <figcaption className="mt-2 text-sm text-text-secondary">
         {caption} · Data per {dataAsOf}. Angka bersifat indikatif dan perlu
         diverifikasi ulang untuk setiap proyek.
       </figcaption>
     </figure>
   );
 }
+
+

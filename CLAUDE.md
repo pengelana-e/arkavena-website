@@ -13,7 +13,10 @@
 9. Do not manually edit generated files.
 10. Run content validation, link validation, tests, typecheck, and production build before reporting completion.
 11. Provide a Vercel Preview URL and page list for every batch.
-12. Never push directly to `main`.
+12. Do not push to `main` on your own initiative. **Exception (owner decision,
+    6 Agustus 2026):** when the owner explicitly asks for a push or a deploy in
+    that session, commit and push directly — the owner takes over review. Still
+    run rule 10's checks first, and still say what was pushed.
 13. Any published slug change requires a redirect.
 14. Any external factual claim requires a source or owner verification.
 15. Ads landing pages must remain `noindex` and outside the sitemap.

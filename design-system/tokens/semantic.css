@@ -1,0 +1,116 @@
+:root{
+/* ================= PALETTE CONTRACT =================
+   Speak in these names. The --navy/--gold/--bone/--stone scales in colors.css
+   are raw material; nothing outside this file should reference them directly. */
+
+/* Brand */
+--primary:var(--navy-800);
+--primary-strong:var(--navy-900);
+--primary-deep:var(--navy-950);
+--secondary:var(--bone-200);
+--accent:var(--gold-500);
+--accent-strong:var(--gold-600);
+--accent-deep:var(--gold-700);
+--accent-soft:var(--gold-100);
+
+/* Grounds & surfaces */
+--bg:var(--bone-100);
+--bg-alt:var(--bone-200);
+--bg-inverse:var(--navy-900);
+--bg-inverse-deep:var(--navy-950);
+--surface:#FFFFFF;
+--surface-alt:var(--bone-050);
+--surface-sunken:var(--bone-200);
+--surface-inverse:var(--navy-850);
+
+/* Text */
+--text:var(--navy-900);
+--text-secondary:var(--stone-700);
+--text-muted:var(--stone-600);
+--text-accent:var(--gold-700);
+--text-inverse:var(--bone-050);
+--text-inverse-secondary:var(--navy-300);
+--text-inverse-muted:var(--navy-400);
+--text-on-accent:var(--navy-900);
+
+/* Lines */
+--border:var(--bone-300);
+--border-strong:var(--bone-400);
+--border-heavy:var(--navy-800);
+--border-inverse:rgb(255 255 255 / 0.11);
+--border-inverse-strong:rgb(255 255 255 / 0.20);
+--seam:var(--gold-500); /* hairline at a dark/light section boundary */
+
+/* Drafting overlay — quieter than before; two sections per page maximum */
+--grid-ink:rgb(22 35 59 / 0.04);
+--grid-ink-inverse:rgb(255 255 255 / 0.035);
+
+/* Image treatment */
+--scrim-strong:linear-gradient(to right,rgb(14 22 38 / 0.94) 0%,rgb(14 22 38 / 0.80) 44%,rgb(14 22 38 / 0.34) 100%); /* @kind other */
+--scrim-soft:linear-gradient(to top,rgb(14 22 38 / 0.86) 0%,rgb(14 22 38 / 0.28) 62%,rgb(14 22 38 / 0.10) 100%); /* @kind other */
+
+/* ---- Interactive states, one set per button variant ---- */
+--btn-primary-bg:var(--gold-500);
+--btn-primary-bg-hover:var(--gold-600);
+--btn-primary-bg-active:var(--gold-700);
+--btn-primary-fg:var(--navy-900);
+--btn-primary-fg-active:var(--bone-050);
+
+--btn-secondary-bg:transparent;
+--btn-secondary-bg-hover:rgb(22 35 59 / 0.045);
+--btn-secondary-bg-active:rgb(22 35 59 / 0.085);
+--btn-secondary-border:var(--bone-400);
+--btn-secondary-border-hover:var(--navy-800);
+--btn-secondary-fg:var(--navy-900);
+
+--btn-tertiary-fg:var(--navy-900);
+--btn-tertiary-fg-hover:var(--gold-700);
+
+--btn-inverse-bg:transparent;
+--btn-inverse-bg-hover:rgb(255 255 255 / 0.07);
+--btn-inverse-bg-active:rgb(255 255 255 / 0.12);
+--btn-inverse-border:rgb(255 255 255 / 0.22);
+--btn-inverse-border-hover:rgb(255 255 255 / 0.42);
+--btn-inverse-fg:var(--bone-050);
+
+--state-disabled-opacity:0.38; /* @kind other */
+--focus-ring:var(--navy-700);
+--focus-ring-inverse:var(--gold-400);
+
+/* Aliases kept so existing components keep compiling */
+--surface-page:var(--bg);
+--surface-raised:var(--surface-alt);
+--surface-card:var(--surface);
+--surface-accent-soft:var(--accent-soft);
+--text-primary:var(--text);
+--text-on-inverse:var(--text-inverse);
+--text-on-inverse-secondary:var(--text-inverse-secondary);
+--border-subtle:var(--border);
+--border-default:var(--border-strong);
+--action-primary:var(--btn-primary-bg);
+--action-primary-hover:var(--btn-primary-bg-hover);
+--action-primary-active:var(--btn-primary-bg-active);
+--action-secondary-border:var(--btn-secondary-border-hover);
+}
+
+[data-theme="inverse"]{
+--bg:var(--navy-900);
+--bg-alt:var(--navy-950);
+--surface:var(--navy-850);
+--surface-alt:var(--navy-850);
+--surface-sunken:var(--navy-950);
+--text:var(--bone-050);
+--text-secondary:var(--navy-300);
+--text-muted:var(--navy-400);
+--text-accent:var(--gold-400);
+--border:rgb(255 255 255 / 0.11);
+--border-strong:rgb(255 255 255 / 0.20);
+--border-heavy:rgb(255 255 255 / 0.34);
+--focus-ring:var(--gold-400);
+
+--surface-page:var(--bg);
+--surface-card:var(--surface);
+--text-primary:var(--text);
+--border-subtle:var(--border);
+--border-default:var(--border-strong);
+}

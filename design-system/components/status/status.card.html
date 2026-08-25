@@ -1,0 +1,17 @@
+<!-- @dsCard group="Components" viewport="700x250" name="Status" subtitle="Status tags in every state, and semantic callouts" -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css"><style>html,body{margin:0}body{background:var(--surface-page);padding:20px 22px;font-family:var(--font-body)}#r{display:flex;flex-direction:column;gap:16px}.cap{font-family:var(--font-mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script></head><body><div id="r"></div>
+<script type="text/babel">
+const NS=window.ARKAVENADesignSystem_fbc301;
+
+const {StatusTag,Callout}=NS;
+function Demo(){return <>
+<div className="row"><StatusTag status="ok">Sesuai rencana</StatusTag><StatusTag status="hold">Menunggu approval</StatusTag><StatusTag status="risk">Perlu keputusan</StatusTag><StatusTag status="info">Terdokumentasi</StatusTag><StatusTag>Belum dimulai</StatusTag></div>
+<Callout status="risk" title="Perlu keputusan Anda">Perubahan material lantai lantai 2 menunggu persetujuan sejak 19 Agu 2026.</Callout>
+<Callout status="ok" title="Tahap struktur selesai">Pemeriksaan mutu beton kolom lantai 2 telah lulus dan terdokumentasi.</Callout>
+</>}
+ReactDOM.createRoot(document.getElementById('r')).render(<Demo/>);
+</script></body></html>

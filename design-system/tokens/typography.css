@@ -1,0 +1,55 @@
+:root{
+--font-display:"Space Grotesk","Helvetica Neue",Arial,sans-serif;
+--font-body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+--font-mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;
+
+/* ---- Fluid editorial scale.
+   Every display step is clamp(mobile, fluid, desktop) so nothing is cramped at 390px
+   and nothing is oversized at 1440px. Body steps stay fixed for reading stability. ---- */
+--step-hero:clamp(34px,2.2rem + 2.6vw,64px); /* @kind other */
+--step-h1:clamp(30px,1.9rem + 2.1vw,52px); /* @kind other */
+--step-h2:clamp(25px,1.5rem + 1.4vw,38px); /* @kind other */
+--step-h3:clamp(21px,1.25rem + 0.7vw,28px); /* @kind other */
+--step-h4:clamp(18px,1.05rem + 0.4vw,22px); /* @kind other */
+--step-lede:clamp(18px,1.05rem + 0.35vw,21px); /* @kind other */
+
+--text-3xs:11px;
+--text-2xs:12px;
+--text-xs:13px;
+--text-sm:15px;
+--text-base:16px;
+--text-lg:18px;
+--text-xl:21px;
+--text-2xl:26px;
+--text-3xl:32px;
+--text-4xl:42px;
+--text-5xl:52px;
+
+--leading-hero:1.08;
+--leading-tight:1.14;
+--leading-snug:1.28;
+--leading-normal:1.45;
+--leading-relaxed:1.62;
+
+--tracking-hero:-0.028em;
+--tracking-tight:-0.02em;
+--tracking-snug:-0.011em;
+--tracking-normal:0;
+--tracking-wide:0.06em;
+--tracking-label:0.15em;
+--tracking-meta:0.05em;
+
+/* Weight policy: 500 and 600 do the work. 700 is reserved for the hero and
+   large figures only — uniform boldness is what makes a page read as a template. */
+--weight-regular:400;
+--weight-medium:500;
+--weight-semibold:600;
+--weight-bold:700;
+
+/* Measure caps — hierarchy comes from line length as much as from size */
+--measure-hero:17ch;
+--measure-title:22ch;
+--measure-lede:52ch;
+--measure-body:66ch;
+--measure-card:40ch;
+}

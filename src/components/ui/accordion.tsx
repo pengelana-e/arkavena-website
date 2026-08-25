@@ -28,18 +28,18 @@ export function Accordion({ items, className }: AccordionProps) {
           <div key={item.id} className="py-4">
             <button
               type="button"
-              className="flex w-full items-center justify-between text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B88A4A] rounded-sm"
+              className="flex w-full items-center justify-between text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm"
               onClick={() => toggle(item.id)}
               aria-expanded={isOpen}
               aria-controls={`accordion-content-${item.id}`}
               id={`accordion-header-${item.id}`}
             >
-              <span className="font-[family-name:var(--font-space-grotesk)] text-lg font-semibold text-[#0E1B26]">
+              <span className="font-display text-lg font-semibold text-text">
                 {item.title}
               </span>
               <ChevronDown
                 className={cn(
-                  'h-5 w-5 text-[#68757D] transition-transform duration-200',
+                  'h-5 w-5 text-text-secondary transition-transform duration-200',
                   isOpen && 'rotate-180 transform'
                 )}
               />
@@ -53,7 +53,7 @@ export function Accordion({ items, className }: AccordionProps) {
                 isOpen ? 'grid-rows-[1fr] mt-4 opacity-100' : 'grid-rows-[0fr] opacity-0'
               )}
             >
-              <div className="overflow-hidden text-[#68757D]">
+              <div className="overflow-hidden text-text-secondary">
                 {item.content}
               </div>
             </div>
@@ -63,3 +63,5 @@ export function Accordion({ items, className }: AccordionProps) {
     </div>
   );
 }
+
+

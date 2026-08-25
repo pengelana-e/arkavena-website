@@ -5,7 +5,7 @@ import { CheckCircle2, AlertCircle, Clock, ShieldCheck, CreditCard } from 'lucid
 export function HeroPanel() {
 
   return (
-    <div className="w-full max-w-md rounded-xl bg-[#1C2D38]/80 backdrop-blur-md border border-white/10 p-6 shadow-2xl relative overflow-hidden group">
+    <div className="w-full max-w-md rounded-xl bg-inverse/80 backdrop-blur-md border border-white/10 p-6 shadow-2xl relative overflow-hidden group">
       <div className="absolute top-0 right-0 p-4 opacity-10">
         <div className="w-24 h-24 rounded-full border border-white/20 -mt-10 -mr-10"></div>
         <div className="w-16 h-16 rounded-full border border-white/20 absolute top-4 right-4"></div>
@@ -13,7 +13,7 @@ export function HeroPanel() {
       
       <div className="mb-6 flex justify-between items-center">
         <div>
-          <h3 className="text-white font-[family-name:var(--font-space-grotesk)] font-semibold text-lg">Panel Kendali Proyek</h3>
+          <h3 className="text-white font-display font-semibold text-lg">Panel Kendali Proyek</h3>
           <p className="text-slate-400 text-xs">Simulasi ProjectView</p>
         </div>
         <div className="h-2 w-2 rounded-full bg-green-500 animate-pulse"></div>
@@ -21,7 +21,7 @@ export function HeroPanel() {
 
       <div className="space-y-4">
         {/* Scope Status */}
-        <div className="flex items-center gap-4 bg-[#0E1B26]/50 p-3 rounded-lg border border-white/5">
+        <div className="flex items-center gap-4 bg-inverse/50 p-3 rounded-lg border border-white/5">
           <div className="p-2 bg-blue-500/10 rounded-md text-blue-400">
             <CheckCircle2 size={20} />
           </div>
@@ -33,7 +33,7 @@ export function HeroPanel() {
         </div>
 
         {/* Progress */}
-        <div className="flex items-center gap-4 bg-[#0E1B26]/50 p-3 rounded-lg border border-white/5">
+        <div className="flex items-center gap-4 bg-inverse/50 p-3 rounded-lg border border-white/5">
           <div className="p-2 bg-emerald-500/10 rounded-md text-emerald-400">
             <Clock size={20} />
           </div>
@@ -47,7 +47,7 @@ export function HeroPanel() {
         </div>
 
         {/* Quality Hold Point */}
-        <div className="flex items-center gap-4 bg-[#0E1B26]/50 p-3 rounded-lg border border-white/5">
+        <div className="flex items-center gap-4 bg-inverse/50 p-3 rounded-lg border border-white/5">
           <div className="p-2 bg-amber-500/10 rounded-md text-amber-400">
             <ShieldCheck size={20} />
           </div>
@@ -59,7 +59,7 @@ export function HeroPanel() {
         </div>
 
         {/* Decisions */}
-        <div className="flex items-center gap-4 bg-[#0E1B26]/50 p-3 rounded-lg border border-white/5">
+        <div className="flex items-center gap-4 bg-inverse/50 p-3 rounded-lg border border-white/5">
           <div className="p-2 bg-purple-500/10 rounded-md text-purple-400">
             <AlertCircle size={20} />
           </div>
@@ -71,7 +71,7 @@ export function HeroPanel() {
         </div>
         
         {/* Payment */}
-        <div className="flex items-center gap-4 bg-[#0E1B26]/50 p-3 rounded-lg border border-white/5">
+        <div className="flex items-center gap-4 bg-inverse/50 p-3 rounded-lg border border-white/5">
           <div className="p-2 bg-bronze/10 rounded-md text-bronze">
             <CreditCard size={20} />
           </div>
@@ -85,3 +85,5 @@ export function HeroPanel() {
     </div>
   );
 }
+
+

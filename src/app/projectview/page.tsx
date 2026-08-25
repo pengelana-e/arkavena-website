@@ -72,12 +72,12 @@ export default function ProjectViewPage() {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-[#ECE8E1]/10 border border-white/10">
               {[
-                { title: "Progress Mingguan", desc: "Persentase penyelesaian pekerjaan.", icon: CalendarDays },
-                { title: "Dokumentasi Lapangan", desc: "Foto kondisi terbaru.", icon: ImageIcon },
-                { title: "Timeline", desc: "Tahapan yang sudah selesai. Tahapan berikutnya.", icon: GitMerge },
-                { title: "Catatan Lapangan", desc: "Informasi penting dari tim proyek.", icon: FileText },
-                { title: "Perubahan Pekerjaan", desc: "Semua perubahan tercatat secara jelas.", icon: Settings2 },
-                { title: "Approval", desc: "Riwayat keputusan yang telah disetujui.", icon: FileSignature }
+                { title: "Status Proyek", desc: "Kondisi proyek hari ini dalam satu kalimat yang jelas \u2014 bukan angka yang perlu Anda tafsirkan sendiri.", icon: CalendarDays },
+                { title: "Dokumentasi Lapangan", desc: "Foto kondisi terbaru dari lokasi, dengan tanggalnya.", icon: ImageIcon },
+                { title: "Tahapan Pekerjaan", desc: "Tahap yang sudah selesai dan tahap berikutnya, dengan nama pekerjaannya.", icon: GitMerge },
+                { title: "Catatan Lapangan", desc: "Informasi penting dari tim proyek, ditulis dengan bahasa yang bisa dipahami.", icon: FileText },
+                { title: "Persetujuan Perubahan", desc: "Setiap perubahan beserta dampak biaya dan waktunya \u2014 menunggu keputusan Anda sebelum dikerjakan.", icon: Settings2 },
+                { title: "Status Termin", desc: "Termin yang sudah dibayar, termin berikutnya, dan apa yang memicunya.", icon: FileSignature }
               ].map((item, idx) => (
                 <div key={idx} className="bg-[#14171B] p-8 lg:p-10 hover:bg-[#14171B] transition-colors">
                   <div className="w-12 h-12 bg-[#14171B] border border-white/10 rounded-xl flex items-center justify-center mb-8 text-[#3F4954]">

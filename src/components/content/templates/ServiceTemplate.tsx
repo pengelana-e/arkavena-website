@@ -52,15 +52,15 @@ export function ServiceTemplate({
 
       {item.service.deliverables.length > 0 && (
         <section className="my-8">
-          <h2 className="mb-4 font-[family-name:var(--font-space-grotesk)] text-2xl font-bold text-[#0E1B26]">
+          <h2 className="mb-4 font-display text-2xl font-bold text-text">
             Yang Anda terima
           </h2>
           <ul className="space-y-3">
             {item.service.deliverables.map((deliverable) => (
-              <li key={deliverable} className="flex gap-3 text-[#26333C]">
+              <li key={deliverable} className="flex gap-3 text-text-secondary">
                 <span
                   aria-hidden="true"
-                  className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#B88A4A]"
+                  className="mt-2 h-1.5 w-1.5 shrink-0 rounded-tag bg-accent"
                 />
                 <span className="leading-relaxed">{deliverable}</span>
               </li>
@@ -78,3 +78,4 @@ export function ServiceTemplate({
     </ContentLayout>
   );
 }
+

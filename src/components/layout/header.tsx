@@ -50,7 +50,7 @@ export function Header() {
       <header
         className={cn(
           'fixed top-0 left-0 right-0 z-40 transition-all duration-300 ease-in-out',
-          showSolidHeader ? 'bg-[#14171B] py-2.5 shadow-sm border-b border-[#C9C3B8]/20' : 'bg-transparent py-4'
+          showSolidHeader ? 'bg-[#14171B] py-2.5 shadow-sm border-b border-border/20' : 'bg-transparent py-4'
         )}
       >
         <Container className="flex items-center justify-between">
@@ -76,7 +76,7 @@ export function Header() {
                     href={item.href}
                     className={cn(
                       'text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2A63C] rounded-sm whitespace-nowrap',
-                      isActive ? 'text-white font-bold' : 'text-[#3F4954] hover:text-white font-medium'
+                      isActive ? 'text-white font-bold' : 'text-text-secondary hover:text-white font-medium'
                     )}
                   >
                     {item.label}
@@ -112,3 +112,4 @@ export function Header() {
     </>
   );
 }
+

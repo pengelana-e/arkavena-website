@@ -18,18 +18,18 @@ export const Checkbox = React.forwardRef<HTMLInputElement, CheckboxProps>(
             id={checkboxId}
             ref={ref}
             className={cn(
-              'h-4 w-4 rounded border-[#E8DED0] text-[#B88A4A] focus:ring-[#B88A4A] cursor-pointer',
+              'h-4 w-4 rounded border-border text-accent focus:ring-accent cursor-pointer',
               className
             )}
             {...props}
           />
         </div>
         <div className="flex flex-col">
-          <label htmlFor={checkboxId} className="text-sm font-medium text-[#0E1B26] cursor-pointer">
+          <label htmlFor={checkboxId} className="text-sm font-medium text-text cursor-pointer">
             {label}
           </label>
           {description && (
-            <p className="text-sm text-[#68757D]">{description}</p>
+            <p className="text-sm text-text-secondary">{description}</p>
           )}
         </div>
       </div>
@@ -37,3 +37,5 @@ export const Checkbox = React.forwardRef<HTMLInputElement, CheckboxProps>(
   }
 );
 Checkbox.displayName = 'Checkbox';
+
+

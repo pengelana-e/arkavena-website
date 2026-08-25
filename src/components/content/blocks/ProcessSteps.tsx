@@ -17,23 +17,23 @@ export function ProcessSteps({ title, steps }: ProcessStepsProps) {
   return (
     <section className="my-8">
       {title && (
-        <h3 className="mb-5 font-[family-name:var(--font-space-grotesk)] text-xl font-bold text-[#0E1B26]">
+        <h3 className="mb-5 font-display text-xl font-bold text-text">
           {title}
         </h3>
       )}
-      <ol className="space-y-5 border-l border-[#E8DED0] pl-6">
+      <ol className="space-y-5 border-l border-border pl-6">
         {steps.map((step, index) => (
           <li key={step.title} className="relative">
             <span
               aria-hidden="true"
-              className="absolute -left-[33px] flex h-6 w-6 items-center justify-center rounded-full bg-[#B88A4A] text-xs font-bold text-white"
+              className="absolute -left-[33px] flex h-6 w-6 items-center justify-center rounded-full bg-accent text-xs font-bold text-white"
             >
               {index + 1}
             </span>
-            <h4 className="font-semibold text-[#0E1B26]">{step.title}</h4>
-            <p className="mt-1 leading-relaxed text-[#26333C]">{step.description}</p>
+            <h4 className="font-semibold text-text">{step.title}</h4>
+            <p className="mt-1 leading-relaxed text-text-secondary">{step.description}</p>
             {step.output && (
-              <p className="mt-1 text-sm text-[#68757D]">
+              <p className="mt-1 text-sm text-text-secondary">
                 <span className="font-semibold">Keluaran:</span> {step.output}
               </p>
             )}
@@ -43,3 +43,5 @@ export function ProcessSteps({ title, steps }: ProcessStepsProps) {
     </section>
   );
 }
+
+

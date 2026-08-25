@@ -1,0 +1,19 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Core" subtitle="Button variants and sizes, mono labels, icon tiles, section heading" -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css"><style>html,body{margin:0}body{background:var(--surface-page);padding:20px 22px;font-family:var(--font-body)}#r{display:flex;flex-direction:column;gap:16px}.cap{font-family:var(--font-mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script></head><body><div id="r"></div>
+<script type="text/babel">
+const NS=window.ARKAVENADesignSystem_fbc301;
+
+const {Button,Label,IconTile,Icon,SectionHeading}=NS;
+function Demo(){return <>
+<div className="row"><Button variant="primary">Diskusikan proyek Anda</Button><Button variant="secondary">Lihat cara kami bekerja</Button><Button variant="ghost" iconRight={<Icon name="arrow-right" size={17}/>}>Pelajari metode</Button><Button variant="primary" disabled>Disabled</Button></div>
+<div className="row"><Button size="sm" variant="primary">Small</Button><Button size="md" variant="primary">Medium</Button><Button size="lg" variant="primary">Large</Button><Button variant="secondary" size="sm" iconLeft={<Icon name="download" size={16}/>}>Unduh laporan</Button></div>
+<div className="row" style={{background:'var(--navy-900)',padding:'14px 16px',gap:12}}><Button variant="inverse">Hubungi via WhatsApp</Button><Button variant="primary" size="sm">Konsultasikan proyek</Button></div>
+<div className="row" style={{gap:26}}><Label>CONSTRUCTION &bull; RENOVATION</Label><Label tone="muted">STEP 04</Label><IconTile name="target"/><IconTile name="activity" tone="neutral"/></div>
+<SectionHeading label="METODE" title="Cara kami menjaga proyek tetap dalam kendali" style={{maxWidth:'34ch'}}/>
+</>}
+ReactDOM.createRoot(document.getElementById('r')).render(<Demo/>);
+</script></body></html>

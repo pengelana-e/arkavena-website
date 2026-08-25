@@ -31,7 +31,7 @@ export function RelatedContent({
 
   return (
     <nav aria-label={title} className="my-10">
-      <h2 className="mb-4 font-[family-name:var(--font-space-grotesk)] text-xl font-bold text-[#0E1B26]">
+      <h2 className="mb-4 font-display text-xl font-bold text-text">
         {title}
       </h2>
       <ul className="grid gap-4 sm:grid-cols-2">
@@ -39,15 +39,15 @@ export function RelatedContent({
           <li key={item.id}>
             <Link
               href={item.route}
-              className="block h-full rounded-lg border border-[#E8DED0] bg-white p-5 transition-colors hover:border-[#B88A4A]/40"
+              className="block h-full rounded-lg border border-border bg-white p-5 transition-colors hover:border-accent/40"
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-[#B88A4A]">
+              <span className="text-xs font-bold uppercase tracking-wider text-accent">
                 {collectionForType(item.type).label}
               </span>
-              <span className="mt-1 block font-semibold text-[#0E1B26]">
+              <span className="mt-1 block font-semibold text-text">
                 {item.title}
               </span>
-              <span className="mt-2 block text-sm leading-relaxed text-[#68757D]">
+              <span className="mt-2 block text-sm leading-relaxed text-text-secondary">
                 {item.excerpt}
               </span>
             </Link>
@@ -57,3 +57,5 @@ export function RelatedContent({
     </nav>
   );
 }
+
+

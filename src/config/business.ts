@@ -40,14 +40,10 @@ export interface BusinessFacts {
 export const businessFacts: BusinessFacts = {
   legalName: null,
   name: "ARKAVENA",
-  address: {
-    streetAddress: "Rungkut Asri Utara RL II, Kec. Rungkut",
-    addressLocality: "Surabaya",
-    addressRegion: "Jawa Timur",
-    // Not provided by the owner yet — never guessed.
-    postalCode: null,
-    addressCountry: "ID",
-  },
+  // Alamat kantor resmi belum ditetapkan (keputusan owner, 6 Agustus 2026 —
+  // sementara masih menumpang). Dibiarkan null agar tidak ada alamat keliru
+  // yang masuk JSON-LD dan terindeks Google. Isi hanya setelah kantor tetap.
+  address: null,
   telephone: "+6285128071580",
   email: "admin@arkavena.com",
   // Not provided yet — owner will supply lat/long from Google Maps in a

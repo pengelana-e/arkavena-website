@@ -64,3 +64,4 @@ export function PageTemplate({
     </ContentLayout>
   );
 }
+

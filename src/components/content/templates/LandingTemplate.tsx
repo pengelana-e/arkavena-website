@@ -31,13 +31,13 @@ export function LandingTemplate({
         <DraftBadge item={item} />
 
         <header className="mb-10">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#B88A4A]">
+          <p className="text-xs font-bold uppercase tracking-wider text-accent">
             {item.hero.eyebrow}
           </p>
-          <h1 className="mt-3 font-[family-name:var(--font-space-grotesk)] text-3xl font-bold tracking-tight text-[#0E1B26] sm:text-4xl">
+          <h1 className="mt-3 font-display text-3xl font-bold tracking-tight text-text sm:text-4xl">
             {item.hero.heading}
           </h1>
-          <p className="mt-4 text-lg leading-relaxed text-[#68757D]">
+          <p className="mt-4 text-lg leading-relaxed text-text-secondary">
             {item.hero.summary}
           </p>
           <div className="mt-6">
@@ -56,7 +56,7 @@ export function LandingTemplate({
         <FAQList items={item.faq} />
 
         <section className="my-10">
-          <h2 className="mb-4 font-[family-name:var(--font-space-grotesk)] text-2xl font-bold text-[#0E1B26]">
+          <h2 className="mb-4 font-display text-2xl font-bold text-text">
             {item.conversion.primaryCta.label}
           </h2>
           <LandingLeadForm
@@ -70,3 +70,5 @@ export function LandingTemplate({
     </Container>
   );
 }
+
+

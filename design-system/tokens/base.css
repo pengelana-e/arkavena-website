@@ -1,0 +1,32 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:var(--text-base);line-height:var(--leading-relaxed);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,h5{font-family:var(--font-display);margin:0;text-wrap:balance;color:var(--text)}
+h1{font-size:var(--step-h1);font-weight:var(--weight-semibold);line-height:var(--leading-tight);letter-spacing:var(--tracking-tight);max-width:var(--measure-title)}
+h2{font-size:var(--step-h2);font-weight:var(--weight-semibold);line-height:var(--leading-tight);letter-spacing:var(--tracking-tight);max-width:var(--measure-title)}
+h3{font-size:var(--step-h3);font-weight:var(--weight-semibold);line-height:var(--leading-snug);letter-spacing:var(--tracking-snug)}
+h4{font-size:var(--step-h4);font-weight:var(--weight-medium);line-height:var(--leading-snug);letter-spacing:var(--tracking-snug)}
+p{margin:0;text-wrap:pretty;max-width:var(--measure-body)}
+a{color:var(--text-accent);text-decoration:none;border-bottom:1px solid transparent;transition:color var(--dur-fast) var(--ease-standard),border-color var(--dur-fast) var(--ease-standard)}
+a:hover{color:var(--accent-strong);border-bottom-color:currentColor}
+[data-theme="inverse"] a:hover{color:var(--gold-300)}
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
+img{max-width:100%;display:block}
+
+/* ---- Brand utilities ---- */
+.arka-label{font-family:var(--font-mono);font-size:var(--text-3xs);font-weight:var(--weight-medium);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--text-accent)}
+.arka-meta{font-family:var(--font-mono);font-size:var(--text-2xs);letter-spacing:var(--tracking-meta);color:var(--text-muted)}
+.arka-lede{font-size:var(--step-lede);line-height:var(--leading-normal);color:var(--text-secondary);max-width:var(--measure-lede)}
+.arka-grid{background-image:linear-gradient(to right,var(--grid-ink) 1px,transparent 1px),linear-gradient(to bottom,var(--grid-ink) 1px,transparent 1px);background-size:var(--grid-line) var(--grid-line)}
+[data-theme="inverse"] .arka-grid{background-image:linear-gradient(to right,var(--grid-ink-inverse) 1px,transparent 1px),linear-gradient(to bottom,var(--grid-ink-inverse) 1px,transparent 1px)}
+.arka-rule{height:1px;background:var(--border);border:0;margin:0}
+.arka-container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter-page)}
+
+/* ---- Mobile: CTAs go full width, never a shrunken desktop button ---- */
+@media (max-width:600px){
+  .arka-cta-row{display:flex;flex-direction:column;gap:var(--space-4)}
+  .arka-cta-row>*{width:100%}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:0.01ms !important;transition-duration:0.01ms !important}
+}

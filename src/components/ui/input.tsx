@@ -16,7 +16,7 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
         {label && (
           <label
             htmlFor={inputId}
-            className="mb-2 block text-sm font-medium text-[#0E1B26]"
+            className="mb-2 block text-sm font-medium text-text"
           >
             {label}
           </label>
@@ -25,19 +25,21 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
           type={type}
           id={inputId}
           className={cn(
-            'flex h-11 w-full rounded-md border border-[#E8DED0] bg-white px-3 py-2 text-sm text-[#0E1B26] placeholder:text-[#68757D] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B88A4A] disabled:cursor-not-allowed disabled:opacity-50 transition-colors',
-            error && 'border-[#A33C3C] focus-visible:ring-[#A33C3C]',
+            'flex h-11 w-full rounded-md border border-border bg-white px-3 py-2 text-sm text-text placeholder:text-text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent disabled:cursor-not-allowed disabled:opacity-50 transition-colors',
+            error && 'border-[var(--signal-risk)] focus-visible:ring-[#A33C3C]',
             className
           )}
           ref={ref}
           {...props}
         />
-        {error && <p className="mt-1 text-sm text-[#A33C3C]">{error}</p>}
+        {error && <p className="mt-1 text-sm text-[var(--signal-risk)]">{error}</p>}
         {helperText && !error && (
-          <p className="mt-1 text-sm text-[#68757D]">{helperText}</p>
+          <p className="mt-1 text-sm text-text-secondary">{helperText}</p>
         )}
       </div>
     );
   }
 );
 Input.displayName = 'Input';
+
+

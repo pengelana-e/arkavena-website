@@ -45,7 +45,7 @@ function MdxLink({ href = "", children, ...props }: AnchorProps) {
     return (
       <Link
         href={href}
-        className="font-medium text-[#0E1B26] underline underline-offset-2 hover:text-[#B88A4A]"
+        className="font-medium text-text underline underline-offset-2 hover:text-accent"
       >
         {children}
       </Link>
@@ -57,7 +57,7 @@ function MdxLink({ href = "", children, ...props }: AnchorProps) {
       href={href}
       rel="nofollow noopener noreferrer"
       target="_blank"
-      className="font-medium text-[#0E1B26] underline underline-offset-2 hover:text-[#B88A4A]"
+      className="font-medium text-text underline underline-offset-2 hover:text-accent"
       {...props}
     >
       {children}
@@ -69,56 +69,56 @@ function MdxLink({ href = "", children, ...props }: AnchorProps) {
 const typography: MDXComponents = {
   h1: (props) => (
     <h1
-      className="mt-10 mb-4 font-[family-name:var(--font-space-grotesk)] text-3xl font-bold text-[#0E1B26]"
+      className="mt-10 mb-4 font-display text-3xl font-bold text-text"
       {...props}
     />
   ),
   h2: (props) => (
     <h2
-      className="mt-10 mb-3 font-[family-name:var(--font-space-grotesk)] text-2xl font-bold text-[#0E1B26]"
+      className="mt-10 mb-3 font-display text-2xl font-bold text-text"
       {...props}
     />
   ),
   h3: (props) => (
     <h3
-      className="mt-8 mb-2 font-[family-name:var(--font-space-grotesk)] text-xl font-semibold text-[#0E1B26]"
+      className="mt-8 mb-2 font-display text-xl font-semibold text-text"
       {...props}
     />
   ),
   h4: (props) => (
-    <h4 className="mt-6 mb-2 text-lg font-semibold text-[#0E1B26]" {...props} />
+    <h4 className="mt-6 mb-2 text-lg font-semibold text-text" {...props} />
   ),
   p: (props) => (
-    <p className="my-4 leading-relaxed text-[#26333C]" {...props} />
+    <p className="my-4 leading-relaxed text-text-secondary" {...props} />
   ),
   ul: (props) => (
-    <ul className="my-4 list-disc space-y-2 pl-6 text-[#26333C]" {...props} />
+    <ul className="my-4 list-disc space-y-2 pl-6 text-text-secondary" {...props} />
   ),
   ol: (props) => (
-    <ol className="my-4 list-decimal space-y-2 pl-6 text-[#26333C]" {...props} />
+    <ol className="my-4 list-decimal space-y-2 pl-6 text-text-secondary" {...props} />
   ),
   blockquote: (props) => (
     <blockquote
-      className="my-6 border-l-4 border-[#B88A4A] pl-5 italic text-[#26333C]"
+      className="my-6 border-l-4 border-accent pl-5 italic text-text-secondary"
       {...props}
     />
   ),
   code: (props) => (
     <code
-      className="rounded bg-[#ECE8E1] px-1.5 py-0.5 font-[family-name:var(--font-ibm-plex-mono)] text-sm text-[#0E1B26]"
+      className="rounded bg-bg px-1.5 py-0.5 font-mono text-sm text-text"
       {...props}
     />
   ),
   table: (props) => (
-    <div className="my-6 overflow-x-auto rounded-lg border border-[#E8DED0] bg-white">
+    <div className="my-6 overflow-x-auto rounded-lg border border-border bg-white">
       <table className="w-full border-collapse text-left text-sm" {...props} />
     </div>
   ),
   th: (props) => (
-    <th className="border-b border-[#E8DED0] px-4 py-3 font-semibold text-[#0E1B26]" {...props} />
+    <th className="border-b border-border px-4 py-3 font-semibold text-text" {...props} />
   ),
   td: (props) => (
-    <td className="border-b border-[#E8DED0] px-4 py-3 text-[#26333C]" {...props} />
+    <td className="border-b border-border px-4 py-3 text-text-secondary" {...props} />
   ),
   a: MdxLink,
   img: (props) => {
@@ -140,3 +140,5 @@ export const mdxComponents: MDXComponents = {
   ...typography,
   ...(allowedBlocks as unknown as MDXComponents),
 };
+
+

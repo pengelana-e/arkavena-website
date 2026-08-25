@@ -18,12 +18,12 @@ export function ErrorState({
 }: ErrorStateProps) {
   return (
     <div 
-      className={cn('flex flex-col items-center justify-center p-8 text-center rounded-lg bg-[#A33C3C]/5 border border-[#A33C3C]/20', className)}
+      className={cn('flex flex-col items-center justify-center p-8 text-center rounded-lg bg-[var(--signal-risk)]/5 border border-[var(--signal-risk)]/20', className)}
       {...props}
     >
-      <AlertTriangle className="h-12 w-12 text-[#A33C3C] mb-4" />
-      <h3 className="font-[family-name:var(--font-space-grotesk)] text-lg font-semibold text-[#0E1B26] mb-2">{title}</h3>
-      <p className="text-[#68757D] text-sm max-w-sm mb-6">{message}</p>
+      <AlertTriangle className="h-12 w-12 text-[var(--signal-risk)] mb-4" />
+      <h3 className="font-display text-lg font-semibold text-text mb-2">{title}</h3>
+      <p className="text-text-secondary text-sm max-w-sm mb-6">{message}</p>
       {onRetry && (
         <Button variant="secondary" onClick={onRetry} className="bg-white">
           <RefreshCcw className="mr-2 h-4 w-4" />
@@ -33,3 +33,5 @@ export function ErrorState({
     </div>
   );
 }
+
+

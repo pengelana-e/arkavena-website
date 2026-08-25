@@ -24,19 +24,19 @@ export function TrustItem({ title, category, status, validUntil, documentUrl, cl
   return (
     <Card className={cn('bg-white group', className)}>
       <CardContent className="p-5 flex items-start gap-4">
-        <div className="h-10 w-10 rounded bg-white text-[#0E1B26] flex items-center justify-center shrink-0">
+        <div className="h-10 w-10 rounded bg-white text-text flex items-center justify-center shrink-0">
           <FileText className="h-5 w-5" />
         </div>
         <div className="flex-1 min-w-0">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-1">
-            <h4 className="font-[family-name:var(--font-space-grotesk)] font-semibold text-[#0E1B26] truncate" title={title}>{title}</h4>
+            <h4 className="font-display font-semibold text-text truncate" title={title}>{title}</h4>
             <Badge variant={statusMap[status].variant}>{statusMap[status].label}</Badge>
           </div>
-          <div className="flex items-center gap-3 text-xs text-[#68757D]">
+          <div className="flex items-center gap-3 text-xs text-text-secondary">
             <span>{category}</span>
             {validUntil && (
               <>
-                <span className="w-1 h-1 rounded-full bg-[#E8DED0]" />
+                <span className="w-1 h-1 rounded-full bg-surface-sunken" />
                 <span>Berlaku s/d: {validUntil}</span>
               </>
             )}
@@ -47,7 +47,7 @@ export function TrustItem({ title, category, status, validUntil, documentUrl, cl
             href={documentUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="h-8 w-8 rounded flex items-center justify-center text-[#68757D] hover:bg-white hover:text-[#B88A4A] transition-colors shrink-0"
+            className="h-8 w-8 rounded flex items-center justify-center text-text-secondary hover:bg-white hover:text-accent transition-colors shrink-0"
             aria-label="View document"
           >
             <ExternalLink className="h-4 w-4" />
@@ -57,3 +57,5 @@ export function TrustItem({ title, category, status, validUntil, documentUrl, cl
     </Card>
   );
 }
+
+

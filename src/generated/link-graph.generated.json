@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T03:32:13.800Z",
+  "generatedAt": "2026-08-25T04:47:16.423Z",
   "nodes": {
     "page-cara-kerja": {
       "id": "page-cara-kerja",
@@ -214,7 +214,27 @@
         "page-faq",
         "page-home",
         "page-mengapa-arkavena",
-        "page-sektor"
+        "page-sektor",
+        "svc-audit-biaya-proyek",
+        "svc-bangun-bangunan-komersial",
+        "svc-bangun-rumah",
+        "svc-building-maintenance",
+        "svc-corrective-maintenance-bangunan",
+        "svc-design-and-build",
+        "svc-estimasi-biaya-konstruksi",
+        "svc-interior-fit-out",
+        "svc-manajemen-konstruksi",
+        "svc-owner-representative",
+        "svc-pengawasan-proyek",
+        "svc-pengendalian-biaya-proyek",
+        "svc-pengendalian-cashflow-proyek",
+        "svc-pengendalian-jadwal-proyek",
+        "svc-penyusunan-rab",
+        "svc-preventive-maintenance-bangunan",
+        "svc-quality-control-konstruksi",
+        "svc-renovasi-bangunan-komersial",
+        "svc-renovasi-rumah",
+        "svc-value-engineering"
       ],
       "inbound": [
         "loc-jawa-timur",
@@ -465,8 +485,8 @@
       "route": "/wilayah",
       "type": "page",
       "outbound": [
-        "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
         "page-layanan",
         "page-sektor"
       ],
@@ -502,11 +522,11 @@
           "score": 3
         },
         {
-          "id": "guide-biaya-bangun-cafe",
+          "id": "guide-biaya-bangun-klinik",
           "score": 2
         },
         {
-          "id": "guide-biaya-bangun-gudang",
+          "id": "guide-biaya-bangun-pabrik",
           "score": 2
         }
       ]
@@ -516,23 +536,22 @@
       "route": "/layanan/audit-biaya-proyek",
       "type": "service",
       "outbound": [
+        "guide-pengendalian-biaya-proyek",
+        "guide-value-engineering-untuk-mengendalikan-biaya",
         "page-panduan",
         "svc-estimasi-biaya-konstruksi",
         "svc-manajemen-konstruksi",
-        "svc-owner-representative",
-        "svc-pengawasan-proyek",
         "svc-pengendalian-biaya-proyek",
         "svc-penyusunan-rab"
       ],
       "inbound": [
         "guide-contoh-panduan",
-        "guide-jadwal-preventive-maintenance-bangunan",
         "guide-owner-representative-proyek-konstruksi",
         "guide-pengendalian-biaya-proyek",
         "guide-pengendalian-cashflow-proyek",
         "guide-value-engineering-untuk-mengendalikan-biaya",
-        "lp-building-maintenance",
         "lp-manajemen-konstruksi",
+        "page-layanan",
         "project-hunian-lamongan-2022",
         "project-kos-dau-malang-2020",
         "project-kos-sidoarjo-2023-2026",
@@ -541,25 +560,23 @@
         "project-rumah-tinggal-malang-kota-2019",
         "project-rumah-tinggal-solo-2024",
         "svc-estimasi-biaya-konstruksi",
-        "svc-owner-representative",
-        "svc-pengendalian-cashflow-proyek",
         "svc-penyusunan-rab"
       ],
       "related": [
+        {
+          "id": "guide-pengendalian-biaya-proyek",
+          "score": 39
+        },
+        {
+          "id": "guide-value-engineering-untuk-mengendalikan-biaya",
+          "score": 39
+        },
         {
           "id": "svc-estimasi-biaya-konstruksi",
           "score": 35
         },
         {
           "id": "svc-manajemen-konstruksi",
-          "score": 35
-        },
-        {
-          "id": "svc-owner-representative",
-          "score": 35
-        },
-        {
-          "id": "svc-pengawasan-proyek",
           "score": 35
         }
       ]
@@ -571,8 +588,8 @@
       "outbound": [
         "guide-biaya-bangun-cafe",
         "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "svc-design-and-build",
         "svc-manajemen-konstruksi",
@@ -580,8 +597,6 @@
         "svc-pengendalian-biaya-proyek"
       ],
       "inbound": [
-        "guide-apa-itu-design-and-build",
-        "guide-apa-itu-interior-fit-out",
         "guide-biaya-bangun-cafe",
         "guide-biaya-bangun-gudang",
         "guide-biaya-bangun-kantor",
@@ -593,15 +608,12 @@
         "guide-biaya-bangun-ruko",
         "guide-biaya-bangun-sekolah",
         "guide-contoh-panduan",
-        "guide-gambar-kerja-vs-gambar-desain",
-        "guide-keuntungan-design-and-build",
-        "guide-koordinasi-arsitektur-struktur-mep",
-        "guide-shop-drawing-konstruksi",
         "guide-tahapan-proyek-bangunan-komersial",
         "loc-gresik",
         "loc-pasuruan",
         "loc-sidoarjo",
         "loc-surabaya",
+        "page-layanan",
         "project-hunian-lamongan-2022",
         "project-kos-dau-malang-2020",
         "project-kos-sidoarjo-2023-2026",
@@ -627,19 +639,19 @@
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 53
+        },
+        {
+          "id": "guide-biaya-bangun-restoran",
+          "score": 53
+        },
+        {
           "id": "guide-biaya-bangun-cafe",
           "score": 53
         },
         {
           "id": "guide-biaya-bangun-gudang",
-          "score": 53
-        },
-        {
-          "id": "guide-biaya-bangun-kantor",
-          "score": 53
-        },
-        {
-          "id": "guide-biaya-bangun-kos",
           "score": 53
         }
       ]
@@ -660,8 +672,6 @@
         "svc-value-engineering"
       ],
       "inbound": [
-        "guide-apa-itu-design-and-build",
-        "guide-apa-itu-interior-fit-out",
         "guide-biaya-bangun-rumah-per-meter",
         "guide-borongan-vs-harian-bangun-rumah",
         "guide-cara-membaca-rab-rumah",
@@ -669,12 +679,8 @@
         "guide-cara-menghitung-biaya-bangun-rumah",
         "guide-checklist-persiapan-bangun-rumah",
         "guide-contoh-panduan",
-        "guide-gambar-kerja-vs-gambar-desain",
-        "guide-keuntungan-design-and-build",
         "guide-kontrak-kerja-konstruksi-rumah",
         "guide-kontraktor-vs-tukang",
-        "guide-koordinasi-arsitektur-struktur-mep",
-        "guide-shop-drawing-konstruksi",
         "guide-tahapan-bangun-rumah-dari-nol",
         "loc-lamongan",
         "loc-malang",
@@ -682,6 +688,7 @@
         "loc-sidoarjo",
         "loc-surabaya",
         "lp-bangun-rumah-surabaya",
+        "page-layanan",
         "project-hunian-lamongan-2022",
         "project-kos-dau-malang-2020",
         "project-kos-sidoarjo-2023-2026",
@@ -717,13 +724,13 @@
       "route": "/layanan/building-maintenance",
       "type": "service",
       "outbound": [
-        "guide-biaya-bangun-masjid",
+        "guide-apa-itu-building-maintenance",
+        "guide-checklist-inspeksi-gedung",
+        "guide-kontrak-building-maintenance",
+        "guide-perawatan-atap-bangunan",
         "page-panduan",
-        "sec-kos",
-        "svc-corrective-maintenance-bangunan",
         "svc-manajemen-konstruksi",
-        "svc-pengawasan-proyek",
-        "svc-preventive-maintenance-bangunan"
+        "svc-pengawasan-proyek"
       ],
       "inbound": [
         "guide-apa-itu-building-maintenance",
@@ -737,6 +744,7 @@
         "guide-perawatan-mep-bangunan",
         "guide-preventive-vs-corrective-maintenance",
         "lp-building-maintenance",
+        "page-layanan",
         "project-hunian-lamongan-2022",
         "project-kos-dau-malang-2020",
         "project-kos-sidoarjo-2023-2026",
@@ -754,20 +762,20 @@
       ],
       "related": [
         {
-          "id": "svc-corrective-maintenance-bangunan",
-          "score": 37
+          "id": "guide-apa-itu-building-maintenance",
+          "score": 41
         },
         {
-          "id": "svc-preventive-maintenance-bangunan",
-          "score": 37
+          "id": "guide-checklist-inspeksi-gedung",
+          "score": 41
         },
         {
-          "id": "guide-biaya-bangun-masjid",
-          "score": 33
+          "id": "guide-kontrak-building-maintenance",
+          "score": 41
         },
         {
-          "id": "sec-kos",
-          "score": 28
+          "id": "guide-perawatan-atap-bangunan",
+          "score": 41
         }
       ]
     },
@@ -776,28 +784,28 @@
       "route": "/layanan/contoh-layanan",
       "type": "service",
       "outbound": [
-        "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos",
+        "guide-apa-itu-building-maintenance",
+        "guide-apa-itu-design-and-build",
+        "guide-apa-itu-interior-fit-out",
+        "guide-apa-itu-manajemen-konstruksi",
         "page-kontak"
       ],
       "inbound": [],
       "related": [
         {
-          "id": "guide-biaya-bangun-cafe",
+          "id": "guide-apa-itu-building-maintenance",
           "score": 7
         },
         {
-          "id": "guide-biaya-bangun-gudang",
+          "id": "guide-apa-itu-design-and-build",
           "score": 7
         },
         {
-          "id": "guide-biaya-bangun-kantor",
+          "id": "guide-apa-itu-interior-fit-out",
           "score": 7
         },
         {
-          "id": "guide-biaya-bangun-kos",
+          "id": "guide-apa-itu-manajemen-konstruksi",
           "score": 7
         }
       ]
@@ -807,9 +815,10 @@
       "route": "/layanan/corrective-maintenance-bangunan",
       "type": "service",
       "outbound": [
-        "guide-biaya-bangun-masjid",
+        "guide-apa-itu-building-maintenance",
+        "guide-checklist-inspeksi-gedung",
+        "guide-preventive-vs-corrective-maintenance",
         "page-panduan",
-        "sec-kantor",
         "svc-building-maintenance",
         "svc-preventive-maintenance-bangunan"
       ],
@@ -823,25 +832,25 @@
         "guide-perawatan-mep-bangunan",
         "guide-preventive-vs-corrective-maintenance",
         "lp-building-maintenance",
-        "svc-building-maintenance",
+        "page-layanan",
         "svc-preventive-maintenance-bangunan"
       ],
       "related": [
+        {
+          "id": "guide-preventive-vs-corrective-maintenance",
+          "score": 53
+        },
         {
           "id": "svc-preventive-maintenance-bangunan",
           "score": 49
         },
         {
-          "id": "svc-building-maintenance",
-          "score": 23
+          "id": "guide-apa-itu-building-maintenance",
+          "score": 39
         },
         {
-          "id": "guide-biaya-bangun-masjid",
-          "score": 19
-        },
-        {
-          "id": "sec-kantor",
-          "score": 14
+          "id": "guide-checklist-inspeksi-gedung",
+          "score": 39
         }
       ]
     },
@@ -850,11 +859,13 @@
       "route": "/layanan/design-and-build",
       "type": "service",
       "outbound": [
-        "guide-tahapan-proyek-bangunan-komersial",
+        "guide-apa-itu-design-and-build",
+        "guide-apa-itu-interior-fit-out",
+        "guide-gambar-kerja-vs-gambar-desain",
+        "guide-keuntungan-design-and-build",
         "page-panduan",
         "svc-bangun-bangunan-komersial",
         "svc-bangun-rumah",
-        "svc-interior-fit-out",
         "svc-pengendalian-biaya-proyek",
         "svc-value-engineering"
       ],
@@ -869,6 +880,7 @@
         "loc-lamongan",
         "loc-malang",
         "loc-mojokerto",
+        "page-layanan",
         "sec-cafe",
         "sec-gudang",
         "sec-hotel",
@@ -891,20 +903,20 @@
       ],
       "related": [
         {
-          "id": "svc-interior-fit-out",
-          "score": 37
+          "id": "guide-apa-itu-design-and-build",
+          "score": 41
         },
         {
-          "id": "guide-tahapan-proyek-bangunan-komersial",
-          "score": 33
+          "id": "guide-apa-itu-interior-fit-out",
+          "score": 41
         },
         {
-          "id": "svc-bangun-bangunan-komersial",
-          "score": 29
+          "id": "guide-gambar-kerja-vs-gambar-desain",
+          "score": 41
         },
         {
-          "id": "svc-bangun-rumah",
-          "score": 29
+          "id": "guide-keuntungan-design-and-build",
+          "score": 41
         }
       ]
     },
@@ -913,10 +925,10 @@
       "route": "/layanan/estimasi-biaya-konstruksi",
       "type": "service",
       "outbound": [
+        "guide-apa-itu-value-engineering-konstruksi",
+        "guide-value-engineering-untuk-mengendalikan-biaya",
         "page-panduan",
         "svc-audit-biaya-proyek",
-        "svc-manajemen-konstruksi",
-        "svc-owner-representative",
         "svc-penyusunan-rab",
         "svc-value-engineering"
       ],
@@ -925,25 +937,25 @@
         "guide-pengendalian-cashflow-proyek",
         "guide-value-engineering-untuk-mengendalikan-biaya",
         "lp-manajemen-konstruksi",
+        "page-layanan",
         "svc-audit-biaya-proyek",
-        "svc-penyusunan-rab",
-        "svc-value-engineering"
+        "svc-penyusunan-rab"
       ],
       "related": [
+        {
+          "id": "guide-apa-itu-value-engineering-konstruksi",
+          "score": 39
+        },
+        {
+          "id": "guide-value-engineering-untuk-mengendalikan-biaya",
+          "score": 39
+        },
         {
           "id": "svc-penyusunan-rab",
           "score": 37
         },
         {
           "id": "svc-audit-biaya-proyek",
-          "score": 35
-        },
-        {
-          "id": "svc-manajemen-konstruksi",
-          "score": 35
-        },
-        {
-          "id": "svc-owner-representative",
           "score": 35
         }
       ]
@@ -953,11 +965,11 @@
       "route": "/layanan/interior-fit-out",
       "type": "service",
       "outbound": [
-        "guide-tahapan-proyek-bangunan-komersial",
+        "guide-apa-itu-design-and-build",
+        "guide-apa-itu-interior-fit-out",
+        "guide-gambar-kerja-vs-gambar-desain",
+        "guide-keuntungan-design-and-build",
         "page-panduan",
-        "sec-cafe",
-        "sec-kantor",
-        "sec-restoran",
         "svc-design-and-build",
         "svc-quality-control-konstruksi",
         "svc-renovasi-bangunan-komersial"
@@ -974,30 +986,30 @@
         "guide-koordinasi-arsitektur-struktur-mep",
         "guide-shop-drawing-konstruksi",
         "guide-tahapan-proyek-bangunan-komersial",
+        "page-layanan",
         "sec-cafe",
         "sec-kantor",
         "sec-restoran",
         "sec-ruko",
         "sec-showroom-retail",
-        "svc-design-and-build",
         "svc-renovasi-bangunan-komersial"
       ],
       "related": [
         {
-          "id": "guide-tahapan-proyek-bangunan-komersial",
-          "score": 33
+          "id": "guide-apa-itu-interior-fit-out",
+          "score": 53
         },
         {
-          "id": "sec-cafe",
-          "score": 28
+          "id": "guide-apa-itu-design-and-build",
+          "score": 39
         },
         {
-          "id": "sec-kantor",
-          "score": 28
+          "id": "guide-gambar-kerja-vs-gambar-desain",
+          "score": 39
         },
         {
-          "id": "sec-restoran",
-          "score": 28
+          "id": "guide-keuntungan-design-and-build",
+          "score": 39
         }
       ]
     },
@@ -1031,6 +1043,7 @@
         "loc-pasuruan",
         "loc-surabaya",
         "lp-manajemen-konstruksi",
+        "page-layanan",
         "sec-gudang",
         "sec-hotel",
         "sec-pabrik",
@@ -1038,13 +1051,11 @@
         "svc-audit-biaya-proyek",
         "svc-bangun-bangunan-komersial",
         "svc-building-maintenance",
-        "svc-estimasi-biaya-konstruksi",
         "svc-owner-representative",
         "svc-pengawasan-proyek",
         "svc-pengendalian-biaya-proyek",
         "svc-pengendalian-cashflow-proyek",
         "svc-pengendalian-jadwal-proyek",
-        "svc-penyusunan-rab",
         "svc-quality-control-konstruksi",
         "svc-value-engineering"
       ],
@@ -1072,8 +1083,8 @@
       "route": "/layanan/owner-representative",
       "type": "service",
       "outbound": [
+        "guide-owner-representative-proyek-konstruksi",
         "page-panduan",
-        "svc-audit-biaya-proyek",
         "svc-manajemen-konstruksi",
         "svc-pengawasan-proyek",
         "svc-pengendalian-biaya-proyek",
@@ -1092,18 +1103,13 @@
         "guide-value-engineering-untuk-mengendalikan-biaya",
         "loc-gresik",
         "lp-manajemen-konstruksi",
+        "page-layanan",
         "sec-hotel",
         "sec-klinik",
         "sec-pabrik",
-        "svc-audit-biaya-proyek",
-        "svc-estimasi-biaya-konstruksi",
         "svc-manajemen-konstruksi",
         "svc-pengawasan-proyek",
         "svc-pengendalian-biaya-proyek",
-        "svc-pengendalian-cashflow-proyek",
-        "svc-pengendalian-jadwal-proyek",
-        "svc-penyusunan-rab",
-        "svc-quality-control-konstruksi",
         "svc-value-engineering"
       ],
       "related": [
@@ -1120,8 +1126,8 @@
           "score": 49
         },
         {
-          "id": "svc-audit-biaya-proyek",
-          "score": 35
+          "id": "guide-owner-representative-proyek-konstruksi",
+          "score": 41
         }
       ]
     },
@@ -1153,6 +1159,7 @@
         "loc-pasuruan",
         "loc-sidoarjo",
         "loc-surabaya",
+        "page-layanan",
         "sec-cafe",
         "sec-gudang",
         "sec-hotel",
@@ -1165,14 +1172,12 @@
         "sec-rumah-tinggal",
         "sec-sekolah",
         "sec-showroom-retail",
-        "svc-audit-biaya-proyek",
         "svc-bangun-bangunan-komersial",
         "svc-bangun-rumah",
         "svc-building-maintenance",
         "svc-manajemen-konstruksi",
         "svc-owner-representative",
         "svc-pengendalian-biaya-proyek",
-        "svc-pengendalian-cashflow-proyek",
         "svc-pengendalian-jadwal-proyek",
         "svc-quality-control-konstruksi",
         "svc-renovasi-bangunan-komersial",
@@ -1202,11 +1207,11 @@
       "route": "/layanan/pengendalian-biaya-proyek",
       "type": "service",
       "outbound": [
+        "guide-value-engineering-untuk-mengendalikan-biaya",
         "page-panduan",
         "svc-manajemen-konstruksi",
         "svc-owner-representative",
         "svc-pengawasan-proyek",
-        "svc-pengendalian-cashflow-proyek",
         "svc-value-engineering"
       ],
       "inbound": [
@@ -1228,6 +1233,7 @@
         "guide-tugas-manajemen-konstruksi",
         "guide-value-engineering-untuk-mengendalikan-biaya",
         "loc-sidoarjo",
+        "page-layanan",
         "sec-gudang",
         "sec-kantor",
         "sec-kos",
@@ -1242,14 +1248,16 @@
         "svc-owner-representative",
         "svc-pengawasan-proyek",
         "svc-pengendalian-cashflow-proyek",
-        "svc-pengendalian-jadwal-proyek",
         "svc-penyusunan-rab",
-        "svc-quality-control-konstruksi",
         "svc-renovasi-bangunan-komersial",
         "svc-renovasi-rumah",
         "svc-value-engineering"
       ],
       "related": [
+        {
+          "id": "guide-value-engineering-untuk-mengendalikan-biaya",
+          "score": 53
+        },
         {
           "id": "svc-manajemen-konstruksi",
           "score": 49
@@ -1260,10 +1268,6 @@
         },
         {
           "id": "svc-pengawasan-proyek",
-          "score": 49
-        },
-        {
-          "id": "svc-pengendalian-cashflow-proyek",
           "score": 49
         }
       ]
@@ -1273,11 +1277,12 @@
       "route": "/layanan/pengendalian-cashflow-proyek",
       "type": "service",
       "outbound": [
+        "guide-apa-itu-manajemen-konstruksi",
+        "guide-manajemen-konstruksi-vs-kontraktor",
+        "guide-pengendalian-biaya-proyek",
+        "guide-pengendalian-cashflow-proyek",
         "page-panduan",
-        "svc-audit-biaya-proyek",
         "svc-manajemen-konstruksi",
-        "svc-owner-representative",
-        "svc-pengawasan-proyek",
         "svc-pengendalian-biaya-proyek"
       ],
       "inbound": [
@@ -1285,25 +1290,25 @@
         "guide-manajemen-konstruksi-vs-kontraktor",
         "guide-pengendalian-cashflow-proyek",
         "guide-tugas-manajemen-konstruksi",
-        "svc-manajemen-konstruksi",
-        "svc-pengendalian-biaya-proyek"
+        "page-layanan",
+        "svc-manajemen-konstruksi"
       ],
       "related": [
         {
-          "id": "svc-audit-biaya-proyek",
-          "score": 35
+          "id": "guide-pengendalian-cashflow-proyek",
+          "score": 41
         },
         {
-          "id": "svc-manajemen-konstruksi",
-          "score": 35
+          "id": "guide-apa-itu-manajemen-konstruksi",
+          "score": 39
         },
         {
-          "id": "svc-owner-representative",
-          "score": 35
+          "id": "guide-manajemen-konstruksi-vs-kontraktor",
+          "score": 39
         },
         {
-          "id": "svc-pengawasan-proyek",
-          "score": 35
+          "id": "guide-pengendalian-biaya-proyek",
+          "score": 39
         }
       ]
     },
@@ -1312,36 +1317,39 @@
       "route": "/layanan/pengendalian-jadwal-proyek",
       "type": "service",
       "outbound": [
+        "guide-apa-itu-manajemen-konstruksi",
+        "guide-apa-itu-pengawasan-proyek",
+        "guide-manajemen-konstruksi-vs-kontraktor",
+        "guide-tugas-manajemen-konstruksi",
         "page-panduan",
         "svc-manajemen-konstruksi",
-        "svc-owner-representative",
-        "svc-pengawasan-proyek",
-        "svc-pengendalian-biaya-proyek"
+        "svc-pengawasan-proyek"
       ],
       "inbound": [
         "guide-apa-itu-pengawasan-proyek",
         "guide-tahapan-proyek-bangunan-komersial",
         "loc-pasuruan",
+        "page-layanan",
         "sec-gudang",
         "sec-pabrik",
         "svc-pengawasan-proyek"
       ],
       "related": [
         {
-          "id": "svc-manajemen-konstruksi",
-          "score": 35
+          "id": "guide-apa-itu-manajemen-konstruksi",
+          "score": 39
         },
         {
-          "id": "svc-owner-representative",
-          "score": 35
+          "id": "guide-apa-itu-pengawasan-proyek",
+          "score": 39
         },
         {
-          "id": "svc-pengawasan-proyek",
-          "score": 35
+          "id": "guide-manajemen-konstruksi-vs-kontraktor",
+          "score": 39
         },
         {
-          "id": "svc-pengendalian-biaya-proyek",
-          "score": 35
+          "id": "guide-tugas-manajemen-konstruksi",
+          "score": 39
         }
       ]
     },
@@ -1350,14 +1358,15 @@
       "route": "/layanan/penyusunan-rab",
       "type": "service",
       "outbound": [
+        "guide-pengendalian-biaya-proyek",
+        "guide-value-engineering-untuk-mengendalikan-biaya",
         "page-panduan",
         "svc-audit-biaya-proyek",
         "svc-estimasi-biaya-konstruksi",
-        "svc-manajemen-konstruksi",
-        "svc-owner-representative",
         "svc-pengendalian-biaya-proyek"
       ],
       "inbound": [
+        "page-layanan",
         "svc-audit-biaya-proyek",
         "svc-estimasi-biaya-konstruksi"
       ],
@@ -1367,16 +1376,16 @@
           "score": 49
         },
         {
+          "id": "guide-pengendalian-biaya-proyek",
+          "score": 39
+        },
+        {
+          "id": "guide-value-engineering-untuk-mengendalikan-biaya",
+          "score": 39
+        },
+        {
           "id": "svc-estimasi-biaya-konstruksi",
           "score": 37
-        },
-        {
-          "id": "svc-manajemen-konstruksi",
-          "score": 35
-        },
-        {
-          "id": "svc-owner-representative",
-          "score": 35
         }
       ]
     },
@@ -1385,9 +1394,10 @@
       "route": "/layanan/preventive-maintenance-bangunan",
       "type": "service",
       "outbound": [
-        "guide-biaya-bangun-masjid",
+        "guide-apa-itu-building-maintenance",
+        "guide-jadwal-preventive-maintenance-bangunan",
+        "guide-preventive-vs-corrective-maintenance",
         "page-panduan",
-        "sec-kantor",
         "svc-building-maintenance",
         "svc-corrective-maintenance-bangunan"
       ],
@@ -1401,25 +1411,25 @@
         "guide-perawatan-mep-bangunan",
         "guide-preventive-vs-corrective-maintenance",
         "lp-building-maintenance",
-        "svc-building-maintenance",
+        "page-layanan",
         "svc-corrective-maintenance-bangunan"
       ],
       "related": [
+        {
+          "id": "guide-preventive-vs-corrective-maintenance",
+          "score": 53
+        },
         {
           "id": "svc-corrective-maintenance-bangunan",
           "score": 49
         },
         {
-          "id": "svc-building-maintenance",
-          "score": 23
+          "id": "guide-jadwal-preventive-maintenance-bangunan",
+          "score": 41
         },
         {
-          "id": "guide-biaya-bangun-masjid",
-          "score": 19
-        },
-        {
-          "id": "sec-kantor",
-          "score": 14
+          "id": "guide-apa-itu-building-maintenance",
+          "score": 39
         }
       ]
     },
@@ -1428,11 +1438,13 @@
       "route": "/layanan/quality-control-konstruksi",
       "type": "service",
       "outbound": [
+        "guide-apa-itu-manajemen-konstruksi",
+        "guide-apa-itu-pengawasan-proyek",
+        "guide-manajemen-konstruksi-vs-kontraktor",
+        "guide-tugas-manajemen-konstruksi",
         "page-panduan",
         "svc-manajemen-konstruksi",
-        "svc-owner-representative",
-        "svc-pengawasan-proyek",
-        "svc-pengendalian-biaya-proyek"
+        "svc-pengawasan-proyek"
       ],
       "inbound": [
         "guide-biaya-bangun-klinik",
@@ -1440,6 +1452,7 @@
         "guide-biaya-bangun-sekolah",
         "guide-tahapan-proyek-bangunan-komersial",
         "loc-gresik",
+        "page-layanan",
         "sec-gudang",
         "sec-klinik",
         "sec-pabrik",
@@ -1448,20 +1461,20 @@
       ],
       "related": [
         {
-          "id": "svc-manajemen-konstruksi",
-          "score": 35
+          "id": "guide-apa-itu-manajemen-konstruksi",
+          "score": 39
         },
         {
-          "id": "svc-owner-representative",
-          "score": 35
+          "id": "guide-apa-itu-pengawasan-proyek",
+          "score": 39
         },
         {
-          "id": "svc-pengawasan-proyek",
-          "score": 35
+          "id": "guide-manajemen-konstruksi-vs-kontraktor",
+          "score": 39
         },
         {
-          "id": "svc-pengendalian-biaya-proyek",
-          "score": 35
+          "id": "guide-tugas-manajemen-konstruksi",
+          "score": 39
         }
       ]
     },
@@ -1482,6 +1495,7 @@
       ],
       "inbound": [
         "lp-renovasi-rumah-surabaya",
+        "page-layanan",
         "sec-cafe",
         "sec-hotel",
         "sec-kantor",
@@ -1548,6 +1562,7 @@
         "loc-sidoarjo",
         "loc-surabaya",
         "lp-renovasi-rumah-surabaya",
+        "page-layanan",
         "sec-rumah-tinggal",
         "sec-villa",
         "svc-renovasi-bangunan-komersial"
@@ -1576,10 +1591,10 @@
       "route": "/layanan/value-engineering",
       "type": "service",
       "outbound": [
+        "guide-value-engineering-untuk-mengendalikan-biaya",
         "page-panduan",
         "svc-bangun-bangunan-komersial",
         "svc-design-and-build",
-        "svc-estimasi-biaya-konstruksi",
         "svc-manajemen-konstruksi",
         "svc-owner-representative",
         "svc-pengendalian-biaya-proyek"
@@ -1589,6 +1604,7 @@
         "guide-biaya-bangun-kos",
         "guide-tahapan-proyek-bangunan-komersial",
         "guide-value-engineering-untuk-mengendalikan-biaya",
+        "page-layanan",
         "sec-kos",
         "sec-rumah-tinggal",
         "sec-villa",
@@ -1602,6 +1618,10 @@
       ],
       "related": [
         {
+          "id": "guide-value-engineering-untuk-mengendalikan-biaya",
+          "score": 53
+        },
+        {
           "id": "svc-manajemen-konstruksi",
           "score": 49
         },
@@ -1612,10 +1632,6 @@
         {
           "id": "svc-pengendalian-biaya-proyek",
           "score": 49
-        },
-        {
-          "id": "svc-estimasi-biaya-konstruksi",
-          "score": 37
         }
       ]
     },
@@ -1625,9 +1641,9 @@
       "type": "sector",
       "outbound": [
         "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "svc-bangun-bangunan-komersial",
@@ -1647,24 +1663,23 @@
         "guide-biaya-bangun-restoran",
         "guide-biaya-bangun-ruko",
         "guide-biaya-bangun-sekolah",
-        "guide-tahapan-proyek-bangunan-komersial",
-        "svc-interior-fit-out"
+        "guide-tahapan-proyek-bangunan-komersial"
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-klinik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-restoran",
+          "score": 39
+        },
+        {
           "id": "guide-biaya-bangun-cafe",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-gudang",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kantor",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kos",
           "score": 39
         }
       ]
@@ -1674,27 +1689,27 @@
       "route": "/sektor/contoh-sektor",
       "type": "sector",
       "outbound": [
-        "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos"
+        "guide-apa-itu-building-maintenance",
+        "guide-apa-itu-design-and-build",
+        "guide-apa-itu-interior-fit-out",
+        "guide-apa-itu-manajemen-konstruksi"
       ],
       "inbound": [],
       "related": [
         {
-          "id": "guide-biaya-bangun-cafe",
+          "id": "guide-apa-itu-building-maintenance",
           "score": 7
         },
         {
-          "id": "guide-biaya-bangun-gudang",
+          "id": "guide-apa-itu-design-and-build",
           "score": 7
         },
         {
-          "id": "guide-biaya-bangun-kantor",
+          "id": "guide-apa-itu-interior-fit-out",
           "score": 7
         },
         {
-          "id": "guide-biaya-bangun-kos",
+          "id": "guide-apa-itu-manajemen-konstruksi",
           "score": 7
         }
       ]
@@ -1705,9 +1720,9 @@
       "type": "sector",
       "outbound": [
         "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "svc-bangun-bangunan-komersial",
@@ -1735,19 +1750,19 @@
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-klinik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-restoran",
+          "score": 39
+        },
+        {
           "id": "guide-biaya-bangun-cafe",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-gudang",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kantor",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kos",
           "score": 39
         }
       ]
@@ -1758,9 +1773,9 @@
       "type": "sector",
       "outbound": [
         "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "svc-bangun-bangunan-komersial",
@@ -1775,19 +1790,19 @@
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-klinik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-restoran",
+          "score": 39
+        },
+        {
           "id": "guide-biaya-bangun-cafe",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-gudang",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kantor",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kos",
           "score": 39
         }
       ]
@@ -1798,9 +1813,9 @@
       "type": "sector",
       "outbound": [
         "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "svc-bangun-bangunan-komersial",
@@ -1811,35 +1826,25 @@
         "svc-renovasi-bangunan-komersial"
       ],
       "inbound": [
-        "guide-apa-itu-building-maintenance",
         "guide-biaya-bangun-kantor",
-        "guide-checklist-inspeksi-gedung",
-        "guide-kontrak-building-maintenance",
-        "guide-perawatan-atap-bangunan",
-        "guide-perawatan-fasad-bangunan",
-        "guide-perawatan-mep-bangunan",
-        "guide-preventive-vs-corrective-maintenance",
         "guide-tahapan-proyek-bangunan-komersial",
-        "loc-surabaya",
-        "svc-corrective-maintenance-bangunan",
-        "svc-interior-fit-out",
-        "svc-preventive-maintenance-bangunan"
+        "loc-surabaya"
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-klinik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-restoran",
+          "score": 39
+        },
+        {
           "id": "guide-biaya-bangun-cafe",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-gudang",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kantor",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kos",
           "score": 39
         }
       ]
@@ -1850,9 +1855,9 @@
       "type": "sector",
       "outbound": [
         "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "svc-bangun-bangunan-komersial",
@@ -1868,19 +1873,19 @@
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-klinik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-restoran",
+          "score": 39
+        },
+        {
           "id": "guide-biaya-bangun-cafe",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-gudang",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kantor",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kos",
           "score": 39
         }
       ]
@@ -1891,9 +1896,9 @@
       "type": "sector",
       "outbound": [
         "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "svc-bangun-bangunan-komersial",
@@ -1908,24 +1913,23 @@
         "guide-tahapan-proyek-bangunan-komersial",
         "loc-malang",
         "loc-sidoarjo",
-        "loc-surabaya",
-        "svc-building-maintenance"
+        "loc-surabaya"
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-klinik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-restoran",
+          "score": 39
+        },
+        {
           "id": "guide-biaya-bangun-cafe",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-gudang",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kantor",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kos",
           "score": 39
         }
       ]
@@ -1935,9 +1939,9 @@
       "route": "/sektor/masjid",
       "type": "sector",
       "outbound": [
-        "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "sec-sekolah",
@@ -1958,15 +1962,15 @@
           "score": 135
         },
         {
-          "id": "guide-biaya-bangun-cafe",
+          "id": "guide-biaya-bangun-klinik",
           "score": 39
         },
         {
-          "id": "guide-biaya-bangun-gudang",
+          "id": "guide-biaya-bangun-pabrik",
           "score": 39
         },
         {
-          "id": "guide-biaya-bangun-kantor",
+          "id": "guide-biaya-bangun-restoran",
           "score": 39
         }
       ]
@@ -1977,9 +1981,9 @@
       "type": "sector",
       "outbound": [
         "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "svc-bangun-bangunan-komersial",
@@ -1998,19 +2002,19 @@
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-klinik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-restoran",
+          "score": 39
+        },
+        {
           "id": "guide-biaya-bangun-cafe",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-gudang",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kantor",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kos",
           "score": 39
         }
       ]
@@ -2021,9 +2025,9 @@
       "type": "sector",
       "outbound": [
         "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "svc-bangun-bangunan-komersial",
@@ -2035,24 +2039,23 @@
       ],
       "inbound": [
         "guide-biaya-bangun-restoran",
-        "guide-tahapan-proyek-bangunan-komersial",
-        "svc-interior-fit-out"
+        "guide-tahapan-proyek-bangunan-komersial"
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-klinik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 39
+        },
+        {
+          "id": "guide-biaya-bangun-restoran",
+          "score": 39
+        },
+        {
           "id": "guide-biaya-bangun-cafe",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-gudang",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kantor",
-          "score": 39
-        },
-        {
-          "id": "guide-biaya-bangun-kos",
           "score": 39
         }
       ]
@@ -2062,9 +2065,9 @@
       "route": "/sektor/ruko",
       "type": "sector",
       "outbound": [
-        "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "sec-showroom-retail",
@@ -2088,15 +2091,15 @@
           "score": 135
         },
         {
-          "id": "guide-biaya-bangun-cafe",
+          "id": "guide-biaya-bangun-klinik",
           "score": 39
         },
         {
-          "id": "guide-biaya-bangun-gudang",
+          "id": "guide-biaya-bangun-pabrik",
           "score": 39
         },
         {
-          "id": "guide-biaya-bangun-kantor",
+          "id": "guide-biaya-bangun-restoran",
           "score": 39
         }
       ]
@@ -2177,9 +2180,9 @@
       "route": "/sektor/sekolah",
       "type": "sector",
       "outbound": [
-        "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "sec-masjid",
@@ -2201,15 +2204,15 @@
           "score": 135
         },
         {
-          "id": "guide-biaya-bangun-cafe",
+          "id": "guide-biaya-bangun-klinik",
           "score": 39
         },
         {
-          "id": "guide-biaya-bangun-gudang",
+          "id": "guide-biaya-bangun-pabrik",
           "score": 39
         },
         {
-          "id": "guide-biaya-bangun-kantor",
+          "id": "guide-biaya-bangun-restoran",
           "score": 39
         }
       ]
@@ -2219,9 +2222,9 @@
       "route": "/sektor/showroom-retail",
       "type": "sector",
       "outbound": [
-        "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
+        "guide-biaya-bangun-klinik",
+        "guide-biaya-bangun-pabrik",
+        "guide-biaya-bangun-restoran",
         "page-panduan",
         "page-wilayah",
         "sec-ruko",
@@ -2240,15 +2243,15 @@
           "score": 135
         },
         {
-          "id": "guide-biaya-bangun-cafe",
+          "id": "guide-biaya-bangun-klinik",
           "score": 39
         },
         {
-          "id": "guide-biaya-bangun-gudang",
+          "id": "guide-biaya-bangun-pabrik",
           "score": 39
         },
         {
-          "id": "guide-biaya-bangun-kantor",
+          "id": "guide-biaya-bangun-restoran",
           "score": 39
         }
       ]
@@ -2298,27 +2301,27 @@
       "route": "/wilayah/contoh-wilayah",
       "type": "location",
       "outbound": [
-        "guide-biaya-bangun-cafe",
-        "guide-biaya-bangun-gudang",
-        "guide-biaya-bangun-kantor",
-        "guide-biaya-bangun-kos"
+        "guide-apa-itu-building-maintenance",
+        "guide-apa-itu-design-and-build",
+        "guide-apa-itu-interior-fit-out",
+        "guide-apa-itu-manajemen-konstruksi"
       ],
       "inbound": [],
       "related": [
         {
-          "id": "guide-biaya-bangun-cafe",
+          "id": "guide-apa-itu-building-maintenance",
           "score": 7
         },
         {
-          "id": "guide-biaya-bangun-gudang",
+          "id": "guide-apa-itu-design-and-build",
           "score": 7
         },
         {
-          "id": "guide-biaya-bangun-kantor",
+          "id": "guide-apa-itu-interior-fit-out",
           "score": 7
         },
         {
-          "id": "guide-biaya-bangun-kos",
+          "id": "guide-apa-itu-manajemen-konstruksi",
           "score": 7
         }
       ]
@@ -2328,8 +2331,8 @@
       "route": "/wilayah/gresik",
       "type": "location",
       "outbound": [
-        "guide-biaya-bangun-cafe",
         "guide-biaya-bangun-gudang",
+        "guide-biaya-bangun-pabrik",
         "guide-tahapan-proyek-bangunan-komersial",
         "loc-jawa-timur",
         "page-cara-kerja",
@@ -2348,6 +2351,10 @@
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 29
+        },
+        {
           "id": "guide-biaya-bangun-gudang",
           "score": 29
         },
@@ -2358,10 +2365,6 @@
         {
           "id": "page-wilayah",
           "score": 20
-        },
-        {
-          "id": "guide-biaya-bangun-cafe",
-          "score": 19
         }
       ]
     },
@@ -2370,9 +2373,9 @@
       "route": "/wilayah/jawa-timur",
       "type": "location",
       "outbound": [
-        "guide-borongan-vs-harian-bangun-rumah",
-        "guide-cara-membaca-rab-rumah",
-        "guide-cara-memilih-kontraktor-renovasi",
+        "guide-apa-itu-building-maintenance",
+        "guide-apa-itu-design-and-build",
+        "guide-apa-itu-interior-fit-out",
         "loc-gresik",
         "loc-lamongan",
         "loc-malang",
@@ -2399,15 +2402,15 @@
           "score": 20
         },
         {
-          "id": "guide-borongan-vs-harian-bangun-rumah",
+          "id": "guide-apa-itu-building-maintenance",
           "score": 9
         },
         {
-          "id": "guide-cara-membaca-rab-rumah",
+          "id": "guide-apa-itu-design-and-build",
           "score": 9
         },
         {
-          "id": "guide-cara-memilih-kontraktor-renovasi",
+          "id": "guide-apa-itu-interior-fit-out",
           "score": 9
         }
       ]
@@ -2544,8 +2547,8 @@
       "route": "/wilayah/pasuruan",
       "type": "location",
       "outbound": [
-        "guide-biaya-bangun-cafe",
         "guide-biaya-bangun-gudang",
+        "guide-biaya-bangun-pabrik",
         "guide-tahapan-proyek-bangunan-komersial",
         "loc-jawa-timur",
         "page-cara-kerja",
@@ -2562,6 +2565,10 @@
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 29
+        },
+        {
           "id": "guide-biaya-bangun-gudang",
           "score": 29
         },
@@ -2572,10 +2579,6 @@
         {
           "id": "page-wilayah",
           "score": 20
-        },
-        {
-          "id": "guide-biaya-bangun-cafe",
-          "score": 19
         }
       ]
     },
@@ -2679,7 +2682,6 @@
         "guide-perawatan-fasad-bangunan",
         "guide-perawatan-mep-bangunan",
         "guide-preventive-vs-corrective-maintenance",
-        "sec-kantor",
         "svc-building-maintenance",
         "svc-corrective-maintenance-bangunan",
         "svc-preventive-maintenance-bangunan"
@@ -2691,7 +2693,15 @@
         "guide-perawatan-atap-bangunan",
         "guide-perawatan-fasad-bangunan",
         "guide-perawatan-mep-bangunan",
-        "guide-preventive-vs-corrective-maintenance"
+        "guide-preventive-vs-corrective-maintenance",
+        "loc-contoh-wilayah",
+        "loc-jawa-timur",
+        "lp-building-maintenance",
+        "sec-contoh-sektor",
+        "svc-building-maintenance",
+        "svc-contoh-layanan",
+        "svc-corrective-maintenance-bangunan",
+        "svc-preventive-maintenance-bangunan"
       ],
       "related": [
         {
@@ -2703,12 +2713,12 @@
           "score": 40
         },
         {
-          "id": "svc-building-maintenance",
-          "score": 28
+          "id": "guide-checklist-inspeksi-gedung",
+          "score": 35
         },
         {
-          "id": "sec-kantor",
-          "score": 20
+          "id": "guide-kontrak-building-maintenance",
+          "score": 35
         }
       ]
     },
@@ -2722,8 +2732,6 @@
         "guide-keuntungan-design-and-build",
         "guide-koordinasi-arsitektur-struktur-mep",
         "guide-shop-drawing-konstruksi",
-        "svc-bangun-bangunan-komersial",
-        "svc-bangun-rumah",
         "svc-design-and-build",
         "svc-interior-fit-out"
       ],
@@ -2732,7 +2740,13 @@
         "guide-gambar-kerja-vs-gambar-desain",
         "guide-keuntungan-design-and-build",
         "guide-koordinasi-arsitektur-struktur-mep",
-        "guide-shop-drawing-konstruksi"
+        "guide-shop-drawing-konstruksi",
+        "loc-contoh-wilayah",
+        "loc-jawa-timur",
+        "sec-contoh-sektor",
+        "svc-contoh-layanan",
+        "svc-design-and-build",
+        "svc-interior-fit-out"
       ],
       "related": [
         {
@@ -2740,16 +2754,16 @@
           "score": 40
         },
         {
-          "id": "svc-design-and-build",
-          "score": 28
+          "id": "guide-apa-itu-interior-fit-out",
+          "score": 35
         },
         {
-          "id": "svc-bangun-bangunan-komersial",
-          "score": 20
+          "id": "guide-gambar-kerja-vs-gambar-desain",
+          "score": 35
         },
         {
-          "id": "svc-bangun-rumah",
-          "score": 20
+          "id": "guide-keuntungan-design-and-build",
+          "score": 35
         }
       ]
     },
@@ -2759,16 +2773,24 @@
       "type": "guide",
       "outbound": [
         "guide-apa-itu-design-and-build",
+        "guide-gambar-kerja-vs-gambar-desain",
         "guide-keuntungan-design-and-build",
         "guide-koordinasi-arsitektur-struktur-mep",
-        "svc-bangun-bangunan-komersial",
-        "svc-bangun-rumah",
         "svc-design-and-build",
         "svc-interior-fit-out"
       ],
       "inbound": [
         "guide-apa-itu-design-and-build",
-        "guide-keuntungan-design-and-build"
+        "guide-gambar-kerja-vs-gambar-desain",
+        "guide-keuntungan-design-and-build",
+        "guide-koordinasi-arsitektur-struktur-mep",
+        "guide-shop-drawing-konstruksi",
+        "loc-contoh-wilayah",
+        "loc-jawa-timur",
+        "sec-contoh-sektor",
+        "svc-contoh-layanan",
+        "svc-design-and-build",
+        "svc-interior-fit-out"
       ],
       "related": [
         {
@@ -2776,16 +2798,16 @@
           "score": 40
         },
         {
-          "id": "svc-design-and-build",
-          "score": 28
+          "id": "guide-apa-itu-design-and-build",
+          "score": 35
         },
         {
-          "id": "svc-bangun-bangunan-komersial",
-          "score": 20
+          "id": "guide-gambar-kerja-vs-gambar-desain",
+          "score": 35
         },
         {
-          "id": "svc-bangun-rumah",
-          "score": 20
+          "id": "guide-keuntungan-design-and-build",
+          "score": 35
         }
       ]
     },
@@ -2816,7 +2838,13 @@
         "guide-pengendalian-biaya-proyek",
         "guide-pengendalian-cashflow-proyek",
         "guide-tugas-manajemen-konstruksi",
-        "guide-value-engineering-untuk-mengendalikan-biaya"
+        "guide-value-engineering-untuk-mengendalikan-biaya",
+        "loc-contoh-wilayah",
+        "sec-contoh-sektor",
+        "svc-contoh-layanan",
+        "svc-pengendalian-cashflow-proyek",
+        "svc-pengendalian-jadwal-proyek",
+        "svc-quality-control-konstruksi"
       ],
       "related": [
         {
@@ -2856,7 +2884,9 @@
         "guide-apa-itu-manajemen-konstruksi",
         "guide-manajemen-konstruksi-vs-kontraktor",
         "guide-owner-representative-proyek-konstruksi",
-        "guide-tugas-manajemen-konstruksi"
+        "guide-tugas-manajemen-konstruksi",
+        "svc-pengendalian-jadwal-proyek",
+        "svc-quality-control-konstruksi"
       ],
       "related": [
         {
@@ -2895,7 +2925,8 @@
         "guide-apa-itu-manajemen-konstruksi",
         "guide-pengendalian-biaya-proyek",
         "guide-pengendalian-cashflow-proyek",
-        "guide-value-engineering-untuk-mengendalikan-biaya"
+        "guide-value-engineering-untuk-mengendalikan-biaya",
+        "svc-estimasi-biaya-konstruksi"
       ],
       "related": [
         {
@@ -2936,26 +2967,16 @@
         "guide-biaya-bangun-restoran",
         "guide-biaya-bangun-ruko",
         "guide-tahapan-proyek-bangunan-komersial",
-        "loc-contoh-wilayah",
-        "loc-gresik",
-        "loc-pasuruan",
-        "page-wilayah",
         "sec-cafe",
-        "sec-contoh-sektor",
         "sec-gudang",
         "sec-hotel",
         "sec-kantor",
         "sec-klinik",
         "sec-kos",
-        "sec-masjid",
         "sec-pabrik",
         "sec-restoran",
-        "sec-ruko",
-        "sec-sekolah",
-        "sec-showroom-retail",
         "sec-villa",
-        "svc-bangun-bangunan-komersial",
-        "svc-contoh-layanan"
+        "svc-bangun-bangunan-komersial"
       ],
       "related": [
         {
@@ -2992,26 +3013,10 @@
       "inbound": [
         "guide-biaya-bangun-pabrik",
         "guide-tahapan-proyek-bangunan-komersial",
-        "loc-contoh-wilayah",
         "loc-gresik",
         "loc-pasuruan",
-        "page-wilayah",
-        "sec-cafe",
-        "sec-contoh-sektor",
-        "sec-gudang",
-        "sec-hotel",
-        "sec-kantor",
-        "sec-klinik",
-        "sec-kos",
-        "sec-masjid",
-        "sec-pabrik",
-        "sec-restoran",
-        "sec-ruko",
-        "sec-sekolah",
-        "sec-showroom-retail",
         "sec-villa",
-        "svc-bangun-bangunan-komersial",
-        "svc-contoh-layanan"
+        "svc-bangun-bangunan-komersial"
       ],
       "related": [
         {
@@ -3053,24 +3058,8 @@
         "guide-biaya-bangun-restoran",
         "guide-biaya-bangun-ruko",
         "guide-tahapan-proyek-bangunan-komersial",
-        "loc-contoh-wilayah",
         "loc-surabaya",
-        "sec-cafe",
-        "sec-contoh-sektor",
-        "sec-gudang",
-        "sec-hotel",
-        "sec-kantor",
-        "sec-klinik",
-        "sec-kos",
-        "sec-masjid",
-        "sec-pabrik",
-        "sec-restoran",
-        "sec-ruko",
-        "sec-sekolah",
-        "sec-showroom-retail",
-        "sec-villa",
-        "svc-bangun-bangunan-komersial",
-        "svc-contoh-layanan"
+        "sec-villa"
       ],
       "related": [
         {
@@ -3110,7 +3099,20 @@
       "inbound": [
         "guide-biaya-bangun-masjid",
         "guide-biaya-bangun-sekolah",
-        "guide-tahapan-proyek-bangunan-komersial"
+        "guide-tahapan-proyek-bangunan-komersial",
+        "page-wilayah",
+        "sec-cafe",
+        "sec-gudang",
+        "sec-hotel",
+        "sec-kantor",
+        "sec-klinik",
+        "sec-kos",
+        "sec-masjid",
+        "sec-pabrik",
+        "sec-restoran",
+        "sec-ruko",
+        "sec-sekolah",
+        "sec-showroom-retail"
       ],
       "related": [
         {
@@ -3148,21 +3150,9 @@
       "inbound": [
         "guide-biaya-bangun-ruko",
         "guide-tahapan-proyek-bangunan-komersial",
-        "loc-contoh-wilayah",
         "loc-sidoarjo",
         "loc-surabaya",
-        "sec-cafe",
-        "sec-contoh-sektor",
-        "sec-gudang",
-        "sec-hotel",
-        "sec-kantor",
-        "sec-klinik",
-        "sec-kos",
-        "sec-pabrik",
-        "sec-restoran",
-        "sec-villa",
-        "svc-bangun-bangunan-komersial",
-        "svc-contoh-layanan"
+        "sec-villa"
       ],
       "related": [
         {
@@ -3201,10 +3191,7 @@
       "inbound": [
         "guide-biaya-bangun-klinik",
         "guide-biaya-bangun-sekolah",
-        "guide-tahapan-proyek-bangunan-komersial",
-        "svc-building-maintenance",
-        "svc-corrective-maintenance-bangunan",
-        "svc-preventive-maintenance-bangunan"
+        "guide-tahapan-proyek-bangunan-komersial"
       ],
       "related": [
         {
@@ -3241,7 +3228,23 @@
       ],
       "inbound": [
         "guide-biaya-bangun-gudang",
-        "guide-tahapan-proyek-bangunan-komersial"
+        "guide-tahapan-proyek-bangunan-komersial",
+        "loc-gresik",
+        "loc-pasuruan",
+        "page-wilayah",
+        "sec-cafe",
+        "sec-gudang",
+        "sec-hotel",
+        "sec-kantor",
+        "sec-klinik",
+        "sec-kos",
+        "sec-masjid",
+        "sec-pabrik",
+        "sec-restoran",
+        "sec-ruko",
+        "sec-sekolah",
+        "sec-showroom-retail",
+        "svc-bangun-bangunan-komersial"
       ],
       "related": [
         {
@@ -3282,7 +3285,20 @@
         "guide-biaya-bangun-cafe",
         "guide-biaya-bangun-kantor",
         "guide-biaya-bangun-ruko",
-        "guide-tahapan-proyek-bangunan-komersial"
+        "guide-tahapan-proyek-bangunan-komersial",
+        "sec-cafe",
+        "sec-gudang",
+        "sec-hotel",
+        "sec-kantor",
+        "sec-klinik",
+        "sec-kos",
+        "sec-masjid",
+        "sec-pabrik",
+        "sec-restoran",
+        "sec-ruko",
+        "sec-sekolah",
+        "sec-showroom-retail",
+        "svc-bangun-bangunan-komersial"
       ],
       "related": [
         {
@@ -3501,7 +3517,6 @@
         "guide-kontrak-kerja-konstruksi-rumah",
         "guide-kontraktor-vs-tukang",
         "guide-tahapan-bangun-rumah-dari-nol",
-        "loc-jawa-timur",
         "loc-lamongan",
         "loc-malang",
         "loc-mojokerto",
@@ -3552,7 +3567,6 @@
         "guide-kontrak-kerja-konstruksi-rumah",
         "guide-kontraktor-vs-tukang",
         "guide-tahapan-bangun-rumah-dari-nol",
-        "loc-jawa-timur",
         "loc-lamongan",
         "loc-malang",
         "loc-mojokerto",
@@ -3607,7 +3621,6 @@
         "guide-renovasi-total-vs-renovasi-sebagian",
         "guide-risiko-pembengkakan-biaya-renovasi",
         "guide-tanda-rumah-perlu-perkuatan-struktur",
-        "loc-jawa-timur",
         "lp-renovasi-rumah-surabaya"
       ],
       "related": [
@@ -3777,10 +3790,10 @@
       "outbound": [
         "guide-apa-itu-building-maintenance",
         "guide-jadwal-preventive-maintenance-bangunan",
+        "guide-kontrak-building-maintenance",
         "guide-perawatan-atap-bangunan",
         "guide-perawatan-fasad-bangunan",
         "guide-perawatan-mep-bangunan",
-        "sec-kantor",
         "svc-building-maintenance",
         "svc-corrective-maintenance-bangunan",
         "svc-preventive-maintenance-bangunan"
@@ -3788,9 +3801,13 @@
       "inbound": [
         "guide-apa-itu-building-maintenance",
         "guide-jadwal-preventive-maintenance-bangunan",
+        "guide-kontrak-building-maintenance",
         "guide-perawatan-atap-bangunan",
         "guide-perawatan-fasad-bangunan",
-        "guide-perawatan-mep-bangunan"
+        "guide-perawatan-mep-bangunan",
+        "guide-preventive-vs-corrective-maintenance",
+        "svc-building-maintenance",
+        "svc-corrective-maintenance-bangunan"
       ],
       "related": [
         {
@@ -3802,12 +3819,12 @@
           "score": 40
         },
         {
-          "id": "svc-building-maintenance",
-          "score": 28
+          "id": "guide-apa-itu-building-maintenance",
+          "score": 35
         },
         {
-          "id": "sec-kantor",
-          "score": 20
+          "id": "guide-kontrak-building-maintenance",
+          "score": 35
         }
       ]
     },
@@ -3936,17 +3953,21 @@
       "type": "guide",
       "outbound": [
         "guide-apa-itu-design-and-build",
+        "guide-apa-itu-interior-fit-out",
+        "guide-keuntungan-design-and-build",
         "guide-koordinasi-arsitektur-struktur-mep",
         "guide-shop-drawing-konstruksi",
-        "svc-bangun-bangunan-komersial",
-        "svc-bangun-rumah",
         "svc-design-and-build",
         "svc-interior-fit-out"
       ],
       "inbound": [
         "guide-apa-itu-design-and-build",
+        "guide-apa-itu-interior-fit-out",
+        "guide-keuntungan-design-and-build",
         "guide-koordinasi-arsitektur-struktur-mep",
-        "guide-shop-drawing-konstruksi"
+        "guide-shop-drawing-konstruksi",
+        "svc-design-and-build",
+        "svc-interior-fit-out"
       ],
       "related": [
         {
@@ -3954,16 +3975,16 @@
           "score": 40
         },
         {
-          "id": "svc-design-and-build",
-          "score": 28
+          "id": "guide-apa-itu-design-and-build",
+          "score": 35
         },
         {
-          "id": "svc-bangun-bangunan-komersial",
-          "score": 20
+          "id": "guide-apa-itu-interior-fit-out",
+          "score": 35
         },
         {
-          "id": "svc-bangun-rumah",
-          "score": 20
+          "id": "guide-keuntungan-design-and-build",
+          "score": 35
         }
       ]
     },
@@ -3975,7 +3996,6 @@
         "guide-apa-itu-building-maintenance",
         "guide-checklist-inspeksi-gedung",
         "guide-preventive-vs-corrective-maintenance",
-        "svc-audit-biaya-proyek",
         "svc-building-maintenance",
         "svc-corrective-maintenance-bangunan",
         "svc-preventive-maintenance-bangunan"
@@ -3984,12 +4004,17 @@
         "guide-apa-itu-building-maintenance",
         "guide-checklist-inspeksi-gedung",
         "guide-kontrak-building-maintenance",
-        "guide-preventive-vs-corrective-maintenance"
+        "guide-preventive-vs-corrective-maintenance",
+        "svc-preventive-maintenance-bangunan"
       ],
       "related": [
         {
           "id": "svc-corrective-maintenance-bangunan",
           "score": 40
+        },
+        {
+          "id": "guide-preventive-vs-corrective-maintenance",
+          "score": 35
         },
         {
           "id": "svc-building-maintenance",
@@ -3998,10 +4023,6 @@
         {
           "id": "svc-preventive-maintenance-bangunan",
           "score": 28
-        },
-        {
-          "id": "svc-audit-biaya-proyek",
-          "score": 8
         }
       ]
     },
@@ -4012,15 +4033,17 @@
       "outbound": [
         "guide-apa-itu-design-and-build",
         "guide-apa-itu-interior-fit-out",
+        "guide-gambar-kerja-vs-gambar-desain",
         "guide-koordinasi-arsitektur-struktur-mep",
-        "svc-bangun-bangunan-komersial",
-        "svc-bangun-rumah",
         "svc-design-and-build",
         "svc-interior-fit-out"
       ],
       "inbound": [
         "guide-apa-itu-design-and-build",
-        "guide-apa-itu-interior-fit-out"
+        "guide-apa-itu-interior-fit-out",
+        "guide-gambar-kerja-vs-gambar-desain",
+        "svc-design-and-build",
+        "svc-interior-fit-out"
       ],
       "related": [
         {
@@ -4028,16 +4051,16 @@
           "score": 40
         },
         {
-          "id": "svc-design-and-build",
-          "score": 28
+          "id": "guide-apa-itu-design-and-build",
+          "score": 35
         },
         {
-          "id": "svc-bangun-bangunan-komersial",
-          "score": 20
+          "id": "guide-apa-itu-interior-fit-out",
+          "score": 35
         },
         {
-          "id": "svc-bangun-rumah",
-          "score": 20
+          "id": "guide-gambar-kerja-vs-gambar-desain",
+          "score": 35
         }
       ]
     },
@@ -4047,16 +4070,18 @@
       "type": "guide",
       "outbound": [
         "guide-apa-itu-building-maintenance",
+        "guide-checklist-inspeksi-gedung",
         "guide-jadwal-preventive-maintenance-bangunan",
         "guide-preventive-vs-corrective-maintenance",
-        "sec-kantor",
         "svc-building-maintenance",
         "svc-corrective-maintenance-bangunan",
         "svc-preventive-maintenance-bangunan"
       ],
       "inbound": [
         "guide-apa-itu-building-maintenance",
-        "guide-preventive-vs-corrective-maintenance"
+        "guide-checklist-inspeksi-gedung",
+        "guide-preventive-vs-corrective-maintenance",
+        "svc-building-maintenance"
       ],
       "related": [
         {
@@ -4068,12 +4093,12 @@
           "score": 40
         },
         {
-          "id": "svc-building-maintenance",
-          "score": 28
+          "id": "guide-apa-itu-building-maintenance",
+          "score": 35
         },
         {
-          "id": "sec-kantor",
-          "score": 20
+          "id": "guide-checklist-inspeksi-gedung",
+          "score": 35
         }
       ]
     },
@@ -4158,10 +4183,9 @@
       "type": "guide",
       "outbound": [
         "guide-apa-itu-design-and-build",
+        "guide-apa-itu-interior-fit-out",
         "guide-gambar-kerja-vs-gambar-desain",
         "guide-shop-drawing-konstruksi",
-        "svc-bangun-bangunan-komersial",
-        "svc-bangun-rumah",
         "svc-design-and-build",
         "svc-interior-fit-out"
       ],
@@ -4178,16 +4202,16 @@
           "score": 40
         },
         {
-          "id": "svc-design-and-build",
-          "score": 28
+          "id": "guide-apa-itu-design-and-build",
+          "score": 35
         },
         {
-          "id": "svc-bangun-bangunan-komersial",
-          "score": 20
+          "id": "guide-apa-itu-interior-fit-out",
+          "score": 35
         },
         {
-          "id": "svc-bangun-rumah",
-          "score": 20
+          "id": "guide-gambar-kerja-vs-gambar-desain",
+          "score": 35
         }
       ]
     },
@@ -4210,7 +4234,10 @@
         "guide-apa-itu-manajemen-konstruksi",
         "guide-apa-itu-pengawasan-proyek",
         "guide-owner-representative-proyek-konstruksi",
-        "guide-tugas-manajemen-konstruksi"
+        "guide-tugas-manajemen-konstruksi",
+        "svc-pengendalian-cashflow-proyek",
+        "svc-pengendalian-jadwal-proyek",
+        "svc-quality-control-konstruksi"
       ],
       "related": [
         {
@@ -4299,7 +4326,8 @@
         "guide-apa-itu-manajemen-konstruksi",
         "guide-apa-itu-pengawasan-proyek",
         "guide-manajemen-konstruksi-vs-kontraktor",
-        "guide-tugas-manajemen-konstruksi"
+        "guide-tugas-manajemen-konstruksi",
+        "svc-owner-representative"
       ],
       "related": [
         {
@@ -4339,7 +4367,10 @@
         "guide-apa-itu-manajemen-konstruksi",
         "guide-apa-itu-value-engineering-konstruksi",
         "guide-pengendalian-cashflow-proyek",
-        "guide-value-engineering-untuk-mengendalikan-biaya"
+        "guide-value-engineering-untuk-mengendalikan-biaya",
+        "svc-audit-biaya-proyek",
+        "svc-pengendalian-cashflow-proyek",
+        "svc-penyusunan-rab"
       ],
       "related": [
         {
@@ -4376,7 +4407,8 @@
       ],
       "inbound": [
         "guide-apa-itu-manajemen-konstruksi",
-        "guide-pengendalian-biaya-proyek"
+        "guide-pengendalian-biaya-proyek",
+        "svc-pengendalian-cashflow-proyek"
       ],
       "related": [
         {
@@ -4407,7 +4439,6 @@
         "guide-perawatan-fasad-bangunan",
         "guide-perawatan-mep-bangunan",
         "guide-renovasi-atap-bocor",
-        "sec-kantor",
         "svc-building-maintenance",
         "svc-corrective-maintenance-bangunan",
         "svc-preventive-maintenance-bangunan"
@@ -4416,7 +4447,8 @@
         "guide-apa-itu-building-maintenance",
         "guide-checklist-inspeksi-gedung",
         "guide-perawatan-fasad-bangunan",
-        "guide-perawatan-mep-bangunan"
+        "guide-perawatan-mep-bangunan",
+        "svc-building-maintenance"
       ],
       "related": [
         {
@@ -4428,12 +4460,12 @@
           "score": 40
         },
         {
-          "id": "svc-building-maintenance",
-          "score": 28
+          "id": "guide-apa-itu-building-maintenance",
+          "score": 35
         },
         {
-          "id": "sec-kantor",
-          "score": 20
+          "id": "guide-checklist-inspeksi-gedung",
+          "score": 35
         }
       ]
     },
@@ -4447,7 +4479,6 @@
         "guide-perawatan-atap-bangunan",
         "guide-perawatan-mep-bangunan",
         "guide-renovasi-fasad-rumah",
-        "sec-kantor",
         "svc-building-maintenance",
         "svc-corrective-maintenance-bangunan",
         "svc-preventive-maintenance-bangunan"
@@ -4468,12 +4499,12 @@
           "score": 40
         },
         {
-          "id": "svc-building-maintenance",
-          "score": 28
+          "id": "guide-apa-itu-building-maintenance",
+          "score": 35
         },
         {
-          "id": "sec-kantor",
-          "score": 20
+          "id": "guide-checklist-inspeksi-gedung",
+          "score": 35
         }
       ]
     },
@@ -4486,7 +4517,6 @@
         "guide-checklist-inspeksi-gedung",
         "guide-perawatan-atap-bangunan",
         "guide-perawatan-fasad-bangunan",
-        "sec-kantor",
         "svc-building-maintenance",
         "svc-corrective-maintenance-bangunan",
         "svc-preventive-maintenance-bangunan"
@@ -4507,12 +4537,12 @@
           "score": 40
         },
         {
-          "id": "svc-building-maintenance",
-          "score": 28
+          "id": "guide-apa-itu-building-maintenance",
+          "score": 35
         },
         {
-          "id": "sec-kantor",
-          "score": 20
+          "id": "guide-checklist-inspeksi-gedung",
+          "score": 35
         }
       ]
     },
@@ -4522,9 +4552,9 @@
       "type": "guide",
       "outbound": [
         "guide-apa-itu-building-maintenance",
+        "guide-checklist-inspeksi-gedung",
         "guide-jadwal-preventive-maintenance-bangunan",
         "guide-kontrak-building-maintenance",
-        "sec-kantor",
         "svc-building-maintenance",
         "svc-corrective-maintenance-bangunan",
         "svc-preventive-maintenance-bangunan"
@@ -4532,7 +4562,9 @@
       "inbound": [
         "guide-apa-itu-building-maintenance",
         "guide-jadwal-preventive-maintenance-bangunan",
-        "guide-kontrak-building-maintenance"
+        "guide-kontrak-building-maintenance",
+        "svc-corrective-maintenance-bangunan",
+        "svc-preventive-maintenance-bangunan"
       ],
       "related": [
         {
@@ -4544,12 +4576,12 @@
           "score": 40
         },
         {
-          "id": "svc-building-maintenance",
-          "score": 28
+          "id": "guide-apa-itu-building-maintenance",
+          "score": 35
         },
         {
-          "id": "sec-kantor",
-          "score": 20
+          "id": "guide-checklist-inspeksi-gedung",
+          "score": 35
         }
       ]
     },
@@ -4893,10 +4925,9 @@
       "type": "guide",
       "outbound": [
         "guide-apa-itu-design-and-build",
+        "guide-apa-itu-interior-fit-out",
         "guide-gambar-kerja-vs-gambar-desain",
         "guide-koordinasi-arsitektur-struktur-mep",
-        "svc-bangun-bangunan-komersial",
-        "svc-bangun-rumah",
         "svc-design-and-build",
         "svc-interior-fit-out"
       ],
@@ -4911,16 +4942,16 @@
           "score": 40
         },
         {
-          "id": "svc-design-and-build",
-          "score": 28
+          "id": "guide-apa-itu-design-and-build",
+          "score": 35
         },
         {
-          "id": "svc-bangun-bangunan-komersial",
-          "score": 20
+          "id": "guide-apa-itu-interior-fit-out",
+          "score": 35
         },
         {
-          "id": "svc-bangun-rumah",
-          "score": 20
+          "id": "guide-gambar-kerja-vs-gambar-desain",
+          "score": 35
         }
       ]
     },
@@ -5014,25 +5045,23 @@
         "guide-biaya-bangun-ruko",
         "guide-biaya-bangun-sekolah",
         "loc-gresik",
-        "loc-pasuruan",
-        "svc-design-and-build",
-        "svc-interior-fit-out"
+        "loc-pasuruan"
       ],
       "related": [
         {
+          "id": "guide-biaya-bangun-klinik",
+          "score": 43
+        },
+        {
+          "id": "guide-biaya-bangun-pabrik",
+          "score": 43
+        },
+        {
+          "id": "guide-biaya-bangun-restoran",
+          "score": 43
+        },
+        {
           "id": "guide-biaya-bangun-cafe",
-          "score": 43
-        },
-        {
-          "id": "guide-biaya-bangun-gudang",
-          "score": 43
-        },
-        {
-          "id": "guide-biaya-bangun-kantor",
-          "score": 43
-        },
-        {
-          "id": "guide-biaya-bangun-kos",
           "score": 43
         }
       ]
@@ -5099,7 +5128,9 @@
         "guide-apa-itu-manajemen-konstruksi",
         "guide-apa-itu-pengawasan-proyek",
         "guide-manajemen-konstruksi-vs-kontraktor",
-        "guide-owner-representative-proyek-konstruksi"
+        "guide-owner-representative-proyek-konstruksi",
+        "svc-pengendalian-jadwal-proyek",
+        "svc-quality-control-konstruksi"
       ],
       "related": [
         {
@@ -5138,7 +5169,12 @@
       "inbound": [
         "guide-apa-itu-manajemen-konstruksi",
         "guide-apa-itu-value-engineering-konstruksi",
-        "guide-pengendalian-biaya-proyek"
+        "guide-pengendalian-biaya-proyek",
+        "svc-audit-biaya-proyek",
+        "svc-estimasi-biaya-konstruksi",
+        "svc-pengendalian-biaya-proyek",
+        "svc-penyusunan-rab",
+        "svc-value-engineering"
       ],
       "related": [
         {
@@ -5422,7 +5458,7 @@
       "route": "/lp/building-maintenance",
       "type": "landing",
       "outbound": [
-        "svc-audit-biaya-proyek",
+        "guide-apa-itu-building-maintenance",
         "svc-building-maintenance",
         "svc-corrective-maintenance-bangunan",
         "svc-preventive-maintenance-bangunan"
@@ -5442,8 +5478,8 @@
           "score": 22
         },
         {
-          "id": "svc-audit-biaya-proyek",
-          "score": 2
+          "id": "guide-apa-itu-building-maintenance",
+          "score": 20
         }
       ]
     },

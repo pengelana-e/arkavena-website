@@ -9,3 +9,4 @@ export function JsonLd({ data }: { data: unknown }) {
     />
   );
 }
+

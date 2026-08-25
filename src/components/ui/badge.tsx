@@ -7,17 +7,17 @@ export interface BadgeProps extends React.HTMLAttributes<HTMLDivElement> {
 
 export function Badge({ className, variant = 'default', ...props }: BadgeProps) {
   const variants = {
-    default: 'bg-[#1C2D38] text-white',
-    success: 'bg-[#25775A]/10 text-[#25775A] border border-[#25775A]/20',
-    warning: 'bg-[#A76B1F]/10 text-[#A76B1F] border border-[#A76B1F]/20',
-    error: 'bg-[#A33C3C]/10 text-[#A33C3C] border border-[#A33C3C]/20',
-    neutral: 'bg-white text-[#68757D] border border-[#E8DED0]',
+    default: 'bg-inverse text-white',
+    success: 'bg-[var(--signal-ok)]/10 text-[var(--signal-ok)] border border-[var(--signal-ok)]/20',
+    warning: 'bg-[var(--signal-hold)]/10 text-[var(--signal-hold)] border border-[var(--signal-hold)]/20',
+    error: 'bg-[var(--signal-risk)]/10 text-[var(--signal-risk)] border border-[var(--signal-risk)]/20',
+    neutral: 'bg-white text-text-secondary border border-border',
   };
 
   return (
     <div
       className={cn(
-        'inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-[#B88A4A] focus:ring-offset-2',
+        'inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2',
         variants[variant],
         className
       )}
@@ -25,3 +25,5 @@ export function Badge({ className, variant = 'default', ...props }: BadgeProps) 
     />
   );
 }
+
+

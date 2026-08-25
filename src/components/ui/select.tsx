@@ -18,7 +18,7 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
         {label && (
           <label
             htmlFor={selectId}
-            className="mb-2 block text-sm font-medium text-[#0E1B26]"
+            className="mb-2 block text-sm font-medium text-text"
           >
             {label}
           </label>
@@ -27,8 +27,8 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
           <select
             id={selectId}
             className={cn(
-              'flex h-11 w-full appearance-none rounded-md border border-[#E8DED0] bg-white px-3 py-2 pr-10 text-sm text-[#0E1B26] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B88A4A] disabled:cursor-not-allowed disabled:opacity-50 transition-colors',
-              error && 'border-[#A33C3C] focus-visible:ring-[#A33C3C]',
+              'flex h-11 w-full appearance-none rounded-md border border-border bg-white px-3 py-2 pr-10 text-sm text-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent disabled:cursor-not-allowed disabled:opacity-50 transition-colors',
+              error && 'border-[var(--signal-risk)] focus-visible:ring-[#A33C3C]',
               className
             )}
             ref={ref}
@@ -41,14 +41,16 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
               </option>
             ))}
           </select>
-          <ChevronDown className="pointer-events-none absolute right-3 top-3 h-5 w-5 text-[#68757D]" />
+          <ChevronDown className="pointer-events-none absolute right-3 top-3 h-5 w-5 text-text-secondary" />
         </div>
-        {error && <p className="mt-1 text-sm text-[#A33C3C]">{error}</p>}
+        {error && <p className="mt-1 text-sm text-[var(--signal-risk)]">{error}</p>}
         {helperText && !error && (
-          <p className="mt-1 text-sm text-[#68757D]">{helperText}</p>
+          <p className="mt-1 text-sm text-text-secondary">{helperText}</p>
         )}
       </div>
     );
   }
 );
 Select.displayName = 'Select';
+
+

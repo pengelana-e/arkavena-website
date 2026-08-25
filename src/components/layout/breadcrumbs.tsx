@@ -31,9 +31,9 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <nav aria-label="Breadcrumb" className="mb-4">
-        <ol className="flex items-center space-x-2 text-sm text-[#68757D]">
+        <ol className="flex items-center space-x-2 text-sm text-text-secondary">
           <li>
-            <Link href="/" className="hover:text-[#B88A4A] transition-colors focus-visible:outline-none focus-visible:underline">
+            <Link href="/" className="hover:text-accent transition-colors focus-visible:outline-none focus-visible:underline">
               Beranda
             </Link>
           </li>
@@ -44,11 +44,11 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
               </li>
               <li>
                 {index === items.length - 1 ? (
-                  <span className="text-[#0E1B26] font-medium" aria-current="page">
+                  <span className="text-text font-medium" aria-current="page">
                     {item.label}
                   </span>
                 ) : (
-                  <Link href={item.href} className="hover:text-[#B88A4A] transition-colors focus-visible:outline-none focus-visible:underline">
+                  <Link href={item.href} className="hover:text-accent transition-colors focus-visible:outline-none focus-visible:underline">
                     {item.label}
                   </Link>
                 )}
@@ -60,3 +60,5 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
     </>
   );
 }
+
+

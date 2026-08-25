@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Space_Grotesk, Inter, IBM_Plex_Mono } from "next/font/google";
+import { Space_Grotesk, IBM_Plex_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/config/site";
 import { SiteHeader, SiteFooter, SiteWhatsAppButton } from "@/components/site-chrome";
@@ -10,20 +10,21 @@ import { buildSiteEntityGraph } from "@/lib/seo/schema-builders";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  variable: "--font-display",
   display: "swap",
-  weight: ["500", "700"],
+  weight: ["500", "600", "700"],
 });
 
-const inter = Inter({
+const ibmPlexSans = IBM_Plex_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-body",
   display: "swap",
+  weight: ["400", "500", "600"],
 });
 
-const ibmPlexMono = IBM_Plex_Mono({
+const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
-  variable: "--font-ibm-plex-mono",
+  variable: "--font-mono",
   display: "swap",
   weight: ["500"],
 });
@@ -80,7 +81,7 @@ export default function RootLayout({
   return (
     <html
       lang="id"
-      className={`${spaceGrotesk.variable} ${inter.variable} ${ibmPlexMono.variable}`}
+      className={`${spaceGrotesk.variable} ${ibmPlexSans.variable} ${jetbrainsMono.variable}`}
     >
       <head>
         {/*
@@ -90,7 +91,7 @@ export default function RootLayout({
         */}
         <JsonLd data={siteEntityGraph} />
       </head>
-      <body className="min-h-screen flex flex-col bg-[#ECE8E1] text-[#14171B] antialiased">
+      <body className="min-h-screen flex flex-col bg-bg text-text antialiased">
         <AnalyticsScripts gtmId={gtmId} gaId={gaId} />
         <a href="#main-content" className="skip-to-content">
           Langsung ke konten utama

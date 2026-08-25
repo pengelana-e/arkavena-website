@@ -11,8 +11,8 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(
       <div
         ref={ref}
         className={cn(
-          'rounded-lg border border-[#E8DED0] bg-white text-[#26333C] shadow-sm',
-          hover && 'transition-shadow hover:shadow-md hover:border-[#B88A4A]/30',
+          'rounded-lg border border-border bg-white text-text-secondary shadow-sm',
+          hover && 'transition-shadow hover:shadow-md hover:border-accent/30',
           className
         )}
         {...props}
@@ -37,7 +37,7 @@ export const CardTitle = React.forwardRef<HTMLHeadingElement, React.HTMLAttribut
   ({ className, ...props }, ref) => (
     <h3
       ref={ref}
-      className={cn('font-[family-name:var(--font-space-grotesk)] text-xl font-semibold leading-none tracking-tight text-[#0E1B26]', className)}
+      className={cn('font-display text-xl font-semibold leading-none tracking-tight text-text', className)}
       {...props}
     />
   )
@@ -50,3 +50,5 @@ export const CardContent = React.forwardRef<HTMLDivElement, React.HTMLAttributes
   )
 );
 CardContent.displayName = 'CardContent';
+
+

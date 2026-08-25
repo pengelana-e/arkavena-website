@@ -20,14 +20,14 @@ export function SuccessState({
 }: SuccessStateProps) {
   return (
     <div 
-      className={cn('flex flex-col items-center justify-center p-8 text-center rounded-lg bg-[#25775A]/5 border border-[#25775A]/20', className)}
+      className={cn('flex flex-col items-center justify-center p-8 text-center rounded-lg bg-[var(--signal-ok)]/5 border border-[var(--signal-ok)]/20', className)}
       {...props}
     >
-      <div className="h-12 w-12 rounded-full bg-[#25775A]/10 flex items-center justify-center mb-4">
-        <CheckCircle2 className="h-6 w-6 text-[#25775A]" />
+      <div className="h-12 w-12 rounded-full bg-[var(--signal-ok)]/10 flex items-center justify-center mb-4">
+        <CheckCircle2 className="h-6 w-6 text-[var(--signal-ok)]" />
       </div>
-      <h3 className="font-[family-name:var(--font-space-grotesk)] text-lg font-semibold text-[#0E1B26] mb-2">{title}</h3>
-      <p className="text-[#68757D] text-sm max-w-sm mb-6">{message}</p>
+      <h3 className="font-display text-lg font-semibold text-text mb-2">{title}</h3>
+      <p className="text-text-secondary text-sm max-w-sm mb-6">{message}</p>
       {actionText && onAction && (
         <Button variant="primary" onClick={onAction}>
           {actionText}
@@ -36,3 +36,5 @@ export function SuccessState({
     </div>
   );
 }
+
+

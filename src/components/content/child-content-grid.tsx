@@ -21,7 +21,7 @@ export function ChildContentGrid({ title, items }: ChildContentGridProps) {
 
   return (
     <section className="my-10">
-      <h2 className="mb-5 font-[family-name:var(--font-space-grotesk)] text-2xl font-bold text-[#0E1B26]">
+      <h2 className="mb-5 font-display text-2xl font-bold text-text">
         {title}
       </h2>
       <ul className="grid gap-5 sm:grid-cols-2">
@@ -29,12 +29,12 @@ export function ChildContentGrid({ title, items }: ChildContentGridProps) {
           <li key={item.id}>
             <Link
               href={item.route}
-              className="block h-full rounded-lg border border-[#E8DED0] bg-white p-6 transition-colors hover:border-[#B88A4A]/40"
+              className="block h-full rounded-lg border border-border bg-white p-6 transition-colors hover:border-accent/40"
             >
-              <span className="font-[family-name:var(--font-space-grotesk)] text-lg font-semibold text-[#0E1B26]">
+              <span className="font-display text-lg font-semibold text-text">
                 {item.title}
               </span>
-              <span className="mt-2 block leading-relaxed text-[#68757D]">
+              <span className="mt-2 block leading-relaxed text-text-secondary">
                 {item.excerpt}
               </span>
             </Link>
@@ -44,3 +44,5 @@ export function ChildContentGrid({ title, items }: ChildContentGridProps) {
     </section>
   );
 }
+
+

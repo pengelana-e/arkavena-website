@@ -25,18 +25,20 @@ export function SectionHeader({
   return (
     <div className={cn('flex flex-col gap-4 max-w-3xl', alignments[align], className)} {...props}>
       {eyebrow && (
-        <span className="text-sm font-bold uppercase tracking-wider text-[#B88A4A]">
+        <span className="text-sm font-bold uppercase tracking-wider text-accent">
           {eyebrow}
         </span>
       )}
-      <h2 className="font-[family-name:var(--font-space-grotesk)] text-3xl font-bold tracking-tight text-[#0E1B26] sm:text-4xl">
+      <h2 className="font-display text-3xl font-bold tracking-tight text-text sm:text-4xl">
         {title}
       </h2>
       {description && (
-        <p className="text-lg text-[#68757D]">
+        <p className="text-lg text-text-secondary">
           {description}
         </p>
       )}
     </div>
   );
 }
+
+

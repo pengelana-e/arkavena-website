@@ -81,3 +81,4 @@ gtag('config', '${gaId}', { page_path: window.location.pathname });`,
 
   return null;
 }
+

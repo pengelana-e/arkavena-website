@@ -21,7 +21,7 @@ export function BeforeAfter({ before, after, caption }: BeforeAfterProps) {
         ].map(({ label, image }) => (
           <div
             key={label}
-            className="overflow-hidden rounded-lg border border-[#E8DED0] bg-white"
+            className="overflow-hidden rounded-lg border border-border bg-white"
           >
             <div className="relative aspect-[4/3]">
               <Image
@@ -32,15 +32,17 @@ export function BeforeAfter({ before, after, caption }: BeforeAfterProps) {
                 className="object-cover"
               />
             </div>
-            <p className="px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#68757D]">
+            <p className="px-4 py-2 text-xs font-bold uppercase tracking-wider text-text-secondary">
               {label}
             </p>
           </div>
         ))}
       </div>
       {caption && (
-        <figcaption className="mt-2 text-sm text-[#68757D]">{caption}</figcaption>
+        <figcaption className="mt-2 text-sm text-text-secondary">{caption}</figcaption>
       )}
     </figure>
   );
 }
+
+

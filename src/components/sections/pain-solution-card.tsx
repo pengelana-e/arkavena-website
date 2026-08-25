@@ -15,23 +15,23 @@ export function PainSolutionCard({ painPoint, solution, className }: PainSolutio
       <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#E8DED0]">
         <CardContent className="p-6 bg-white">
           <div className="flex items-start gap-4">
-            <div className="mt-1 bg-[#A33C3C]/10 p-2 rounded-full text-[#A33C3C]">
+            <div className="mt-1 bg-[var(--signal-risk)]/10 p-2 rounded-full text-[var(--signal-risk)]">
               <AlertCircle className="h-5 w-5" />
             </div>
             <div>
-              <h4 className="font-[family-name:var(--font-space-grotesk)] font-semibold text-[#A33C3C] mb-2">Masalah Umum</h4>
-              <p className="text-[#68757D] text-sm leading-relaxed">{painPoint}</p>
+              <h4 className="font-display font-semibold text-[var(--signal-risk)] mb-2">Masalah Umum</h4>
+              <p className="text-text-secondary text-sm leading-relaxed">{painPoint}</p>
             </div>
           </div>
         </CardContent>
         <CardContent className="p-6 bg-white">
           <div className="flex items-start gap-4">
-            <div className="mt-1 bg-[#25775A]/10 p-2 rounded-full text-[#25775A]">
+            <div className="mt-1 bg-[var(--signal-ok)]/10 p-2 rounded-full text-[var(--signal-ok)]">
               <CheckCircle2 className="h-5 w-5" />
             </div>
             <div>
-              <h4 className="font-[family-name:var(--font-space-grotesk)] font-semibold text-[#25775A] mb-2">Kontrol ARKAVENA</h4>
-              <p className="text-[#0E1B26] text-sm leading-relaxed font-medium">{solution}</p>
+              <h4 className="font-display font-semibold text-[var(--signal-ok)] mb-2">Kontrol ARKAVENA</h4>
+              <p className="text-text text-sm leading-relaxed font-medium">{solution}</p>
             </div>
           </div>
         </CardContent>
@@ -39,3 +39,5 @@ export function PainSolutionCard({ painPoint, solution, className }: PainSolutio
     </Card>
   );
 }
+
+

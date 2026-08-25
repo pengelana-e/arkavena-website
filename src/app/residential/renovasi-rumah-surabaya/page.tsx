@@ -42,16 +42,16 @@ export default function ServicePage() {
       <section className="bg-[#14171B] border-b border-white/10 py-5">
         <div className="max-w-5xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-[#E2A63C]">Overrun 0%</div>
-            <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Estimasi BOQ Presisi</div>
+            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-[#E2A63C]">ScopeLock</div>
+            <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Ruang lingkup dikunci di awal</div>
           </div>
           <div>
-            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-[#E2A63C]">100% On-Time</div>
-            <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Jadwal Terkendali</div>
+            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-[#E2A63C]">Change Order</div>
+            <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Perubahan disetujui tertulis</div>
           </div>
           <div>
             <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-[#E2A63C]">ProjectView</div>
-            <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Laporan Real-time</div>
+            <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Progres & keputusan tercatat</div>
           </div>
           <div>
             <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-[#E2A63C]">Surabaya+</div>
@@ -140,11 +140,11 @@ export default function ServicePage() {
       <section className="py-20 bg-[#14171B] text-white px-6">
         <div className="max-w-4xl mx-auto text-center space-y-8">
           <div className="p-8 bg-white/5 border border-white/10 rounded-2xl max-w-2xl mx-auto">
-            <p className="text-white/80 italic text-lg leading-relaxed mb-6">
-              "Transparansi laporan dan kejelasan biaya sejak awal membuat kami sangat tenang mengawasi proyek meski dari luar kota."
+            <p className="text-white/80 text-lg leading-relaxed mb-6">
+              Setiap perubahan pekerjaan dibahas, dicatat, dan disetujui tertulis sebelum dikerjakan &mdash; sehingga biaya akhir tidak pernah menjadi kejutan di akhir proyek.
             </p>
             <div className="text-xs font-[family-name:var(--font-ibm-plex-mono)] uppercase tracking-widest text-[#E2A63C]">
-              Pemilik Proyek • Surabaya
+              Cara Kerja ARKAVENA
             </div>
           </div>
 
@@ -159,7 +159,7 @@ export default function ServicePage() {
             <Link href="/assessment" className="w-full sm:w-auto inline-block bg-[#E2A63C] text-[#14171B] font-bold px-8 py-4 rounded-xl hover:bg-[#c9922f] transition-all text-center">
               Diskusikan Proyek Anda
             </Link>
-            <a href="https://wa.me/6281112345678" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-white/30 text-white font-medium px-8 py-4 rounded-xl hover:bg-white/10 transition-all text-center">
+            <a href="https://wa.me/6285128071580" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-white/30 text-white font-medium px-8 py-4 rounded-xl hover:bg-white/10 transition-all text-center">
               Chat via WhatsApp
             </a>
           </div>

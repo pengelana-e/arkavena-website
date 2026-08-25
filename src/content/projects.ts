@@ -1,79 +1,81 @@
+/**
+ * Rekam jejak proyek ARKAVENA.
+ *
+ * ATURAN (CLAUDE.md #5): hanya proyek yang benar-benar dikerjakan tim Arkavena
+ * dan telah dikonfirmasi owner yang boleh masuk daftar ini. Tidak boleh ada
+ * angka hasil, testimoni, nama klien, atau nama kawasan/pengembang yang belum
+ * diverifikasi.
+ *
+ * Field naratif (challenge/solution/results) sengaja DIKOSONGKAN sampai owner
+ * menyediakan datanya. Halaman detail per proyek tidak dirender selama data
+ * naratif belum lengkap — lihat `content/projects/*.mdx` untuk versi lengkap
+ * yang sedang disiapkan di content engine (`/proyek/[slug]`).
+ */
+
 export interface Project {
   slug: string;
   title: string;
   category: string;
   location: string;
-  imageUrl: string;
+  year: string;
   scope: string;
-  duration: string;
-  challenge: string;
-  solution: string;
-  results: string[];
 }
 
 export const projectsData: Project[] = [
   {
-    slug: 'rumah-tinggal-citraland',
-    title: 'Pembangunan Rumah Tinggal Modern Minimalis',
+    slug: 'perumahan-karangploso-malang-2018',
+    title: 'Perumahan Karangploso',
+    category: 'Perumahan',
+    location: 'Malang',
+    year: '2018',
+    scope: 'Pembangunan hunian',
+  },
+  {
+    slug: 'rumah-tinggal-malang-kota-2019',
+    title: 'Rumah Tinggal Malang Kota',
     category: 'Residensial',
-    location: 'CitraLand, Surabaya',
-    imageUrl: '/images/hero_residential_citraland_v5.jpg',
-    scope: 'Desain & Konstruksi Sipil, Arsitektur, MEP',
-    duration: '8 Bulan',
-    challenge: 'Klien menginginkan tata letak ruang terbuka (open plan) tanpa kolom di tengah ruang keluarga yang luas, serta membutuhkan tingkat kedap suara yang tinggi karena lokasi rumah berada di jalan utama perumahan.',
-    solution: 'Kami menggunakan struktur baja komposit untuk menopang bentang lebar tanpa kolom tengah. Untuk insulasi suara, kami mengaplikasikan dinding lapis ganda dengan rockwool dan menggunakan jendela uPVC double-glass.',
-    results: [
-      'Struktur bentang 12 meter berhasil dibangun tanpa lendutan melebihi toleransi.',
-      'Kebisingan dari jalan raya berkurang hingga 45 desibel di dalam ruangan.',
-      'Proyek selesai tepat waktu sesuai jadwal awal tanpa ada penambahan biaya (Overrun 0%).'
-    ]
+    location: 'Malang',
+    year: '2019',
+    scope: 'Pembangunan rumah tinggal',
   },
   {
-    slug: 'gedung-perkantoran-surabaya',
-    title: 'Fasad & Perawatan Gedung Perkantoran',
-    category: 'Komersial',
-    location: 'Pusat Kota Surabaya',
-    imageUrl: '/images/commercial_building_v5.jpg',
-    scope: 'Renovasi Fasad, Waterproofing, Pengecatan Eksterior',
-    duration: '3 Bulan',
-    challenge: 'Gedung berusia 15 tahun mengalami kebocoran di beberapa titik saat hujan deras. Fasad lama terlihat kusam dan perlu peremajaan tanpa menghentikan aktivitas operasional kantor di dalamnya.',
-    solution: 'Pekerjaan dilakukan secara parsial per zona pada akhir pekan dan malam hari. Kami mengupas lapisan fasad lama, menyuntikkan (injeksi) PU pada retakan struktural, dan melapisi ulang dengan cat eksterior tahan cuaca bergaransi.',
-    results: [
-      'Kebocoran tuntas 100% setelah diuji dengan water test selama 24 jam.',
-      'Operasional kantor klien tidak terganggu selama masa perbaikan.',
-      'Tampilan fasad kembali modern dan memberikan citra positif bagi perusahaan klien.'
-    ]
+    slug: 'kos-dau-malang-2020',
+    title: 'Kos Dau',
+    category: 'Hunian Sewa',
+    location: 'Dau, Malang',
+    year: '2020',
+    scope: 'Pembangunan bangunan kos',
   },
   {
-    slug: 'fasilitas-sekolah-sidoarjo',
-    title: 'Pemeliharaan Fasilitas Sekolah & Lapangan',
-    category: 'Sekolah',
+    slug: 'hunian-lamongan-2022',
+    title: 'Hunian Lamongan',
+    category: 'Residensial',
+    location: 'Lamongan',
+    year: '2022',
+    scope: 'Pembangunan hunian',
+  },
+  {
+    slug: 'kos-surabaya-2023-2026',
+    title: 'Portofolio Kos Multi-Lokasi Surabaya',
+    category: 'Hunian Sewa',
+    location: 'Surabaya',
+    year: '2023–2026',
+    scope: 'Pembangunan bangunan kos, beberapa titik',
+  },
+  {
+    slug: 'kos-sidoarjo-2023-2026',
+    title: 'Portofolio Kos Multi-Lokasi Sidoarjo',
+    category: 'Hunian Sewa',
     location: 'Sidoarjo',
-    imageUrl: '/images/school_facility_v5.jpg',
-    scope: 'Perbaikan Toilet, Plafon, dan Pengecatan Lapangan Basket',
-    duration: '1 Bulan (Masa Libur Sekolah)',
-    challenge: 'Seluruh pekerjaan harus diselesaikan dalam waktu libur semester yang sangat ketat (4 minggu) agar tidak mengganggu aktivitas belajar mengajar di semester baru.',
-    solution: 'Kami mengerahkan dua tim paralel (tim sipil untuk toilet/plafon dan tim aplikator untuk lapangan). Proses pemesanan material (PO) diselesaikan 2 minggu sebelum libur dimulai untuk menghindari jeda tunggu (idle time).',
-    results: [
-      'Pekerjaan selesai 3 hari lebih cepat dari tenggat waktu.',
-      'Standar kebersihan (clearing) dijaga ketat sehingga sekolah siap digunakan pada hari pertama masuk.',
-      'Diterapkan sistem material anti-slip pada toilet untuk keamanan siswa.'
-    ]
+    year: '2023–2026',
+    scope: 'Pembangunan bangunan kos, beberapa titik',
   },
   {
-    slug: 'waterproofing-pabrik-gresik',
-    title: 'Waterproofing Atap Pabrik Industri',
-    category: 'Komersial',
-    location: 'Kawasan Industri Gresik',
-    imageUrl: '/images/waterproofing_pabrik_gresik_v6.jpg',
-    scope: 'Waterproofing Membran Bakar dan Perbaikan Talang',
-    duration: '2 Bulan',
-    challenge: 'Atap pabrik seluas 2.000 m2 mengalami korosi dan rembesan yang membahayakan mesin produksi di bawahnya. Area kerja berada di ketinggian dengan paparan angin kencang.',
-    solution: 'Penerapan standar K3 (HSE) yang ketat dengan penggunaan body harness dan jaring pengaman. Kami mengaplikasikan membran bakar 3mm pada area dak beton dan pelapisan polyurethane pada sambungan talang metal.',
-    results: [
-      'Zero accident (Nihil kecelakaan kerja) selama proyek berlangsung.',
-      'Area produksi di bawahnya 100% aman dari tetesan air selama musim hujan.',
-      'Masa garansi pekerjaan diberikan selama 5 tahun dengan kunjungan audit tahunan.'
-    ]
-  }
+    slug: 'rumah-tinggal-solo-2024',
+    title: 'Rumah Tinggal Solo',
+    category: 'Residensial',
+    location: 'Solo',
+    year: '2024',
+    scope: 'Pembangunan rumah tinggal',
+  },
 ];

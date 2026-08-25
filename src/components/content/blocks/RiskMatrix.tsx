@@ -11,9 +11,9 @@ export interface RiskEntry {
 }
 
 const LEVEL_STYLES: Record<RiskLevel, string> = {
-  rendah: "bg-[#25775A]/10 text-[#25775A]",
-  sedang: "bg-[#A76B1F]/10 text-[#A76B1F]",
-  tinggi: "bg-[#A33C3C]/10 text-[#A33C3C]",
+  rendah: "bg-[var(--signal-ok)]/10 text-[var(--signal-ok)]",
+  sedang: "bg-[var(--signal-hold)]/10 text-[var(--signal-hold)]",
+  tinggi: "bg-[var(--signal-risk)]/10 text-[var(--signal-risk)]",
 };
 
 function LevelTag({ level }: { level: RiskLevel }) {
@@ -39,10 +39,10 @@ export function RiskMatrix({ caption, entries }: RiskMatrixProps) {
 
   return (
     <figure className="my-8">
-      <div className="overflow-x-auto rounded-lg border border-[#E8DED0] bg-white">
+      <div className="overflow-x-auto rounded-lg border border-border bg-white">
         <table className="w-full min-w-[600px] border-collapse text-left text-sm">
           {caption && <caption className="sr-only">{caption}</caption>}
-          <thead className="bg-[#1C2D38] text-white">
+          <thead className="bg-inverse text-white">
             <tr>
               <th scope="col" className="px-4 py-3 font-semibold">Risiko</th>
               <th scope="col" className="px-4 py-3 font-semibold">Kemungkinan</th>
@@ -52,8 +52,8 @@ export function RiskMatrix({ caption, entries }: RiskMatrixProps) {
           </thead>
           <tbody>
             {entries.map((entry) => (
-              <tr key={entry.risk} className="border-t border-[#E8DED0] text-[#26333C]">
-                <th scope="row" className="px-4 py-3 font-medium text-[#0E1B26]">
+              <tr key={entry.risk} className="border-t border-border text-text-secondary">
+                <th scope="row" className="px-4 py-3 font-medium text-text">
                   {entry.risk}
                 </th>
                 <td className="px-4 py-3">
@@ -69,8 +69,10 @@ export function RiskMatrix({ caption, entries }: RiskMatrixProps) {
         </table>
       </div>
       {caption && (
-        <figcaption className="mt-2 text-sm text-[#68757D]">{caption}</figcaption>
+        <figcaption className="mt-2 text-sm text-text-secondary">{caption}</figcaption>
       )}
     </figure>
   );
 }
+
+

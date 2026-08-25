@@ -63,15 +63,15 @@ export function ProjectTemplate({
 
       {item.project.outcomes.length > 0 && (
         <section className="my-8">
-          <h2 className="mb-4 font-[family-name:var(--font-space-grotesk)] text-2xl font-bold text-[#0E1B26]">
+          <h2 className="mb-4 font-display text-2xl font-bold text-text">
             Hasil yang terukur
           </h2>
           <ul className="space-y-3">
             {item.project.outcomes.map((outcome) => (
-              <li key={outcome} className="flex gap-3 text-[#26333C]">
+              <li key={outcome} className="flex gap-3 text-text-secondary">
                 <span
                   aria-hidden="true"
-                  className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#B88A4A]"
+                  className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"
                 />
                 <span className="leading-relaxed">{outcome}</span>
               </li>
@@ -88,3 +88,5 @@ export function ProjectTemplate({
     </ContentLayout>
   );
 }
+
+

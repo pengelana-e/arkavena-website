@@ -1,0 +1,43 @@
+:root{
+--space-0:0px;
+--space-1:4px;
+--space-2:6px;
+--space-3:8px;
+--space-4:12px;
+--space-5:16px;
+--space-6:20px;
+--space-7:24px;
+--space-8:32px;
+--space-9:40px;
+--space-10:48px;
+--space-11:64px;
+--space-12:80px;
+--space-13:104px;
+--space-14:136px;
+--space-15:176px;
+
+/* ---- Rhythm: three section beats, not one.
+   A page reads as a composition when sections differ in weight:
+   an opening beat, standard beats, and a tight beat for a section that
+   belongs to the one directly above it. ---- */
+--rhythm-section-open:clamp(56px,7vw,120px); /* @kind spacing */
+--rhythm-section:clamp(48px,5.5vw,96px); /* @kind spacing */
+--rhythm-section-tight:clamp(36px,3.5vw,64px); /* @kind spacing */
+/* Gap between major blocks inside one section (heading block → content block) */
+--rhythm-block:clamp(32px,3.4vw,64px); /* @kind spacing */
+/* Gap between peer items inside a block */
+--rhythm-stack:clamp(20px,1.8vw,32px); /* @kind spacing */
+/* Gap inside one item (title → body) */
+--rhythm-tight:var(--space-4);
+
+/* ---- Layout: ONE canonical content width. --container-text narrows prose only. ---- */
+--container:1400px; /* @kind spacing */
+--container-text:920px; /* @kind spacing */
+--gutter-page:clamp(20px,4vw,64px); /* @kind spacing */
+--gutter-col:clamp(20px,2vw,32px); /* @kind spacing */
+--grid-line:64px; /* drafting overlay pitch — raised so it reads as structure, not texture */
+
+--bp-sm:600px; /* @kind spacing */
+--bp-md:900px; /* @kind spacing */
+--bp-lg:1200px; /* @kind spacing */
+}

@@ -15,11 +15,11 @@ export function AssessmentLoadingFallback() {
   }, []);
 
   return (
-    <div className="h-64 flex flex-col items-center justify-center text-[#3F4954]">
+    <div className="h-64 flex flex-col items-center justify-center text-text-secondary">
       <p className="mb-4">Loading form...</p>
       {showWA && (
-         <Link href="https://wa.me/6281112345678" target="_blank">
-           <Button className="bg-[#E2A63C] text-[#14171B] hover:bg-[#c9922f] flex items-center gap-2">
+         <Link href="https://wa.me/6285128071580" target="_blank">
+           <Button className="bg-[#E2A63C] text-text hover:bg-[#c9922f] flex items-center gap-2">
              <MessageCircle className="w-4 h-4" /> Hubungi via WhatsApp
            </Button>
          </Link>
@@ -27,3 +27,4 @@ export function AssessmentLoadingFallback() {
     </div>
   );
 }
+

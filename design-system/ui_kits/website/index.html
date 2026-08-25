@@ -1,0 +1,45 @@
+<!-- @dsCard group="Website" viewport="1440x900" name="arkavena.com — Home" subtitle="Hero, problem, method, process, services, and closing CTA" -->
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>ARKAVENA — Project Control Partner</title><link rel="stylesheet" href="../../styles.css">
+<style>html,body{margin:0}.wa{position:fixed;right:clamp(16px,3vw,32px);bottom:clamp(16px,3vw,32px);z-index:60;display:flex;align-items:center;gap:10px;background:var(--navy-800);color:var(--bone-050);border:1px solid var(--border-inverse);border-radius:999px;padding:12px 20px;font-family:var(--font-display);font-weight:600;font-size:15px;min-height:48px;cursor:pointer;transition:var(--transition-control)}@media(max-width:600px){.wa span{display:none}.wa{padding:14px;border-radius:999px}}.wa:hover{background:var(--navy-700)}.wa svg{stroke:var(--gold-400)}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script></head><body><div id="root"></div>
+<script type="text/babel" src="Hero.jsx"></script>
+<script type="text/babel" src="Sections.jsx"></script>
+<script type="text/babel">
+const {Header,Footer,Dialog,Button,Field,Input,Select,Checkbox,Icon}=window.ARKAVENADesignSystem_fbc301;
+function Site(){
+  const [page,setPage]=React.useState('layanan');
+  const [open,setOpen]=React.useState(false);
+  const [agree,setAgree]=React.useState(false);
+  return <>
+    <Header transparent logoSrc="../../assets/logo-lockup-onnavy.png" active={page} onNavigate={setPage} onCta={()=>setOpen(true)}
+      items={[{id:'layanan',label:'Layanan'},{id:'sektor',label:'Sektor'},{id:'wilayah',label:'Wilayah'},{id:'panduan',label:'Panduan'},{id:'tentang',label:'Tentang'},{id:'kontak',label:'Kontak'}]}/>
+    <Hero onCta={()=>setOpen(true)}/>
+    <ProblemSection/>
+    <MethodSection/>
+    <ProcessSection/>
+    <ServicesSection onOpen={()=>setOpen(true)}/>
+    <RegionSection/>
+    <CtaSection onCta={()=>setOpen(true)}/>
+    <Footer logoSrc="../../assets/logo-lockup-onnavy.png"
+      blurb="Kami percaya bahwa proyek terbaik lahir dari proses yang dapat dipertanggungjawabkan. ARKAVENA membantu pemilik properti menjaga setiap keputusan, biaya, kualitas, dan progres tetap berada dalam kendali."
+      columns={[{title:'Layanan',links:['Residential','Facility Care','Portofolio Proyek','ProjectView']},{title:'Perusahaan',links:['Tentang Kami','Trust Center','Hubungi Kami']}]}/>
+    <button className="wa" onClick={()=>setOpen(true)}><Icon name="message-circle" size={19}/><span>Chat via WhatsApp</span></button>
+    <Dialog open={open} onClose={()=>setOpen(false)} label="KONSULTASI PROYEK" title="Ceritakan proyek Anda"
+      footer={<><Button variant="secondary" size="sm" onClick={()=>setOpen(false)}>Nanti saja</Button><Button variant="primary" size="sm" disabled={!agree} onClick={()=>setOpen(false)}>Kirim permintaan</Button></>}>
+      <div style={{display:'grid',gap:16}}>
+        <Field label="NAMA LENGKAP" required><Input placeholder="Nama Anda"/></Field>
+        <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:16}}>
+          <Field label="JENIS PROYEK"><Select placeholder="Pilih jenis proyek" options={['Bangun baru','Renovasi','Project management','Facility care']}/></Field>
+          <Field label="LOKASI"><Select placeholder="Pilih wilayah" options={['Surabaya','Sidoarjo','Gresik']}/></Field>
+        </div>
+        <Field label="KONDISI PROYEK" hint="Sebutkan luas, target waktu, dan kendala yang Anda perkirakan."><Input multiline rows={3} placeholder="Renovasi rumah 2 lantai di Sidoarjo, target mulai Oktober"/></Field>
+        <Checkbox checked={agree} onChange={setAgree} label="Saya menyetujui kebijakan privasi ARKAVENA."/>
+      </div>
+    </Dialog>
+  </>;
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Site/>);
+</script></body></html>

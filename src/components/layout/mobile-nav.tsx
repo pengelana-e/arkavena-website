@@ -47,11 +47,11 @@ export function MobileNav({ isOpen, onClose, items }: MobileNavProps) {
       />
 
       {/* Slide-over panel */}
-      <div className="relative flex w-full max-w-[280px] flex-col overflow-y-auto bg-[#14171B] pb-12 shadow-xl ml-auto animate-in slide-in-from-right duration-300 border-l border-[#C9C3B8]/20">
+      <div className="relative flex w-full max-w-[280px] flex-col overflow-y-auto bg-[#14171B] pb-12 shadow-xl ml-auto animate-in slide-in-from-right duration-300 border-l border-border/20">
         <div className="flex px-4 pb-2 pt-5">
           <button
             type="button"
-            className="ml-auto flex h-10 w-10 items-center justify-center rounded-md text-[#3F4954] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2A63C]"
+            className="ml-auto flex h-10 w-10 items-center justify-center rounded-md text-text-secondary hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2A63C]"
             onClick={onClose}
           >
             <span className="sr-only">Close menu</span>
@@ -61,8 +61,8 @@ export function MobileNav({ isOpen, onClose, items }: MobileNavProps) {
 
         <div className="mt-2 space-y-2 px-4">
           <Link href="/" className="mb-6 flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2A63C] rounded-sm" onClick={onClose}>
-            <span className="font-[family-name:var(--font-space-grotesk)] text-2xl font-bold text-white leading-none mb-1">ARKAVENA</span>
-            <span className="text-[10px] uppercase tracking-widest text-[#3F4954] leading-none">
+            <span className="font-display text-2xl font-bold text-white leading-none mb-1">ARKAVENA</span>
+            <span className="text-[10px] uppercase tracking-widest text-text-secondary leading-none">
               Project Control Partner
             </span>
           </Link>
@@ -77,7 +77,7 @@ export function MobileNav({ isOpen, onClose, items }: MobileNavProps) {
                   onClick={onClose}
                   className={cn(
                     'text-lg transition-colors',
-                    isActive ? 'text-white font-bold' : 'text-[#3F4954] font-medium hover:text-white'
+                    isActive ? 'text-white font-bold' : 'text-text-secondary font-medium hover:text-white'
                   )}
                 >
                   {item.label}
@@ -86,7 +86,7 @@ export function MobileNav({ isOpen, onClose, items }: MobileNavProps) {
             })}
           </nav>
           
-          <div className="pt-6 border-t border-[#C9C3B8]/20">
+          <div className="pt-6 border-t border-border/20">
             <Link href="/konsultasi-proyek" onClick={onClose}>
               <Button className="w-full">
                 Konsultasikan Proyek
@@ -98,3 +98,5 @@ export function MobileNav({ isOpen, onClose, items }: MobileNavProps) {
     </div>
   );
 }
+
+

@@ -90,7 +90,7 @@ export default function AssessmentForm() {
   };
 
   return (
-    <div className="max-w-3xl mx-auto w-full bg-white rounded-2xl shadow-xl border border-[#C9C3B8] overflow-hidden">
+    <div className="max-w-3xl mx-auto w-full bg-white rounded-2xl shadow-xl border border-border overflow-hidden">
       {/* Progress Bar */}
       {step > 0 && (
         <div className="w-full bg-white h-2">
@@ -108,27 +108,27 @@ export default function AssessmentForm() {
           {step === 0 && (
             <div className="space-y-8 animate-in fade-in">
               <div className="text-center">
-                <h2 className="text-3xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] mb-4">Mulai Proyek Anda</h2>
-                <p className="text-[#3F4954]">Pilih layanan yang Anda butuhkan untuk melanjutkan</p>
+                <h2 className="text-3xl font-display font-bold text-text mb-4">Mulai Proyek Anda</h2>
+                <p className="text-text-secondary">Pilih layanan yang Anda butuhkan untuk melanjutkan</p>
               </div>
 
               <div className="grid md:grid-cols-2 gap-6">
                 <div 
-                  className={`cursor-pointer rounded-xl border-2 p-6 transition-all ${serviceType === 'residential' ? 'border-[#E2A63C] bg-white' : 'border-[#C9C3B8] hover:border-[#E2A63C]/50'}`}
+                  className={`cursor-pointer rounded-xl border-2 p-6 transition-all ${serviceType === 'residential' ? 'border-[#E2A63C] bg-white' : 'border-border hover:border-[#E2A63C]/50'}`}
                   onClick={() => setValue("serviceType", "residential")}
                 >
-                  <Home className={`w-12 h-12 mb-4 ${serviceType === 'residential' ? 'text-[#E2A63C]' : 'text-[#3F4954]'}`} />
+                  <Home className={`w-12 h-12 mb-4 ${serviceType === 'residential' ? 'text-accent' : 'text-text-secondary'}`} />
                   <h3 className="font-bold text-xl mb-2">Residential</h3>
-                  <p className="text-sm text-[#3F4954]">Bangun atau renovasi rumah hunian, kost, atau vila dengan standar tinggi.</p>
+                  <p className="text-sm text-text-secondary">Bangun atau renovasi rumah hunian, kost, atau vila dengan standar tinggi.</p>
                 </div>
                 
                 <div 
-                  className={`cursor-pointer rounded-xl border-2 p-6 transition-all ${serviceType === 'facility' ? 'border-[#E2A63C] bg-white' : 'border-[#C9C3B8] hover:border-[#E2A63C]/50'}`}
+                  className={`cursor-pointer rounded-xl border-2 p-6 transition-all ${serviceType === 'facility' ? 'border-[#E2A63C] bg-white' : 'border-border hover:border-[#E2A63C]/50'}`}
                   onClick={() => setValue("serviceType", "facility")}
                 >
-                  <Building className={`w-12 h-12 mb-4 ${serviceType === 'facility' ? 'text-[#E2A63C]' : 'text-[#3F4954]'}`} />
+                  <Building className={`w-12 h-12 mb-4 ${serviceType === 'facility' ? 'text-accent' : 'text-text-secondary'}`} />
                   <h3 className="font-bold text-xl mb-2">Facility Care</h3>
-                  <p className="text-sm text-[#3F4954]">Perawatan, perbaikan, dan manajemen fasilitas untuk sekolah, kantor, atau komersial.</p>
+                  <p className="text-sm text-text-secondary">Perawatan, perbaikan, dan manajemen fasilitas untuk sekolah, kantor, atau komersial.</p>
                 </div>
               </div>
 
@@ -145,36 +145,36 @@ export default function AssessmentForm() {
           {/* STEP 1: Contact */}
           {step === 1 && (
             <div className="space-y-6 animate-in slide-in-from-right-4">
-              <h2 className="text-2xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] mb-6">Informasi Kontak</h2>
+              <h2 className="text-2xl font-display font-bold text-text mb-6">Informasi Kontak</h2>
               
               <div>
-                <label className="block text-sm font-medium text-[#14171B] mb-2">Nama Lengkap</label>
+                <label className="block text-sm font-medium text-text mb-2">Nama Lengkap</label>
                 <input 
                   {...register("name")}
-                  className="w-full border border-[#C9C3B8] rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C]"
+                  className="w-full border border-border rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C]"
                   placeholder="Budi Santoso"
                 />
-                {errors.name && <p className="text-[#A33C3C] text-sm mt-1">{errors.name.message}</p>}
+                {errors.name && <p className="text-[var(--signal-risk)] text-sm mt-1">{errors.name.message}</p>}
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-[#14171B] mb-2">Nomor WhatsApp</label>
+                <label className="block text-sm font-medium text-text mb-2">Nomor WhatsApp</label>
                 <input 
                   {...register("whatsapp")}
-                  className="w-full border border-[#C9C3B8] rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C]"
+                  className="w-full border border-border rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C]"
                   placeholder="08123456789"
                 />
-                {errors.whatsapp && <p className="text-[#A33C3C] text-sm mt-1">{errors.whatsapp.message}</p>}
+                {errors.whatsapp && <p className="text-[var(--signal-risk)] text-sm mt-1">{errors.whatsapp.message}</p>}
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-[#14171B] mb-2">Email</label>
+                <label className="block text-sm font-medium text-text mb-2">Email</label>
                 <input 
                   {...register("email")}
-                  className="w-full border border-[#C9C3B8] rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C]"
+                  className="w-full border border-border rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C]"
                   placeholder="budi@email.com"
                 />
-                {errors.email && <p className="text-[#A33C3C] text-sm mt-1">{errors.email.message}</p>}
+                {errors.email && <p className="text-[var(--signal-risk)] text-sm mt-1">{errors.email.message}</p>}
               </div>
             </div>
           )}
@@ -182,23 +182,23 @@ export default function AssessmentForm() {
           {/* STEP 2: Location/Project Details */}
           {step === 2 && (
             <div className="space-y-6 animate-in slide-in-from-right-4">
-              <h2 className="text-2xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] mb-6">Detail Lokasi</h2>
+              <h2 className="text-2xl font-display font-bold text-text mb-6">Detail Lokasi</h2>
               
               <div>
-                <label className="block text-sm font-medium text-[#14171B] mb-2">Kota / Kabupaten</label>
+                <label className="block text-sm font-medium text-text mb-2">Kota / Kabupaten</label>
                 <input 
                   {...register("city")}
-                  className="w-full border border-[#C9C3B8] rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C]"
+                  className="w-full border border-border rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C]"
                   placeholder="Surabaya"
                 />
-                {errors.city && <p className="text-[#A33C3C] text-sm mt-1">{errors.city.message}</p>}
+                {errors.city && <p className="text-[var(--signal-risk)] text-sm mt-1">{errors.city.message}</p>}
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-[#14171B] mb-2">Estimasi Anggaran</label>
+                <label className="block text-sm font-medium text-text mb-2">Estimasi Anggaran</label>
                 <select 
                   {...register("budget")}
-                  className="w-full border border-[#C9C3B8] rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C] bg-white"
+                  className="w-full border border-border rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C] bg-white"
                 >
                   <option value="">Pilih Anggaran</option>
                   <option value="<500m">&lt; Rp 500 Juta</option>
@@ -209,11 +209,11 @@ export default function AssessmentForm() {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-[#14171B] mb-2">Keterangan Singkat</label>
+                <label className="block text-sm font-medium text-text mb-2">Keterangan Singkat</label>
                 <textarea 
                   {...register("description")}
                   rows={4}
-                  className="w-full border border-[#C9C3B8] rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C]"
+                  className="w-full border border-border rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#E2A63C]"
                   placeholder="Jelaskan secara singkat rencana proyek Anda..."
                 />
               </div>
@@ -223,14 +223,14 @@ export default function AssessmentForm() {
           {/* For brevity, skip steps 3-4 and jump to confirmation in demo */}
           {step === 3 && (
             <div className="space-y-6 animate-in slide-in-from-right-4 text-center py-8">
-              <CheckCircle className="w-16 h-16 text-[#25775A] mx-auto mb-4" />
-              <h2 className="text-2xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] mb-2">Konfirmasi Pengiriman</h2>
-              <p className="text-[#3F4954] mb-8">
+              <CheckCircle className="w-16 h-16 text-[var(--signal-ok)] mx-auto mb-4" />
+              <h2 className="text-2xl font-display font-bold text-text mb-2">Konfirmasi Pengiriman</h2>
+              <p className="text-text-secondary mb-8">
                 Data Anda siap dikirim. Tim ARKAVENA akan meninjau dan menghubungi Anda maksimal 1x24 jam kerja.
               </p>
               
               {error && (
-                <div className="bg-[#A33C3C]/10 text-[#A33C3C] p-4 rounded-lg mb-6 text-sm">
+                <div className="bg-[var(--signal-risk)]/10 text-[var(--signal-risk)] p-4 rounded-lg mb-6 text-sm">
                   {error}
                 </div>
               )}
@@ -238,7 +238,7 @@ export default function AssessmentForm() {
               <button 
                 type="submit" 
                 disabled={isSubmitting}
-                className="w-full bg-[#E2A63C] text-[#14171B] py-4 rounded-lg font-bold flex justify-center items-center hover:bg-[#A76B1F] transition-colors disabled:opacity-50"
+                className="w-full bg-[#E2A63C] text-text py-4 rounded-lg font-bold flex justify-center items-center hover:bg-[var(--signal-hold)] transition-colors disabled:opacity-50"
               >
                 {isSubmitting ? (
                   <><Loader2 className="w-5 h-5 mr-2 animate-spin" /> Mengirim...</>
@@ -251,11 +251,11 @@ export default function AssessmentForm() {
 
           {/* Navigation Controls */}
           {step > 0 && step < 3 && (
-            <div className="flex justify-between mt-12 pt-6 border-t border-[#C9C3B8]">
+            <div className="flex justify-between mt-12 pt-6 border-t border-border">
               <button 
                 type="button" 
                 onClick={prevStep}
-                className="text-[#3F4954] hover:text-[#14171B] font-medium flex items-center"
+                className="text-text-secondary hover:text-text font-medium flex items-center"
               >
                 <ArrowLeft className="w-4 h-4 mr-1" /> Kembali
               </button>
@@ -275,3 +275,5 @@ export default function AssessmentForm() {
     </div>
   );
 }
+
+

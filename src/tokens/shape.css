@@ -1,0 +1,20 @@
+:root{
+/* Restrained radius — structural, never pill-shaped except tags */
+--radius-none:0px;
+--radius-xs:2px;
+--radius-sm:4px;
+--radius-md:6px;
+--radius-lg:8px;
+--radius-tag:999px;
+
+--border-hairline:1px;
+--border-thick:2px;
+--border-rule:1px;
+
+/* Shadows are near-absent; depth comes from borders and surface value */
+--shadow-none:none;
+--shadow-hairline:0 0 0 1px rgb(22 35 59 / 0.08);
+--shadow-raise:0 1px 2px rgb(8 13 24 / 0.06),0 0 0 1px rgb(22 35 59 / 0.07);
+--shadow-overlay:0 24px 64px -16px rgb(8 13 24 / 0.35),0 0 0 1px rgb(22 35 59 / 0.10);
+--shadow-dark-overlay:0 24px 64px -16px rgb(0 0 0 / 0.6),0 0 0 1px rgb(255 255 255 / 0.08);
+}

@@ -104,8 +104,8 @@ export function LandingLeadForm({
 
   if (state === "error") {
     return (
-      <div className="rounded-lg border border-[#E8DED0] bg-white p-6">
-        <p className="mb-4 text-sm text-[#0E1B26]">
+      <div className="rounded-lg border border-border bg-white p-6">
+        <p className="mb-4 text-sm text-text">
           Formulir belum dapat dikirim otomatis saat ini. Silakan hubungi kami
           langsung melalui salah satu jalur berikut — kebutuhan Anda tetap
           kami tindaklanjuti.
@@ -119,7 +119,7 @@ export function LandingLeadForm({
     <form
       onSubmit={handleSubmit}
       onFocus={handleFocus}
-      className="flex flex-col gap-4 rounded-lg border border-[#E8DED0] bg-white p-6"
+      className="flex flex-col gap-4 rounded-lg border border-border bg-white p-6"
     >
       {/* Honeypot — hidden from real users, never rendered visibly. */}
       <input
@@ -140,7 +140,7 @@ export function LandingLeadForm({
         maxLength={20}
       />
       <div className="w-full">
-        <label htmlFor="lead-message" className="mb-2 block text-sm font-medium text-[#0E1B26]">
+        <label htmlFor="lead-message" className="mb-2 block text-sm font-medium text-text">
           Kebutuhan Anda (opsional)
         </label>
         <textarea
@@ -149,7 +149,7 @@ export function LandingLeadForm({
           rows={3}
           maxLength={1000}
           placeholder="Ceritakan singkat rencana proyek Anda"
-          className="flex w-full rounded-md border border-[#E8DED0] bg-white px-3 py-2 text-sm text-[#0E1B26] placeholder:text-[#68757D] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B88A4A]"
+          className="flex w-full rounded-md border border-border bg-white px-3 py-2 text-sm text-text placeholder:text-text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
         />
       </div>
       <Button type="submit" size="lg" isLoading={state === "submitting"}>
@@ -158,3 +158,5 @@ export function LandingLeadForm({
     </form>
   );
 }
+
+

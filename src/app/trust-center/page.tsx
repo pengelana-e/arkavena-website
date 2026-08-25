@@ -8,7 +8,7 @@ import { CheckCircle2, ShieldCheck, FileText, Activity } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Trust Center — ARKAVENA',
-  description: 'Dokumentasi legal, kebijakan keselamatan (HSE), mutu (Quality), privasi, dan standar asuransi yang mengatur operasional ARKAVENA.',
+  description: 'Struktur kontrak, standar mutu, kepatuhan keselamatan (HSE), serta kebijakan garansi dan retensi yang mengatur operasional ARKAVENA.',
 };
 
 export default function TrustCenterPage() {
@@ -35,7 +35,7 @@ export default function TrustCenterPage() {
                 <br /><span className="text-[#3F4954]">Dengan Transparansi & Kepatuhan.</span>
               </h1>
               <div className="text-xl text-[#DCD6CD] leading-relaxed font-inter max-w-3xl space-y-6">
-                <p>Pusat informasi mengenai legalitas, kebijakan mutu, kepatuhan keselamatan (HSE), sertifikasi, dan komitmen privasi kami.</p>
+                <p>Pusat informasi mengenai skema kontrak, standar mutu pekerjaan, kepatuhan keselamatan (HSE), serta kebijakan garansi dan retensi kami.</p>
               </div>
             </div>
           </FadeIn>
@@ -55,7 +55,7 @@ export default function TrustCenterPage() {
                     Navigasi Kebijakan
                   </h3>
                   <ul className="space-y-4 font-medium text-[#3F4954]">
-                    <li><a href="#sertifikasi" className="hover:text-[#14171B] transition-colors">Legalitas & Sertifikasi</a></li>
+                    <li><a href="#sertifikasi" className="hover:text-[#14171B] transition-colors">Struktur Kontrak</a></li>
                     <li><a href="#kualitas" className="hover:text-[#14171B] transition-colors">Standar Mutu (Quality)</a></li>
                     <li><a href="#keselamatan" className="hover:text-[#14171B] transition-colors">HSE & Keselamatan</a></li>
                     <li><a href="#garansi" className="hover:text-[#14171B] transition-colors">Garansi & Retensi</a></li>
@@ -73,22 +73,27 @@ export default function TrustCenterPage() {
                     <div className="p-3 bg-[#C9C3B8]/20 rounded-lg">
                       <FileText className="w-6 h-6 text-[#14171B]" />
                     </div>
-                    <h2 className="text-3xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] tracking-tight">Legalitas & Sertifikasi</h2>
+                    <h2 className="text-3xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] tracking-tight">Struktur Kontrak</h2>
                   </div>
                   <div className="text-lg text-[#3F4954] leading-relaxed space-y-6 mb-8">
-                    <p>Sebagai perusahaan kontraktor yang profesional, ARKAVENA beroperasi di bawah payung hukum yang sah dan memiliki sertifikasi badan usaha yang diakui oleh negara untuk memastikan setiap proyek dapat dipertanggungjawabkan secara hukum dan regulasi.</p>
+                    <p>ARKAVENA menyediakan dua skema kontrak, disesuaikan dengan kebutuhan administrasi masing-masing klien. Skema mana yang berlaku ditentukan sejak tahap penawaran dan tercantum jelas di kontrak &mdash; bukan disepakati di tengah jalan.</p>
                   </div>
                   <div className="grid sm:grid-cols-2 gap-6">
                     <div className="p-6 bg-[#ECE8E1] border border-[#C9C3B8] rounded-xl">
-                      <h4 className="text-[11px] font-bold tracking-widest uppercase text-[#3F4954] mb-2">Sertifikat Badan Usaha (SBU)</h4>
-                      <p className="font-bold text-[#14171B] text-lg mb-2">Jasa Pelaksana Konstruksi</p>
-                      <p className="text-sm text-[#3F4954]">Terdaftar dan diverifikasi oleh LPJK (Lembaga Pengembangan Jasa Konstruksi) untuk kualifikasi pelaksanaan bangunan gedung dan sipil.</p>
+                      <h4 className="text-[11px] font-bold tracking-widest uppercase text-[#3F4954] mb-2">Skema A</h4>
+                      <p className="font-bold text-[#14171B] text-lg mb-2">Kontrak Langsung</p>
+                      <p className="text-sm text-[#3F4954]">Untuk pemilik properti perorangan yang tidak memerlukan faktur pajak. Pekerjaan dikontrakkan langsung tanpa komponen PPN, sehingga nilai yang dibayarkan klien lebih efisien.</p>
                     </div>
                     <div className="p-6 bg-[#ECE8E1] border border-[#C9C3B8] rounded-xl">
-                      <h4 className="text-[11px] font-bold tracking-widest uppercase text-[#3F4954] mb-2">Nomor Induk Berusaha (NIB)</h4>
-                      <p className="font-bold text-[#14171B] text-lg mb-2">Izin Usaha Terintegrasi</p>
-                      <p className="text-sm text-[#3F4954]">Memiliki izin usaha resmi melalui sistem OSS (Online Single Submission) dari Kementerian Investasi/BKPM.</p>
+                      <h4 className="text-[11px] font-bold tracking-widest uppercase text-[#3F4954] mb-2">Skema B</h4>
+                      <p className="font-bold text-[#14171B] text-lg mb-2">Kontrak Badan Usaha</p>
+                      <p className="text-sm text-[#3F4954]">Untuk perusahaan, yayasan, dan institusi yang memerlukan faktur pajak dan dokumen pengadaan formal. Dijalankan melalui entitas badan usaha ARKAVENA.</p>
                     </div>
+                  </div>
+                  <div className="mt-6 p-6 bg-[#14171B] rounded-xl">
+                    <p className="text-sm text-white/70 leading-relaxed">
+                      Kami menyampaikan skema yang berlaku untuk proyek Anda sejak percakapan pertama, sebelum angka penawaran dibahas. Bila kebutuhan administrasi Anda tidak dapat kami penuhi, kami menyampaikannya di awal &mdash; bukan setelah negosiasi berjalan.
+                    </p>
                   </div>
                 </div>
               </FadeIn>

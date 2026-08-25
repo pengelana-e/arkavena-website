@@ -1,0 +1,46 @@
+:root{
+/* ---- Brand: navy (from the ARKAVENA mark) ---- */
+--navy-950:#080D18;
+--navy-900:#0E1626;
+--navy-850:#111C2E;
+--navy-800:#16233B;
+--navy-700:#1F2F4A;
+--navy-600:#2C3E5C;
+--navy-500:#47597A;
+--navy-400:#6C7C99;
+--navy-300:#9AA6BC;
+--navy-200:#C4CCDA;
+--navy-100:#E2E6EE;
+
+/* ---- Brand: architectural gold (from the mark) ---- */
+--gold-700:#8A6430;
+--gold-600:#A97C3F;
+--gold-500:#C1955C;
+--gold-400:#D3A968;
+--gold-300:#E3C795;
+--gold-200:#EFDCBD;
+--gold-100:#F7EEDE;
+
+/* ---- Bone: warm architectural whites ---- */
+--bone-050:#FCFAF7;
+--bone-100:#F5F2EC;
+--bone-200:#EAE5DD;
+--bone-300:#DCD6CA;
+--bone-400:#C6BEAF;
+
+/* ---- Stone: warm neutrals for secondary text & rules ---- */
+--stone-600:#8B8577;
+--stone-700:#6A655A;
+--stone-800:#4A463E;
+--stone-900:#2C2A25;
+
+/* ---- Semantic hues (muted, site-report register) ---- */
+--signal-ok:#3F7A5E;
+--signal-ok-soft:#E4EEE8;
+--signal-hold:#B8863B;
+--signal-hold-soft:#F6EBD8;
+--signal-risk:#A6402F;
+--signal-risk-soft:#F5E4E0;
+--signal-info:#2F5D7C;
+--signal-info-soft:#E3ECF2;
+}

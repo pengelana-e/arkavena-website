@@ -16,3 +16,4 @@ export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
 
   return <Accordion items={items} className="w-full" />;
 }
+

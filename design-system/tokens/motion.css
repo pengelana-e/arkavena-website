@@ -1,0 +1,11 @@
+:root{
+--dur-instant:90ms; /* @kind other */
+--dur-fast:160ms; /* @kind other */
+--dur-base:220ms; /* @kind other */
+--dur-slow:400ms; /* @kind other */
+--dur-reveal:620ms; /* @kind other */
+--ease-standard:cubic-bezier(.2,.6,.2,1); /* @kind other */
+--ease-out:cubic-bezier(0,.6,.3,1); /* @kind other */
+--ease-in:cubic-bezier(.5,0,1,.5); /* @kind other */
+--transition-control:background-color var(--dur-fast) var(--ease-standard),border-color var(--dur-fast) var(--ease-standard),color var(--dur-fast) var(--ease-standard);
+}

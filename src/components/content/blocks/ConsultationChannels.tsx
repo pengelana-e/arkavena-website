@@ -74,7 +74,7 @@ export function ConsultationChannels({ whatsappMessage }: ConsultationChannelsPr
   return (
     <>
       {channels.some((channel) => channel.temporary) && (
-        <p className="mb-3 text-xs font-medium text-[#A76B1F]">
+        <p className="mb-3 text-xs font-medium text-[var(--signal-hold)]">
           Kontak WhatsApp resmi belum tersedia. Untuk saat ini, gunakan email
           di bawah — halaman ini akan diperbarui begitu nomor WhatsApp resmi
           aktif.
@@ -87,9 +87,9 @@ export function ConsultationChannels({ whatsappMessage }: ConsultationChannelsPr
               href={channel.href}
               target={channel.href.startsWith("http") ? "_blank" : undefined}
               rel={channel.href.startsWith("http") ? "noopener noreferrer" : undefined}
-              className="inline-flex items-center gap-2 rounded-md border border-[#E8DED0] bg-white px-4 py-2.5 font-medium text-[#0E1B26] transition-colors hover:border-[#B88A4A]/40"
+              className="inline-flex items-center gap-2 rounded-md border border-border bg-white px-4 py-2.5 font-medium text-text transition-colors hover:border-accent/40"
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-[#B88A4A]">
+              <span className="text-xs font-bold uppercase tracking-wider text-accent">
                 {channel.label}
               </span>
               <span>{channel.value}</span>
@@ -100,3 +100,5 @@ export function ConsultationChannels({ whatsappMessage }: ConsultationChannelsPr
     </>
   );
 }
+
+

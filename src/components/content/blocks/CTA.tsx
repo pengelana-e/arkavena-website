@@ -46,9 +46,9 @@ function CTAButton({
 
 export function CTA({ heading, body, primary, secondary }: CTAProps) {
   return (
-    <section className="my-10 rounded-lg bg-[#1C2D38] px-6 py-8 text-white sm:px-8">
+    <section className="my-10 rounded-lg bg-inverse px-6 py-8 text-white sm:px-8">
       {heading && (
-        <h2 className="font-[family-name:var(--font-space-grotesk)] text-2xl font-bold text-white">
+        <h2 className="font-display text-2xl font-bold text-white">
           {heading}
         </h2>
       )}
@@ -56,7 +56,7 @@ export function CTA({ heading, body, primary, secondary }: CTAProps) {
       <div className="mt-6 flex flex-wrap gap-3">
         <CTAButton
           link={primary}
-          className="inline-flex items-center rounded-md bg-[#B88A4A] px-5 py-3 font-semibold text-white transition-colors hover:bg-[#a2793f]"
+          className="inline-flex items-center rounded-md bg-accent px-5 py-3 font-semibold text-white transition-colors hover:bg-[#a2793f]"
         />
         {secondary && (
           <CTAButton
@@ -95,3 +95,5 @@ export function ContentCTA({ item }: { item: ContentItem }) {
     />
   );
 }
+
+

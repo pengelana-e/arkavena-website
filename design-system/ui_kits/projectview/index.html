@@ -1,0 +1,34 @@
+<!-- @dsCard group="ProjectView" viewport="1440x900" name="ProjectView — Ringkasan proyek" subtitle="Owner-facing project control surface: progress against plan, change log, field activity" -->
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>ProjectView — ARKAVENA</title><link rel="stylesheet" href="../../styles.css"><style>html,body{margin:0;background:var(--bone-100)}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script></head><body><div id="root"></div>
+<script type="text/babel" src="Shell.jsx"></script>
+<script type="text/babel" src="Views.jsx"></script>
+<script type="text/babel">
+const {Dialog,Button,Callout,Field,Input,Checkbox}=window.ARKAVENADesignSystem_fbc301;
+const TITLES={progres:'Progres detail per zona',biaya:'Rincian biaya dan penyerapan',dokumen:'Register dokumen proyek',perubahan:'Riwayat perubahan lengkap',dokumentasi:'Dokumentasi foto lapangan',facility:'Facility care pasca serah terima'};
+function App(){
+  const [view,setView]=React.useState('ringkasan');
+  const [dlg,setDlg]=React.useState(false);
+  const [ack,setAck]=React.useState(false);
+  return <div style={{display:'flex',minHeight:'100vh'}}>
+    <Sidebar active={view} onNavigate={setView}/>
+    <main style={{flex:1,minWidth:0,display:'flex',flexDirection:'column'}}>
+      <Topbar onApprove={()=>setDlg(true)}/>
+      {view==='ringkasan'?<Ringkasan onApprove={()=>setDlg(true)}/>:<Placeholder title={TITLES[view]}/>}
+    </main>
+    <Dialog open={dlg} onClose={()=>setDlg(false)} width={600} label="PERSETUJUAN PERUBAHAN &middot; CO-014" title="Ganti material lantai lantai 2"
+      footer={<><Button variant="secondary" size="sm" onClick={()=>setDlg(false)}>Tinjau nanti</Button><Button variant="primary" size="sm" disabled={!ack} onClick={()=>{setDlg(false);setAck(false)}}>Setujui perubahan</Button></>}>
+      <div style={{display:'grid',gap:18}}>
+        <p>Penggantian keramik 60&times;60 menjadi homogeneous tile pada seluruh area lantai 2, atas permintaan Anda pada kunjungan 18 Agu 2026.</p>
+        <Callout status="hold" title="Dampak yang tercatat">Biaya bertambah Rp 24.500.000 (finishing). Serah terima bergeser 4 hari kerja menjadi 18 Des 2026.</Callout>
+        <Field label="CATATAN UNTUK TIM" hint="Opsional — akan tersimpan pada berita acara CO-014."><Input multiline rows={2} placeholder="Mohon gunakan nat warna gelap."/></Field>
+        <Checkbox checked={ack} onChange={setAck} label="Saya memahami dampak biaya dan waktu di atas."/>
+      </div>
+    </Dialog>
+  </div>;
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script></body></html>

@@ -34,8 +34,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Proses Kerja",
       "heading": "Cara Kerja Arkavena",
       "summary": "Dari konsultasi awal hingga serah terima, setiap tahap dirancang agar ruang lingkup, biaya, jadwal, dan keputusan penting tetap terdokumentasi.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/cara-kerja/hero.webp",
+      "imageAlt": "Kamar tidur dengan skema warna cokelat dan penyimpanan built-in"
     },
     "relationships": {
       "services": [],
@@ -66,7 +66,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/cara-kerja",
-    "sourcePath": "content/pages/cara-kerja.mdx",
+    "sourcePath": "content\\pages\\cara-kerja.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -115,8 +115,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "FAQ",
       "heading": "Pertanyaan Umum",
       "summary": "Jawaban atas pertanyaan yang paling sering ditanyakan calon klien sebelum memulai konsultasi dengan Arkavena.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/faq/hero.webp",
+      "imageAlt": "Dapur modern dengan kabinet kayu dan peralatan built-in"
     },
     "relationships": {
       "services": [],
@@ -208,7 +208,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/faq",
-    "sourcePath": "content/pages/faq.mdx",
+    "sourcePath": "content\\pages\\faq.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -312,7 +312,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/",
-    "sourcePath": "content/pages/home.mdx",
+    "sourcePath": "content\\pages\\home.mdx",
     "breadcrumb": [],
     "wordCount": 451,
     "readingMinutes": 2,
@@ -354,8 +354,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Konsultasi",
       "heading": "Konsultasikan Proyek Anda",
       "summary": "Ceritakan rencana proyek Anda. Tim Arkavena akan meninjau kebutuhan Anda dan menindaklanjuti melalui jalur kontak yang tersedia.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/konsultasi-proyek/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik dengan carport, tampak depan"
     },
     "relationships": {
       "services": [],
@@ -395,7 +395,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/konsultasi-proyek",
-    "sourcePath": "content/pages/konsultasi-proyek.mdx",
+    "sourcePath": "content\\pages\\konsultasi-proyek.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -443,8 +443,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Kontak",
       "heading": "Hubungi Arkavena",
       "summary": "Sampaikan gambaran proyek Anda, dan tim Arkavena akan menindaklanjuti sesuai jalur kontak yang tersedia.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/kontak/hero.webp",
+      "imageAlt": "Fasad gerbang kawasan hunian bergaya klasik modern"
     },
     "relationships": {
       "services": [],
@@ -484,7 +484,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/kontak",
-    "sourcePath": "content/pages/kontak.mdx",
+    "sourcePath": "content\\pages\\kontak.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -511,7 +511,7 @@ export const contentManifest: ContentItem[] = [
     "status": "published",
     "title": "Layanan Arkavena",
     "slug": "layanan",
-    "description": "Cakupan layanan Arkavena meliputi pembangunan, renovasi, bangunan komersial, building maintenance, design and build, hingga manajemen konstruksi.",
+    "description": "Tiga cara memulai bersama Arkavena — perawatan bangunan eksisting, pembangunan baru, atau layanan pendukung untuk memperjelas keputusan sebelum pekerjaan dimulai.",
     "excerpt": "Layanan Arkavena mencakup pelaksanaan konstruksi dan pengendalian proyek, dengan ruang lingkup akhir mengikuti kebutuhan dan kontrak.",
     "seoTitle": null,
     "primaryKeyword": "layanan arkavena",
@@ -533,8 +533,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Layanan",
       "heading": "Layanan Arkavena",
       "summary": "Dari pembangunan baru hingga perawatan fasilitas, layanan Arkavena disusun agar ruang lingkup dan pengendalian proyek berjalan berdampingan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/layanan/hero.webp",
+      "imageAlt": "Area kawasan hunian dengan sistem satu pintu (one gate system)"
     },
     "relationships": {
       "services": [],
@@ -565,7 +565,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/layanan",
-    "sourcePath": "content/pages/layanan.mdx",
+    "sourcePath": "content\\pages\\layanan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -576,9 +576,29 @@ export const contentManifest: ContentItem[] = [
         "path": "/layanan"
       }
     ],
-    "wordCount": 229,
-    "readingMinutes": 1,
+    "wordCount": 453,
+    "readingMinutes": 2,
     "internalLinks": [
+      "/layanan/building-maintenance",
+      "/layanan/preventive-maintenance-bangunan",
+      "/layanan/corrective-maintenance-bangunan",
+      "/layanan/renovasi-rumah",
+      "/layanan/renovasi-bangunan-komersial",
+      "/layanan/interior-fit-out",
+      "/layanan/bangun-rumah",
+      "/layanan/bangun-bangunan-komersial",
+      "/layanan/design-and-build",
+      "/layanan/manajemen-konstruksi",
+      "/layanan/estimasi-biaya-konstruksi",
+      "/layanan/penyusunan-rab",
+      "/layanan/audit-biaya-proyek",
+      "/layanan/pengawasan-proyek",
+      "/layanan/owner-representative",
+      "/layanan/value-engineering",
+      "/layanan/quality-control-konstruksi",
+      "/layanan/pengendalian-biaya-proyek",
+      "/layanan/pengendalian-cashflow-proyek",
+      "/layanan/pengendalian-jadwal-proyek",
       "/mengapa-arkavena",
       "/cara-kerja"
     ],
@@ -615,8 +635,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Diferensiasi",
       "heading": "Mengapa Arkavena",
       "summary": "Konstruksi bukan hanya kegiatan membangun. Arkavena menambahkan lapisan pengendalian pada ruang lingkup, biaya, jadwal, mutu, dan risiko.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/mengapa-arkavena/hero.webp",
+      "imageAlt": "Bangunan kos/rumah kontrakan bergaya art deco"
     },
     "relationships": {
       "services": [],
@@ -647,7 +667,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/mengapa-arkavena",
-    "sourcePath": "content/pages/mengapa-arkavena.mdx",
+    "sourcePath": "content\\pages\\mengapa-arkavena.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -696,8 +716,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan",
       "heading": "Panduan Konstruksi Arkavena",
       "summary": "Pusat panduan praktis seputar perencanaan, biaya, pelaksanaan, dan pengendalian proyek konstruksi serta perawatan bangunan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/panduan/hero.webp",
+      "imageAlt": "Ruang tamu bergaya modern dengan pencahayaan hangat"
     },
     "relationships": {
       "services": [],
@@ -728,7 +748,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/panduan",
-    "sourcePath": "content/pages/panduan.mdx",
+    "sourcePath": "content\\pages\\panduan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -775,8 +795,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Proyek",
       "heading": "Studi Proyek Arkavena",
       "summary": "Studi proyek akan ditampilkan setelah data, dokumentasi, dan izin publikasinya selesai diverifikasi.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/proyek/hero.webp",
+      "imageAlt": "Gerbang dan jalan utama kawasan hunian"
     },
     "relationships": {
       "services": [],
@@ -807,7 +827,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/proyek",
-    "sourcePath": "content/pages/proyek.mdx",
+    "sourcePath": "content\\pages\\proyek.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -855,8 +875,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Sektor",
       "heading": "Sektor Bangunan",
       "summary": "Setiap jenis bangunan memiliki kebutuhan yang berbeda. Arkavena menyesuaikan pendekatan kerja dengan konteks masing-masing sektor.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/sektor/hero.webp",
+      "imageAlt": "Deretan rumah tinggal dua lantai saat senja"
     },
     "relationships": {
       "services": [],
@@ -887,7 +907,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/sektor",
-    "sourcePath": "content/pages/sektor.mdx",
+    "sourcePath": "content\\pages\\sektor.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -936,8 +956,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Tentang Kami",
       "heading": "Tentang Arkavena",
       "summary": "Arkavena adalah identitas baru dari ManajemenKonstruksi.id, dibangun di atas prinsip transparansi, keterukuran, akuntabilitas, dan dokumentasi kerja.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/tentang/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
     "relationships": {
       "services": [],
@@ -968,7 +988,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/tentang",
-    "sourcePath": "content/pages/tentang.mdx",
+    "sourcePath": "content\\pages\\tentang.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -1018,8 +1038,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Wilayah",
       "heading": "Wilayah Layanan Arkavena",
       "summary": "Arkavena melayani proyek di Surabaya dan area sekitarnya. Daftar berikut menunjukkan cakupan layanan, bukan lokasi kantor cabang.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/pages/wilayah/hero.webp",
+      "imageAlt": "Gerbang masuk kawasan hunian dengan pos keamanan"
     },
     "relationships": {
       "services": [],
@@ -1050,7 +1070,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "pages",
     "route": "/wilayah",
-    "sourcePath": "content/pages/wilayah.mdx",
+    "sourcePath": "content\\pages\\wilayah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -1099,8 +1119,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Audit Biaya",
       "heading": "Periksa Catatan Biaya Proyek Secara Terstruktur",
       "summary": "Arkavena membantu memeriksa transaksi, kontrak, pembayaran, dan variation proyek berdasarkan ruang lingkup audit yang disepakati bersama.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/audit-biaya-proyek/hero.webp",
+      "imageAlt": "Bangunan hunian sewa bergaya klasik saat senja"
     },
     "relationships": {
       "services": [
@@ -1180,7 +1200,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/audit-biaya-proyek",
-    "sourcePath": "content/services/audit-biaya-proyek.mdx",
+    "sourcePath": "content\\services\\audit-biaya-proyek.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -1235,8 +1255,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Bangunan Komersial",
       "heading": "Bangun Bangunan Komersial dengan Koordinasi Operasional yang Jelas",
       "summary": "Arkavena membantu menerjemahkan kebutuhan bisnis menjadi ruang lingkup konstruksi yang terkoordinasi, dengan pengendalian biaya, mutu, dan jadwal.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/bangun-bangunan-komersial/hero.webp",
+      "imageAlt": "Bangunan kos/rumah kontrakan bergaya art deco"
     },
     "relationships": {
       "services": [
@@ -1319,7 +1339,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/bangun-bangunan-komersial",
-    "sourcePath": "content/services/bangun-bangunan-komersial.mdx",
+    "sourcePath": "content\\services\\bangun-bangunan-komersial.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -1372,8 +1392,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Bangun Rumah",
       "heading": "Bangun Rumah dengan Ruang Lingkup dan Pengendalian yang Jelas",
       "summary": "Arkavena membantu mengelola proses pembangunan rumah melalui perencanaan, pelaksanaan, pemantauan, dan pelaporan sesuai ruang lingkup proyek.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/bangun-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
     "relationships": {
       "services": [
@@ -1455,7 +1475,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/bangun-rumah",
-    "sourcePath": "content/services/bangun-rumah.mdx",
+    "sourcePath": "content\\services\\bangun-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -1508,8 +1528,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Building Maintenance",
       "heading": "Rawat Kondisi dan Fungsi Bangunan Secara Terencana",
       "summary": "Arkavena membantu memantau kondisi bangunan melalui inspeksi berkala, prioritas pekerjaan, dan dokumentasi riwayat perawatan yang konsisten.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/building-maintenance/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai dengan taman depan"
     },
     "relationships": {
       "services": [
@@ -1590,7 +1610,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/building-maintenance",
-    "sourcePath": "content/services/building-maintenance.mdx",
+    "sourcePath": "content\\services\\building-maintenance.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -1686,7 +1706,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/contoh-layanan",
-    "sourcePath": "content/services/contoh-layanan.mdx",
+    "sourcePath": "content\\services\\contoh-layanan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -1739,8 +1759,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Corrective Maintenance",
       "heading": "Tangani Kerusakan Bangunan dari Investigasi hingga Verifikasi",
       "summary": "Arkavena membantu menangani kerusakan bangunan yang sudah teridentifikasi melalui investigasi penyebab, penetapan ruang lingkup perbaikan, dan verifikasi hasil.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/corrective-maintenance-bangunan/hero.webp",
+      "imageAlt": "Dapur modern dengan kabinet kayu dan peralatan built-in"
     },
     "relationships": {
       "services": [
@@ -1819,7 +1839,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/corrective-maintenance-bangunan",
-    "sourcePath": "content/services/corrective-maintenance-bangunan.mdx",
+    "sourcePath": "content\\services\\corrective-maintenance-bangunan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -1874,8 +1894,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Design and Build",
       "heading": "Design and Build: Desain dan Pelaksanaan dalam Satu Alur Kerja",
       "summary": "Arkavena mengoordinasikan kebutuhan, desain, biaya, dan constructability sejak awal agar keputusan desain dan pelaksanaan tidak berjalan terpisah.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/design-and-build/hero.webp",
+      "imageAlt": "Kamar tidur modern tampak atas dengan penataan rapi"
     },
     "relationships": {
       "services": [
@@ -1957,7 +1977,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/design-and-build",
-    "sourcePath": "content/services/design-and-build.mdx",
+    "sourcePath": "content\\services\\design-and-build.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -2010,8 +2030,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Estimasi Biaya",
       "heading": "Perkirakan Kisaran Biaya Sejak Tahap Perencanaan Awal",
       "summary": "Arkavena membantu memperkirakan kisaran kebutuhan biaya pada tahap awal proyek untuk mendukung feasibility dan pengambilan keputusan sebelum desain lengkap.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/estimasi-biaya-konstruksi/hero.webp",
+      "imageAlt": "Kamar tidur modern tampak atas dengan penataan rapi"
     },
     "relationships": {
       "services": [
@@ -2091,7 +2111,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/estimasi-biaya-konstruksi",
-    "sourcePath": "content/services/estimasi-biaya-konstruksi.mdx",
+    "sourcePath": "content\\services\\estimasi-biaya-konstruksi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -2146,8 +2166,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Interior Fit-Out",
       "heading": "Selesaikan Ruang Interior Anda agar Siap Fungsi",
       "summary": "Arkavena mengoordinasikan penyelesaian ruang interior mulai dari partisi, plafon, lantai, hingga pencahayaan agar sesuai fungsi dan workflow Anda.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/interior-fit-out/hero.webp",
+      "imageAlt": "Ruang tamu bergaya modern dengan pencahayaan hangat"
     },
     "relationships": {
       "services": [
@@ -2228,7 +2248,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/interior-fit-out",
-    "sourcePath": "content/services/interior-fit-out.mdx",
+    "sourcePath": "content\\services\\interior-fit-out.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -2283,8 +2303,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Manajemen Konstruksi",
       "heading": "Kelola Proyek Anda Secara Terintegrasi, Bukan Terfragmentasi",
       "summary": "Arkavena mengelola scope, biaya, jadwal, mutu, dan risiko proyek secara terintegrasi, mendukung koordinasi antar pihak yang terlibat.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/manajemen-konstruksi/hero.webp",
+      "imageAlt": "Bangunan kos/rumah kontrakan bergaya art deco"
     },
     "relationships": {
       "services": [
@@ -2367,7 +2387,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/manajemen-konstruksi",
-    "sourcePath": "content/services/manajemen-konstruksi.mdx",
+    "sourcePath": "content\\services\\manajemen-konstruksi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -2420,8 +2440,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Owner Representative",
       "heading": "Wakilkan Kepentingan Anda dalam Koordinasi Proyek",
       "summary": "Arkavena membantu owner memantau kepentingan proyek melalui representasi dalam koordinasi, konsolidasi informasi, dan pemantauan keputusan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/owner-representative/hero.webp",
+      "imageAlt": "Ruang tamu bergaya modern dengan pencahayaan hangat"
     },
     "relationships": {
       "services": [
@@ -2502,7 +2522,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/owner-representative",
-    "sourcePath": "content/services/owner-representative.mdx",
+    "sourcePath": "content\\services\\owner-representative.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -2555,8 +2575,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Pengawasan Proyek",
       "heading": "Verifikasi Pekerjaan Lapangan Terhadap Ruang Lingkup dan Mutu",
       "summary": "Arkavena memantau pekerjaan lapangan melalui observasi, verifikasi progres, dan pelaporan temuan agar deviasi dapat dikenali lebih awal.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/pengawasan-proyek/hero.webp",
+      "imageAlt": "Gerbang masuk kawasan hunian dengan pos keamanan"
     },
     "relationships": {
       "services": [
@@ -2637,7 +2657,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/pengawasan-proyek",
-    "sourcePath": "content/services/pengawasan-proyek.mdx",
+    "sourcePath": "content\\services\\pengawasan-proyek.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -2690,8 +2710,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Pengendalian Biaya",
       "heading": "Pantau Baseline, Komitmen, dan Realisasi Biaya Proyek Anda",
       "summary": "Arkavena membantu menetapkan baseline anggaran dan memantau commitment, actual cost, variation, serta forecast secara berkelanjutan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/pengendalian-biaya-proyek/hero.webp",
+      "imageAlt": "Deretan unit hunian sewa dua lantai"
     },
     "relationships": {
       "services": [
@@ -2775,7 +2795,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/pengendalian-biaya-proyek",
-    "sourcePath": "content/services/pengendalian-biaya-proyek.mdx",
+    "sourcePath": "content\\services\\pengendalian-biaya-proyek.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -2828,8 +2848,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Pengendalian Cashflow",
       "heading": "Rencanakan Kebutuhan Dana Berdasarkan Jadwal dan Progres Proyek",
       "summary": "Arkavena membantu menyusun dan memantau rencana arus kas agar kebutuhan dana proyek lebih terlihat dan dapat dievaluasi.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/pengendalian-cashflow-proyek/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik Eropa dengan jendela lengkung"
     },
     "relationships": {
       "services": [
@@ -2910,7 +2930,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/pengendalian-cashflow-proyek",
-    "sourcePath": "content/services/pengendalian-cashflow-proyek.mdx",
+    "sourcePath": "content\\services\\pengendalian-cashflow-proyek.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -2964,8 +2984,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Pengendalian Jadwal",
       "heading": "Pantau Jadwal Proyek Melalui Analisis Mendalam, Bukan Sekadar Tanggal",
       "summary": "Arkavena membantu menyusun activity logic, memantau variance, dan meninjau critical activity sebagai lapisan spesialis dalam pengendalian jadwal proyek.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/pengendalian-jadwal-proyek/hero.webp",
+      "imageAlt": "Bangunan hunian sewa (kos) dua lantai gaya klasik modern"
     },
     "relationships": {
       "services": [
@@ -3046,7 +3066,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/pengendalian-jadwal-proyek",
-    "sourcePath": "content/services/pengendalian-jadwal-proyek.mdx",
+    "sourcePath": "content\\services\\pengendalian-jadwal-proyek.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -3101,8 +3121,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Penyusunan RAB",
       "heading": "Susun RAB dengan Rincian Volume dan Harga Satuan yang Jelas",
       "summary": "Arkavena membantu menyusun rencana anggaran biaya berdasarkan gambar, spesifikasi, dan volume pekerjaan yang tersedia sebagai baseline anggaran Anda.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/penyusunan-rab/hero.webp",
+      "imageAlt": "Gerbang dan jalan utama kawasan hunian"
     },
     "relationships": {
       "services": [
@@ -3183,7 +3203,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/penyusunan-rab",
-    "sourcePath": "content/services/penyusunan-rab.mdx",
+    "sourcePath": "content\\services\\penyusunan-rab.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -3238,8 +3258,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Preventive Maintenance",
       "heading": "Bangun Sistem Perawatan Terjadwal Berbasis Prioritas Risiko",
       "summary": "Arkavena membantu menyusun asset register, jadwal inspeksi, dan kalender perawatan agar tindakan preventif terjadwal dan terdokumentasi secara konsisten.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/preventive-maintenance-bangunan/hero.webp",
+      "imageAlt": "Area kawasan hunian dengan sistem satu pintu (one gate system)"
     },
     "relationships": {
       "services": [
@@ -3318,7 +3338,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/preventive-maintenance-bangunan",
-    "sourcePath": "content/services/preventive-maintenance-bangunan.mdx",
+    "sourcePath": "content\\services\\preventive-maintenance-bangunan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -3373,8 +3393,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Quality Control",
       "heading": "Bangun Sistem Penerimaan Mutu yang Terdokumentasi",
       "summary": "Arkavena membantu menyusun acceptance criteria, inspection and test plan, serta sistem pelacakan nonconformance sebagai lapisan teknis pengendalian mutu.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/quality-control-konstruksi/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
     "relationships": {
       "services": [
@@ -3455,7 +3475,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/quality-control-konstruksi",
-    "sourcePath": "content/services/quality-control-konstruksi.mdx",
+    "sourcePath": "content\\services\\quality-control-konstruksi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -3510,8 +3530,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Renovasi Bangunan Komersial",
       "heading": "Renovasi Bangunan Komersial Tanpa Mengorbankan Operasional",
       "summary": "Arkavena membantu merenovasi bangunan komersial dengan mempertimbangkan operasional yang tetap berjalan, kondisi eksisting, dan koordinasi antar disiplin teknis.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/renovasi-bangunan-komersial/hero.webp",
+      "imageAlt": "Bangunan hunian sewa (kos) dua lantai gaya klasik modern"
     },
     "relationships": {
       "services": [
@@ -3593,7 +3613,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/renovasi-bangunan-komersial",
-    "sourcePath": "content/services/renovasi-bangunan-komersial.mdx",
+    "sourcePath": "content\\services\\renovasi-bangunan-komersial.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -3649,8 +3669,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Renovasi Rumah",
       "heading": "Renovasi Rumah dengan Perhatian pada Kondisi Eksisting",
       "summary": "Arkavena mengelola renovasi rumah dengan memperhatikan kondisi bangunan lama, kebutuhan penghuni, dan integrasi pekerjaan baru dan lama.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/renovasi-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik dengan carport, tampak depan"
     },
     "relationships": {
       "services": [
@@ -3733,7 +3753,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/renovasi-rumah",
-    "sourcePath": "content/services/renovasi-rumah.mdx",
+    "sourcePath": "content\\services\\renovasi-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -3786,8 +3806,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Value Engineering",
       "heading": "Evaluasi Alternatif Berdasarkan Fungsi, Biaya, dan Risiko",
       "summary": "Arkavena membantu mengevaluasi alternatif desain, material, dan metode kerja secara sistematis, mempertimbangkan fungsi, biaya, dan konsekuensinya.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/services/value-engineering/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai pada malam hari dengan pencahayaan fasad"
     },
     "relationships": {
       "services": [
@@ -3868,7 +3888,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "services",
     "route": "/layanan/value-engineering",
-    "sourcePath": "content/services/value-engineering.mdx",
+    "sourcePath": "content\\services\\value-engineering.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -4004,7 +4024,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/cafe",
-    "sourcePath": "content/sectors/cafe.mdx",
+    "sourcePath": "content\\sectors\\cafe.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -4098,7 +4118,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/contoh-sektor",
-    "sourcePath": "content/sectors/contoh-sektor.mdx",
+    "sourcePath": "content\\sectors\\contoh-sektor.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -4235,7 +4255,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/gudang",
-    "sourcePath": "content/sectors/gudang.mdx",
+    "sourcePath": "content\\sectors\\gudang.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -4380,7 +4400,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/hotel",
-    "sourcePath": "content/sectors/hotel.mdx",
+    "sourcePath": "content\\sectors\\hotel.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -4524,7 +4544,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/kantor",
-    "sourcePath": "content/sectors/kantor.mdx",
+    "sourcePath": "content\\sectors\\kantor.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -4668,7 +4688,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/klinik",
-    "sourcePath": "content/sectors/klinik.mdx",
+    "sourcePath": "content\\sectors\\klinik.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -4728,8 +4748,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Bangunan Kos",
       "heading": "Bangunan Kos yang Efisien untuk Dihuni dan Dikelola",
       "summary": "Arkavena membantu merencanakan dan mengendalikan proyek bangunan kos dengan mempertimbangkan efisiensi unit, privasi, utilitas, dan kemudahan pengelolaan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/sectors/kos/hero.webp",
+      "imageAlt": "Bangunan hunian sewa (kos) dua lantai gaya klasik modern"
     },
     "relationships": {
       "services": [
@@ -4812,7 +4832,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/kos",
-    "sourcePath": "content/sectors/kos.mdx",
+    "sourcePath": "content\\sectors\\kos.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -4956,7 +4976,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/masjid",
-    "sourcePath": "content/sectors/masjid.mdx",
+    "sourcePath": "content\\sectors\\masjid.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -5100,7 +5120,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/pabrik",
-    "sourcePath": "content/sectors/pabrik.mdx",
+    "sourcePath": "content\\sectors\\pabrik.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -5245,7 +5265,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/restoran",
-    "sourcePath": "content/sectors/restoran.mdx",
+    "sourcePath": "content\\sectors\\restoran.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -5305,8 +5325,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Ruko",
       "heading": "Ruko yang Mendukung Fungsi Usaha dan Fleksibilitas Tenant",
       "summary": "Arkavena membantu merencanakan dan mengendalikan proyek ruko dengan mempertimbangkan fungsi usaha, akses, utilitas, dan kemungkinan perubahan tenant.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/sectors/ruko/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
     "relationships": {
       "services": [
@@ -5393,7 +5413,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/ruko",
-    "sourcePath": "content/sectors/ruko.mdx",
+    "sourcePath": "content\\sectors\\ruko.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -5453,8 +5473,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Rumah Tinggal",
       "heading": "Rumah Tinggal yang Dirancang untuk Kebutuhan Penghuni Sesungguhnya",
       "summary": "Arkavena membantu merencanakan dan mengendalikan proyek rumah tinggal sesuai kebutuhan ruang, privasi, biaya, mutu, jadwal, dan risiko keluarga Anda.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/sectors/rumah-tinggal/hero.webp",
+      "imageAlt": "Deretan rumah tinggal dua lantai saat senja"
     },
     "relationships": {
       "services": [
@@ -5539,7 +5559,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/rumah-tinggal",
-    "sourcePath": "content/sectors/rumah-tinggal.mdx",
+    "sourcePath": "content\\sectors\\rumah-tinggal.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -5686,7 +5706,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/sekolah",
-    "sourcePath": "content/sectors/sekolah.mdx",
+    "sourcePath": "content\\sectors\\sekolah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -5831,7 +5851,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/showroom-retail",
-    "sourcePath": "content/sectors/showroom-retail.mdx",
+    "sourcePath": "content\\sectors\\showroom-retail.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -5890,8 +5910,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Villa",
       "heading": "Villa yang Nyaman untuk Dihuni, Efisien untuk Dikelola",
       "summary": "Arkavena membantu merencanakan dan mengendalikan proyek pembangunan atau renovasi villa dengan mempertimbangkan privasi, kenyamanan, dan kemudahan pengelolaan jangka panjang.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/sectors/villa/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik dengan carport, tampak depan"
     },
     "relationships": {
       "services": [
@@ -5974,7 +5994,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "sectors",
     "route": "/sektor/villa",
-    "sourcePath": "content/sectors/villa.mdx",
+    "sourcePath": "content\\sectors\\villa.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -6072,7 +6092,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "locations",
     "route": "/wilayah/contoh-wilayah",
-    "sourcePath": "content/locations/contoh-wilayah.mdx",
+    "sourcePath": "content\\locations\\contoh-wilayah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -6123,8 +6143,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Wilayah Gresik",
       "heading": "Pendampingan Proyek di Gresik dengan Scope dan Pengendalian yang Jelas",
       "summary": "Arkavena mendukung kebutuhan proyek di Gresik melalui layanan yang disesuaikan dengan jenis bangunan, tahap proyek, dan mandat owner.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi area layanan proyek Arkavena di Gresik"
+      "image": "/images/locations/gresik/hero.webp",
+      "imageAlt": "Gerbang dan jalan utama kawasan hunian"
     },
     "relationships": {
       "services": [
@@ -6206,7 +6226,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "locations",
     "route": "/wilayah/gresik",
-    "sourcePath": "content/locations/gresik.mdx",
+    "sourcePath": "content\\locations\\gresik.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -6262,8 +6282,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Wilayah Jawa Timur",
       "heading": "Cakupan Layanan Arkavena di Jawa Timur",
       "summary": "Arkavena memprioritaskan layanan di sejumlah kota Jawa Timur. Kebutuhan di area lain dievaluasi berdasarkan lokasi, ruang lingkup, dan kebutuhan mobilisasi.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi peta abstrak wilayah Jawa Timur tanpa penanda kantor cabang"
+      "image": "/images/locations/jawa-timur/hero.webp",
+      "imageAlt": "Fasad gerbang kawasan hunian bergaya klasik modern"
     },
     "relationships": {
       "services": [],
@@ -6314,7 +6334,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "locations",
     "route": "/wilayah/jawa-timur",
-    "sourcePath": "content/locations/jawa-timur.mdx",
+    "sourcePath": "content\\locations\\jawa-timur.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -6368,8 +6388,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Wilayah Lamongan",
       "heading": "Pendampingan Proyek di Lamongan dengan Scope dan Pengendalian yang Jelas",
       "summary": "Arkavena mendukung kebutuhan proyek di Lamongan melalui layanan yang disesuaikan dengan jenis bangunan, tahap proyek, dan mandat owner.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi area layanan proyek Arkavena di Lamongan"
+      "image": "/images/locations/lamongan/hero.webp",
+      "imageAlt": "Gerbang dan jalan utama kawasan hunian"
     },
     "relationships": {
       "services": [
@@ -6452,7 +6472,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "locations",
     "route": "/wilayah/lamongan",
-    "sourcePath": "content/locations/lamongan.mdx",
+    "sourcePath": "content\\locations\\lamongan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -6510,8 +6530,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Wilayah Malang",
       "heading": "Pendampingan Proyek di Malang dengan Scope dan Pengendalian yang Jelas",
       "summary": "Arkavena mendukung kebutuhan proyek di Malang melalui layanan yang disesuaikan dengan jenis bangunan, tahap proyek, dan mandat owner.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi area layanan proyek Arkavena di Malang"
+      "image": "/images/locations/malang/hero.webp",
+      "imageAlt": "Area kawasan hunian dengan sistem satu pintu (one gate system)"
     },
     "relationships": {
       "services": [
@@ -6599,7 +6619,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "locations",
     "route": "/wilayah/malang",
-    "sourcePath": "content/locations/malang.mdx",
+    "sourcePath": "content\\locations\\malang.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -6657,8 +6677,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Wilayah Mojokerto",
       "heading": "Pendampingan Proyek di Mojokerto dengan Scope dan Pengendalian yang Jelas",
       "summary": "Arkavena mendukung kebutuhan proyek di Mojokerto melalui layanan yang disesuaikan dengan jenis bangunan, tahap proyek, dan mandat owner.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi area layanan proyek Arkavena di Mojokerto"
+      "image": "/images/locations/mojokerto/hero.webp",
+      "imageAlt": "Fasad gerbang kawasan hunian bergaya klasik modern"
     },
     "relationships": {
       "services": [
@@ -6738,7 +6758,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "locations",
     "route": "/wilayah/mojokerto",
-    "sourcePath": "content/locations/mojokerto.mdx",
+    "sourcePath": "content\\locations\\mojokerto.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -6796,8 +6816,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Wilayah Pasuruan",
       "heading": "Pendampingan Proyek di Pasuruan dengan Scope dan Pengendalian yang Jelas",
       "summary": "Arkavena mendukung kebutuhan proyek di Pasuruan melalui layanan yang disesuaikan dengan jenis bangunan, tahap proyek, dan mandat owner.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi area layanan proyek Arkavena di Pasuruan"
+      "image": "/images/locations/pasuruan/hero.webp",
+      "imageAlt": "Gerbang masuk kawasan hunian dengan pos keamanan"
     },
     "relationships": {
       "services": [
@@ -6877,7 +6897,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "locations",
     "route": "/wilayah/pasuruan",
-    "sourcePath": "content/locations/pasuruan.mdx",
+    "sourcePath": "content\\locations\\pasuruan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -6935,8 +6955,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Wilayah Sidoarjo",
       "heading": "Pendampingan Proyek di Sidoarjo dengan Scope dan Pengendalian yang Jelas",
       "summary": "Arkavena mendukung kebutuhan proyek di Sidoarjo melalui layanan yang disesuaikan dengan jenis bangunan, tahap proyek, dan mandat owner.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi area layanan proyek Arkavena di Sidoarjo"
+      "image": "/images/locations/sidoarjo/hero.webp",
+      "imageAlt": "Area kawasan hunian dengan sistem satu pintu (one gate system)"
     },
     "relationships": {
       "services": [
@@ -7022,7 +7042,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "locations",
     "route": "/wilayah/sidoarjo",
-    "sourcePath": "content/locations/sidoarjo.mdx",
+    "sourcePath": "content\\locations\\sidoarjo.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -7081,8 +7101,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Wilayah Surabaya",
       "heading": "Pendampingan Proyek di Surabaya dengan Scope dan Pengendalian yang Jelas",
       "summary": "Arkavena mendukung kebutuhan proyek di Surabaya melalui layanan yang disesuaikan dengan jenis bangunan, tahap proyek, dan mandat owner.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi area layanan proyek Arkavena di Surabaya"
+      "image": "/images/locations/surabaya/hero.webp",
+      "imageAlt": "Gerbang masuk kawasan hunian dengan pos keamanan"
     },
     "relationships": {
       "services": [
@@ -7168,7 +7188,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "locations",
     "route": "/wilayah/surabaya",
-    "sourcePath": "content/locations/surabaya.mdx",
+    "sourcePath": "content\\locations\\surabaya.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -7201,7 +7221,7 @@ export const contentManifest: ContentItem[] = [
     "schemaVersion": 1,
     "id": "guide-apa-itu-building-maintenance",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Apa Itu Building Maintenance?",
     "slug": "apa-itu-building-maintenance",
     "description": "Building maintenance mencakup preventive, corrective, inspeksi, work order, dan pelaporan untuk menjaga kondisi aset bangunan — bukan facility management penuh atau renovasi.",
@@ -7218,17 +7238,17 @@ export const contentManifest: ContentItem[] = [
       "perawatan",
       "pengawasan"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Building Maintenance",
       "heading": "Apa Itu Building Maintenance? Menjaga Kondisi Aset, Bukan Facility Management Penuh",
       "summary": "Building maintenance mencakup preventive, corrective, inspeksi, dan pelaporan untuk menjaga kondisi aset bangunan — pahami cakupan dan batasannya.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/apa-itu-building-maintenance/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
     "relationships": {
       "services": [
@@ -7292,7 +7312,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "pillar",
       "pillar": null,
@@ -7302,7 +7322,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/apa-itu-building-maintenance",
-    "sourcePath": "content/guides/apa-itu-building-maintenance.mdx",
+    "sourcePath": "content\\guides\\apa-itu-building-maintenance.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -7329,14 +7349,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/perawatan-mep-bangunan",
       "/panduan/kontrak-building-maintenance"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-apa-itu-design-and-build",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Apa Itu Design and Build?",
     "slug": "apa-itu-design-and-build",
     "description": "Design and build menggabungkan desain dan pelaksanaan dalam satu koordinasi, dari project brief hingga handover — bukan selalu lebih murah atau cepat.",
@@ -7353,17 +7373,17 @@ export const contentManifest: ContentItem[] = [
       "perencanaan",
       "arsitektur"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Design and Documentation",
       "heading": "Apa Itu Design and Build? Satu Koordinasi untuk Desain dan Pelaksanaan",
       "summary": "Design and build menggabungkan desain dan pelaksanaan dalam satu koordinasi — pahami cakupan dan batasan model ini sebelum membandingkannya dengan pendekatan lain.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/apa-itu-design-and-build/hero.webp",
+      "imageAlt": "Ruang tamu bergaya modern dengan pencahayaan hangat"
     },
     "relationships": {
       "services": [
@@ -7431,7 +7451,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "pillar",
       "pillar": null,
@@ -7441,7 +7461,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/apa-itu-design-and-build",
-    "sourcePath": "content/guides/apa-itu-design-and-build.mdx",
+    "sourcePath": "content\\guides\\apa-itu-design-and-build.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -7466,14 +7486,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/gambar-kerja-vs-gambar-desain",
       "/panduan/koordinasi-arsitektur-struktur-mep"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-apa-itu-interior-fit-out",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Apa Itu Interior Fit-Out?",
     "slug": "apa-itu-interior-fit-out",
     "description": "Interior fit-out mencakup partisi, ceiling, flooring, dan koordinasi MEP untuk menyelesaikan ruang sesuai kebutuhan tenant — berbeda dari interior design dan renovasi.",
@@ -7490,17 +7510,17 @@ export const contentManifest: ContentItem[] = [
       "arsitektur",
       "finishing"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Design and Documentation",
       "heading": "Apa Itu Interior Fit-Out? Menyelesaikan Ruang Sesuai Kebutuhan Tenant",
       "summary": "Interior fit-out mencakup partisi, ceiling, flooring, hingga koordinasi MEP — berbeda dari interior design, renovasi, dan pengadaan furniture semata.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/apa-itu-interior-fit-out/hero.webp",
+      "imageAlt": "Ruang tamu bergaya modern dengan pencahayaan hangat"
     },
     "relationships": {
       "services": [
@@ -7561,7 +7581,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-design-and-build",
@@ -7571,7 +7591,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/apa-itu-interior-fit-out",
-    "sourcePath": "content/guides/apa-itu-interior-fit-out.mdx",
+    "sourcePath": "content\\guides\\apa-itu-interior-fit-out.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -7595,14 +7615,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/keuntungan-design-and-build",
       "/panduan/koordinasi-arsitektur-struktur-mep"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-apa-itu-manajemen-konstruksi",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Apa Itu Manajemen Konstruksi?",
     "slug": "apa-itu-manajemen-konstruksi",
     "description": "Manajemen konstruksi mengendalikan ruang lingkup, biaya, cashflow, jadwal, mutu, risiko, dan perubahan sepanjang proyek — bukan pelaksanaan fisik itu sendiri.",
@@ -7620,17 +7640,17 @@ export const contentManifest: ContentItem[] = [
       "pengawasan",
       "risiko"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Manajemen Risiko dan Pengendalian Proyek",
       "heading": "Apa Itu Manajemen Konstruksi? Sistem Pengendalian, Bukan Sekadar Pelaksanaan Fisik",
       "summary": "Manajemen konstruksi menambahkan lapisan pengendalian pada ruang lingkup, biaya, cashflow, jadwal, mutu, risiko, dan perubahan sepanjang siklus proyek.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/apa-itu-manajemen-konstruksi/hero.webp",
+      "imageAlt": "Gerbang masuk kawasan hunian dengan pos keamanan"
     },
     "relationships": {
       "services": [
@@ -7701,7 +7721,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "pillar",
       "pillar": null,
@@ -7711,7 +7731,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/apa-itu-manajemen-konstruksi",
-    "sourcePath": "content/guides/apa-itu-manajemen-konstruksi.mdx",
+    "sourcePath": "content\\guides\\apa-itu-manajemen-konstruksi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -7739,14 +7759,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/pengendalian-biaya-proyek",
       "/panduan/pengendalian-cashflow-proyek"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-apa-itu-pengawasan-proyek",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Apa Itu Pengawasan Proyek?",
     "slug": "apa-itu-pengawasan-proyek",
     "description": "Pengawasan proyek mencakup site observation, inspection, verifikasi progres, dan pelaporan isu — berbeda dari manajemen konstruksi dan quality control.",
@@ -7763,17 +7783,17 @@ export const contentManifest: ContentItem[] = [
       "pengawasan",
       "mutu"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Manajemen Risiko dan Pengendalian Proyek",
       "heading": "Apa Itu Pengawasan Proyek? Observasi dan Verifikasi, Bukan Jaminan Bebas Cacat",
       "summary": "Pengawasan proyek mencakup observasi lapangan, inspeksi, dan verifikasi progres — pahami cakupan dan batasannya sebelum menggunakan istilah ini secara umum.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/apa-itu-pengawasan-proyek/hero.webp",
+      "imageAlt": "Fasad gerbang kawasan hunian bergaya klasik modern"
     },
     "relationships": {
       "services": [
@@ -7840,7 +7860,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-manajemen-konstruksi",
@@ -7850,7 +7870,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/apa-itu-pengawasan-proyek",
-    "sourcePath": "content/guides/apa-itu-pengawasan-proyek.mdx",
+    "sourcePath": "content\\guides\\apa-itu-pengawasan-proyek.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -7873,14 +7893,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/tugas-manajemen-konstruksi",
       "/panduan/manajemen-konstruksi-vs-kontraktor"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-apa-itu-value-engineering-konstruksi",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Apa Itu Value Engineering Konstruksi?",
     "slug": "apa-itu-value-engineering-konstruksi",
     "description": "Value engineering mengevaluasi alternatif berdasarkan fungsi, biaya, risiko, constructability, dan konsekuensi lifecycle — bukan sekadar cost cutting.",
@@ -7897,17 +7917,17 @@ export const contentManifest: ContentItem[] = [
       "perencanaan",
       "risiko"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Manajemen Risiko dan Pengendalian Proyek",
       "heading": "Apa Itu Value Engineering? Bukan Sekadar Memilih Opsi Termurah",
       "summary": "Value engineering mengevaluasi alternatif desain, material, dan metode kerja berdasarkan fungsi, biaya, risiko, dan konsekuensi jangka panjang — bukan sekadar cost cutting.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/apa-itu-value-engineering-konstruksi/hero.webp",
+      "imageAlt": "Deretan rumah tinggal dua lantai saat senja"
     },
     "relationships": {
       "services": [
@@ -7967,7 +7987,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-manajemen-konstruksi",
@@ -7977,7 +7997,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/apa-itu-value-engineering-konstruksi",
-    "sourcePath": "content/guides/apa-itu-value-engineering-konstruksi.mdx",
+    "sourcePath": "content\\guides\\apa-itu-value-engineering-konstruksi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -8000,7 +8020,7 @@ export const contentManifest: ContentItem[] = [
       "/panduan/pengendalian-biaya-proyek",
       "/panduan/apa-itu-manajemen-konstruksi"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
@@ -8109,7 +8129,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-cafe",
-    "sourcePath": "content/guides/biaya-bangun-cafe.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-cafe.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -8242,7 +8262,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-gudang",
-    "sourcePath": "content/guides/biaya-bangun-gudang.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-gudang.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -8374,7 +8394,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-kantor",
-    "sourcePath": "content/guides/biaya-bangun-kantor.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-kantor.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -8407,7 +8427,7 @@ export const contentManifest: ContentItem[] = [
     "schemaVersion": 1,
     "id": "guide-biaya-bangun-klinik",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Biaya Bangun Klinik: Faktor yang Mempengaruhi dan Cara Mendapatkan Estimasi",
     "slug": "biaya-bangun-klinik",
     "description": "Faktor yang mempengaruhi biaya bangun klinik — jenis layanan, alur pasien, utilitas spesialis, dan fit-out. Estimasi diberikan personal, bukan kisaran publik.",
@@ -8425,9 +8445,9 @@ export const contentManifest: ContentItem[] = [
       "biaya",
       "institusi"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
@@ -8492,17 +8512,17 @@ export const contentManifest: ContentItem[] = [
       }
     ],
     "sources": [],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "cost",
       "pillar": "guide-tahapan-proyek-bangunan-komersial",
-      "dataAsOf": null,
+      "dataAsOf": "2026-08-06",
       "answerFirst": true,
       "hasCalculator": false
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-klinik",
-    "sourcePath": "content/guides/biaya-bangun-klinik.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-klinik.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -8517,7 +8537,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/panduan/biaya-bangun-klinik"
       }
     ],
-    "wordCount": 492,
+    "wordCount": 498,
     "readingMinutes": 2,
     "internalLinks": [
       "/layanan/bangun-bangunan-komersial",
@@ -8526,7 +8546,7 @@ export const contentManifest: ContentItem[] = [
       "/panduan/biaya-bangun-masjid",
       "/panduan/tahapan-proyek-bangunan-komersial"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
@@ -8559,8 +8579,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangunan Komersial",
       "heading": "Biaya Bangun Kos: Jumlah Unit dan Fasilitas Bersama Menentukan Sebagian Besar Biaya",
       "summary": "Biaya kos sangat dipengaruhi jumlah unit dan spesifikasi fasilitas bersama — pahami faktor yang menentukan biaya sebelum meminta estimasi personal.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/biaya-bangun-kos/hero.webp",
+      "imageAlt": "Bangunan kos/rumah kontrakan bergaya art deco"
     },
     "relationships": {
       "services": [
@@ -8633,7 +8653,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-kos",
-    "sourcePath": "content/guides/biaya-bangun-kos.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-kos.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -8765,7 +8785,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-masjid",
-    "sourcePath": "content/guides/biaya-bangun-masjid.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-masjid.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -8796,7 +8816,7 @@ export const contentManifest: ContentItem[] = [
     "schemaVersion": 1,
     "id": "guide-biaya-bangun-pabrik",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Biaya Bangun Pabrik: Faktor yang Mempengaruhi dan Cara Mendapatkan Estimasi",
     "slug": "biaya-bangun-pabrik",
     "description": "Faktor yang mempengaruhi biaya bangun pabrik — kebutuhan proses produksi, interface mesin, utilitas, dan bangunan pendukung. Estimasi diberikan personal, bukan kisaran publik.",
@@ -8814,9 +8834,9 @@ export const contentManifest: ContentItem[] = [
       "biaya",
       "industri"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
@@ -8880,17 +8900,17 @@ export const contentManifest: ContentItem[] = [
       }
     ],
     "sources": [],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "cost",
       "pillar": "guide-tahapan-proyek-bangunan-komersial",
-      "dataAsOf": null,
+      "dataAsOf": "2026-08-06",
       "answerFirst": true,
       "hasCalculator": false
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-pabrik",
-    "sourcePath": "content/guides/biaya-bangun-pabrik.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-pabrik.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -8905,7 +8925,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/panduan/biaya-bangun-pabrik"
       }
     ],
-    "wordCount": 476,
+    "wordCount": 496,
     "readingMinutes": 2,
     "internalLinks": [
       "/layanan/bangun-bangunan-komersial",
@@ -8913,14 +8933,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/biaya-bangun-gudang",
       "/panduan/tahapan-proyek-bangunan-komersial"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-biaya-bangun-restoran",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Biaya Bangun Restoran: Faktor yang Mempengaruhi dan Cara Mendapatkan Estimasi",
     "slug": "biaya-bangun-restoran",
     "description": "Faktor yang mempengaruhi biaya bangun restoran — dapur produksi, alur servis, utilitas, dan fit-out. Estimasi diberikan personal, bukan kisaran publik.",
@@ -8937,9 +8957,9 @@ export const contentManifest: ContentItem[] = [
       "komersial",
       "biaya"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
@@ -9005,17 +9025,17 @@ export const contentManifest: ContentItem[] = [
       }
     ],
     "sources": [],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "cost",
       "pillar": "guide-tahapan-proyek-bangunan-komersial",
-      "dataAsOf": null,
+      "dataAsOf": "2026-08-06",
       "answerFirst": true,
       "hasCalculator": false
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-restoran",
-    "sourcePath": "content/guides/biaya-bangun-restoran.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-restoran.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -9030,7 +9050,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/panduan/biaya-bangun-restoran"
       }
     ],
-    "wordCount": 479,
+    "wordCount": 494,
     "readingMinutes": 2,
     "internalLinks": [
       "/layanan/bangun-bangunan-komersial",
@@ -9040,7 +9060,7 @@ export const contentManifest: ContentItem[] = [
       "/panduan/biaya-bangun-kantor",
       "/panduan/tahapan-proyek-bangunan-komersial"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
@@ -9073,8 +9093,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangunan Komersial",
       "heading": "Biaya Bangun Ruko: Faktor Penentu, Bukan Kisaran Harga Publik",
       "summary": "Setiap ruko punya kombinasi fungsi usaha, jumlah lantai, dan spesifikasi yang berbeda — pahami faktor yang menentukan biaya sebelum meminta estimasi personal.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/biaya-bangun-ruko/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik Eropa dengan jendela lengkung"
     },
     "relationships": {
       "services": [
@@ -9150,7 +9170,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-ruko",
-    "sourcePath": "content/guides/biaya-bangun-ruko.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-ruko.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -9210,8 +9230,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangun Rumah",
       "heading": "Biaya Bangun Rumah per Meter: Mulai dari Rp4.000.000/m²",
       "summary": "Angka awal untuk spesifikasi kelas menengah-atas, beserta variabel yang memengaruhi biaya akhir dan cara membaca kisaran ini dengan benar.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/biaya-bangun-rumah-per-meter/hero.webp",
+      "imageAlt": "Deretan rumah tinggal dua lantai saat senja"
     },
     "relationships": {
       "services": [
@@ -9283,7 +9303,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-rumah-per-meter",
-    "sourcePath": "content/guides/biaya-bangun-rumah-per-meter.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-rumah-per-meter.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -9415,7 +9435,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/biaya-bangun-sekolah",
-    "sourcePath": "content/guides/biaya-bangun-sekolah.mdx",
+    "sourcePath": "content\\guides\\biaya-bangun-sekolah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -9473,8 +9493,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Biaya Renovasi Rumah: Kenapa Tidak Ada Satu Angka Pasti",
       "summary": "Kisaran biaya renovasi rumah per kategori pekerjaan — ringan, sedang, dan berat/total — beserta variabel yang mempengaruhi angka ini di dalam setiap kategori.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/biaya-renovasi-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
     "relationships": {
       "services": [
@@ -9547,7 +9567,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/biaya-renovasi-rumah",
-    "sourcePath": "content/guides/biaya-renovasi-rumah.mdx",
+    "sourcePath": "content\\guides\\biaya-renovasi-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -9604,8 +9624,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangun Rumah",
       "heading": "Borongan atau Harian? Bandingkan Berdasarkan Kebutuhan Proyek Anda",
       "summary": "Perbandingan model kerja borongan dan harian dari sisi kepastian ruang lingkup, biaya, dan keterlibatan owner.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/borongan-vs-harian-bangun-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik Eropa dengan jendela lengkung"
     },
     "relationships": {
       "services": [
@@ -9666,7 +9686,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/borongan-vs-harian-bangun-rumah",
-    "sourcePath": "content/guides/borongan-vs-harian-bangun-rumah.mdx",
+    "sourcePath": "content\\guides\\borongan-vs-harian-bangun-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -9721,8 +9741,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangun Rumah",
       "heading": "Cara Membaca RAB Rumah Sebelum Menyetujuinya",
       "summary": "Pahami item, volume, satuan, harga satuan, dan asumsi dalam RAB yang Anda terima, serta pertanyaan yang perlu diajukan sebelum menyetujuinya.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/cara-membaca-rab-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik dengan carport, tampak depan"
     },
     "relationships": {
       "services": [
@@ -9784,7 +9804,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/cara-membaca-rab-rumah",
-    "sourcePath": "content/guides/cara-membaca-rab-rumah.mdx",
+    "sourcePath": "content\\guides\\cara-membaca-rab-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -9841,8 +9861,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Memilih Kontraktor Renovasi: Pengalaman dengan Bangunan Eksisting adalah Kuncinya",
       "summary": "Kriteria evaluasi kontraktor renovasi rumah, dengan penekanan pada pengalaman menangani kondisi bangunan eksisting yang menjadi tantangan utama proyek renovasi.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/cara-memilih-kontraktor-renovasi/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik dengan carport, tampak depan"
     },
     "relationships": {
       "services": [
@@ -9907,7 +9927,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/cara-memilih-kontraktor-renovasi",
-    "sourcePath": "content/guides/cara-memilih-kontraktor-renovasi.mdx",
+    "sourcePath": "content\\guides\\cara-memilih-kontraktor-renovasi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -9965,8 +9985,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangun Rumah",
       "heading": "Pilih Kontraktor Berdasarkan Sistem Kerja, Bukan Harga Saja",
       "summary": "Evaluasi ruang lingkup, dokumen, metode, komunikasi, dan mekanisme pengendalian sebelum membuat keputusan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/cara-memilih-kontraktor-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai dengan taman depan"
     },
     "relationships": {
       "services": [
@@ -10029,7 +10049,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/cara-memilih-kontraktor-rumah",
-    "sourcePath": "content/guides/cara-memilih-kontraktor-rumah.mdx",
+    "sourcePath": "content\\guides\\cara-memilih-kontraktor-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -10086,8 +10106,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Menyusun Anggaran Renovasi yang Realistis, Bukan Hanya Berdasarkan Area yang Terlihat",
       "summary": "Metode menyusun anggaran renovasi rumah, termasuk cara mengalokasikan cadangan untuk kondisi eksisting yang baru diketahui setelah pekerjaan dimulai.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/cara-menghitung-anggaran-renovasi-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik Eropa dengan jendela lengkung"
     },
     "relationships": {
       "services": [
@@ -10154,7 +10174,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/cara-menghitung-anggaran-renovasi-rumah",
-    "sourcePath": "content/guides/cara-menghitung-anggaran-renovasi-rumah.mdx",
+    "sourcePath": "content\\guides\\cara-menghitung-anggaran-renovasi-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -10214,8 +10234,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangun Rumah",
       "heading": "Metode Menghitung Biaya Bangun Rumah, Bukan Angka Pasar Tunggal",
       "summary": "Pelajari komponen dan langkah menyusun estimasi biaya, dengan variabel yang Anda isi sendiri berdasarkan data proyek Anda.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/cara-menghitung-biaya-bangun-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
     "relationships": {
       "services": [
@@ -10277,7 +10297,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/cara-menghitung-biaya-bangun-rumah",
-    "sourcePath": "content/guides/cara-menghitung-biaya-bangun-rumah.mdx",
+    "sourcePath": "content\\guides\\cara-menghitung-biaya-bangun-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -10307,7 +10327,7 @@ export const contentManifest: ContentItem[] = [
     "schemaVersion": 1,
     "id": "guide-checklist-inspeksi-gedung",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Checklist Inspeksi Gedung",
     "slug": "checklist-inspeksi-gedung",
     "description": "Checklist area yang umum diperiksa saat inspeksi gedung — envelope, atap, fasad, struktur visual, interior, dan indikasi MEP. Bukan sertifikat keselamatan atau audit struktur.",
@@ -10324,17 +10344,17 @@ export const contentManifest: ContentItem[] = [
       "pengawasan",
       "perawatan"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Building Maintenance",
       "heading": "Checklist Inspeksi Gedung: Pemetaan Visual, Bukan Sertifikat Keselamatan",
       "summary": "Checklist inspeksi gedung membantu memetakan kondisi visual yang perlu diperiksa secara berkala — bukan pengganti audit struktur, fire safety, atau inspeksi spesialis.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/checklist-inspeksi-gedung/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai dengan taman depan"
     },
     "relationships": {
       "services": [
@@ -10396,7 +10416,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "checklist",
       "pillar": "guide-apa-itu-building-maintenance",
@@ -10406,7 +10426,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/checklist-inspeksi-gedung",
-    "sourcePath": "content/guides/checklist-inspeksi-gedung.mdx",
+    "sourcePath": "content\\guides\\checklist-inspeksi-gedung.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -10430,7 +10450,7 @@ export const contentManifest: ContentItem[] = [
       "/panduan/perawatan-mep-bangunan",
       "/panduan/apa-itu-building-maintenance"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
@@ -10463,8 +10483,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangun Rumah",
       "heading": "Pastikan Kesiapan Ini Sebelum Konstruksi Rumah Dimulai",
       "summary": "Checklist praktis untuk memeriksa kesiapan tujuan, lahan, desain, anggaran, dan dokumen sebelum tahap teknis dimulai.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/checklist-persiapan-bangun-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik dengan carport, tampak depan"
     },
     "relationships": {
       "services": [
@@ -10526,7 +10546,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/checklist-persiapan-bangun-rumah",
-    "sourcePath": "content/guides/checklist-persiapan-bangun-rumah.mdx",
+    "sourcePath": "content\\guides\\checklist-persiapan-bangun-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -10583,8 +10603,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Apa yang Perlu Diperiksa Sebelum Renovasi Rumah Dimulai",
       "summary": "Checklist survei kondisi eksisting yang membantu memetakan ruang lingkup renovasi secara lebih akurat sebelum anggaran dan jadwal ditetapkan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/checklist-survei-sebelum-renovasi/hero.webp",
+      "imageAlt": "Deretan rumah tinggal dua lantai saat senja"
     },
     "relationships": {
       "services": [
@@ -10650,7 +10670,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/checklist-survei-sebelum-renovasi",
-    "sourcePath": "content/guides/checklist-survei-sebelum-renovasi.mdx",
+    "sourcePath": "content\\guides\\checklist-survei-sebelum-renovasi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -10753,7 +10773,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/contoh-panduan",
-    "sourcePath": "content/guides/contoh-panduan.mdx",
+    "sourcePath": "content\\guides\\contoh-panduan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -10780,7 +10800,7 @@ export const contentManifest: ContentItem[] = [
     "schemaVersion": 1,
     "id": "guide-gambar-kerja-vs-gambar-desain",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Gambar Kerja vs Gambar Desain: Perbandingan Praktis",
     "slug": "gambar-kerja-vs-gambar-desain",
     "description": "Perbandingan praktis gambar kerja dan gambar desain — tujuan, tingkat detail, pengguna, dan fase penggunaan. Istilah dapat berbeda antarproyek dan kontrak.",
@@ -10797,17 +10817,17 @@ export const contentManifest: ContentItem[] = [
       "dokumentasi",
       "arsitektur"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Design and Documentation",
       "heading": "Gambar Kerja vs Gambar Desain: Istilah Bisa Berbeda Antarproyek",
       "summary": "Perbandingan praktis gambar kerja dan gambar desain — tujuan, tingkat detail, dan fase penggunaan berbeda, dan istilah dapat bervariasi antarproyek dan kontrak.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/gambar-kerja-vs-gambar-desain/hero.webp",
+      "imageAlt": "Kamar tidur dengan skema warna cokelat dan penyimpanan built-in"
     },
     "relationships": {
       "services": [
@@ -10867,7 +10887,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "comparison",
       "pillar": "guide-apa-itu-design-and-build",
@@ -10877,7 +10897,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/gambar-kerja-vs-gambar-desain",
-    "sourcePath": "content/guides/gambar-kerja-vs-gambar-desain.mdx",
+    "sourcePath": "content\\guides\\gambar-kerja-vs-gambar-desain.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -10900,14 +10920,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/koordinasi-arsitektur-struktur-mep",
       "/panduan/apa-itu-design-and-build"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-jadwal-preventive-maintenance-bangunan",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Cara Membuat Jadwal Preventive Maintenance Bangunan",
     "slug": "jadwal-preventive-maintenance-bangunan",
     "description": "Langkah menyusun jadwal preventive maintenance bangunan — dari inventarisasi aset hingga penentuan prioritas, berdasarkan kekritisan dan kondisi, bukan interval universal.",
@@ -10924,17 +10944,17 @@ export const contentManifest: ContentItem[] = [
       "perawatan",
       "perencanaan"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Building Maintenance",
       "heading": "Menyusun Jadwal Preventive Maintenance: Berdasarkan Kekritisan, Bukan Interval Universal",
       "summary": "Langkah konseptual menyusun jadwal preventive maintenance bangunan berdasarkan kekritisan aset, kondisi operasional, dan rekomendasi manufacturer — bukan satu interval yang berlaku untuk semua.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/jadwal-preventive-maintenance-bangunan/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik dengan carport, tampak depan"
     },
     "relationships": {
       "services": [
@@ -10994,7 +11014,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "process",
       "pillar": "guide-apa-itu-building-maintenance",
@@ -11004,7 +11024,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/jadwal-preventive-maintenance-bangunan",
-    "sourcePath": "content/guides/jadwal-preventive-maintenance-bangunan.mdx",
+    "sourcePath": "content\\guides\\jadwal-preventive-maintenance-bangunan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -11027,14 +11047,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/checklist-inspeksi-gedung",
       "/panduan/apa-itu-building-maintenance"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-keuntungan-design-and-build",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Keuntungan Design and Build: Potensi dan Trade-off",
     "slug": "keuntungan-design-and-build",
     "description": "Keuntungan potensial design and build — koordinasi lebih awal, constructability input, dan integrasi jadwal — beserta trade-off yang perlu dipertimbangkan, bukan daftar promosi.",
@@ -11051,17 +11071,17 @@ export const contentManifest: ContentItem[] = [
       "perencanaan",
       "arsitektur"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Design and Documentation",
       "heading": "Keuntungan Design and Build: Potensi, Bukan Jaminan",
       "summary": "Design and build menawarkan keuntungan potensial seperti koordinasi lebih awal dan integrasi jadwal — panduan ini juga membahas trade-off yang perlu dipertimbangkan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/keuntungan-design-and-build/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai pada malam hari dengan pencahayaan fasad"
     },
     "relationships": {
       "services": [
@@ -11121,7 +11141,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-design-and-build",
@@ -11131,7 +11151,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/keuntungan-design-and-build",
-    "sourcePath": "content/guides/keuntungan-design-and-build.mdx",
+    "sourcePath": "content\\guides\\keuntungan-design-and-build.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -11154,14 +11174,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/apa-itu-interior-fit-out",
       "/panduan/koordinasi-arsitektur-struktur-mep"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-kontrak-building-maintenance",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Hal-Hal yang Perlu Diperjelas dalam Kontrak Building Maintenance",
     "slug": "kontrak-building-maintenance",
     "description": "Elemen umum kontrak building maintenance yang perlu diperjelas — ruang lingkup, exclusions, response classification, reporting, dan payment basis. Bukan term resmi Arkavena.",
@@ -11179,17 +11199,17 @@ export const contentManifest: ContentItem[] = [
       "kontrak",
       "dokumentasi"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Building Maintenance",
       "heading": "Kontrak Building Maintenance: Hal yang Perlu Diperjelas Sebelum Menandatangani",
       "summary": "Panduan umum elemen kontrak building maintenance — ruang lingkup, exclusions, response classification, dan payment basis — bukan term resmi Arkavena atau nasihat hukum.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/kontrak-building-maintenance/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai pada malam hari dengan pencahayaan fasad"
     },
     "relationships": {
       "services": [
@@ -11255,7 +11275,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-building-maintenance",
@@ -11265,7 +11285,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/kontrak-building-maintenance",
-    "sourcePath": "content/guides/kontrak-building-maintenance.mdx",
+    "sourcePath": "content\\guides\\kontrak-building-maintenance.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -11288,7 +11308,7 @@ export const contentManifest: ContentItem[] = [
       "/panduan/jadwal-preventive-maintenance-bangunan",
       "/panduan/apa-itu-building-maintenance"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
@@ -11322,8 +11342,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangun Rumah",
       "heading": "Mengenal Elemen Umum Kontrak Kerja Konstruksi Rumah",
       "summary": "Pengantar informasional mengenai konsep dasar kontrak konstruksi — bukan template hukum atau nasihat hukum untuk situasi Anda.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/kontrak-kerja-konstruksi-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai pada malam hari dengan pencahayaan fasad"
     },
     "relationships": {
       "services": [
@@ -11385,7 +11405,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/kontrak-kerja-konstruksi-rumah",
-    "sourcePath": "content/guides/kontrak-kerja-konstruksi-rumah.mdx",
+    "sourcePath": "content\\guides\\kontrak-kerja-konstruksi-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -11441,8 +11461,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangun Rumah",
       "heading": "Kontraktor atau Tukang? Pahami Perbedaannya Sebelum Memilih",
       "summary": "Perbedaan organisasi kerja, tanggung jawab, dan alokasi risiko antara kontraktor dan tukang.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/kontraktor-vs-tukang/hero.webp",
+      "imageAlt": "Deretan rumah tinggal dua lantai saat senja"
     },
     "relationships": {
       "services": [
@@ -11502,7 +11522,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/kontraktor-vs-tukang",
-    "sourcePath": "content/guides/kontraktor-vs-tukang.mdx",
+    "sourcePath": "content\\guides\\kontraktor-vs-tukang.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -11531,7 +11551,7 @@ export const contentManifest: ContentItem[] = [
     "schemaVersion": 1,
     "id": "guide-koordinasi-arsitektur-struktur-mep",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Koordinasi Arsitektur, Struktur, dan MEP",
     "slug": "koordinasi-arsitektur-struktur-mep",
     "description": "Proses koordinasi antar disiplin arsitektur, struktur, dan MEP — requirement input, interface identification, issue log, dan revisi. Bukan spesifikasi teknis siap pakai.",
@@ -11549,17 +11569,17 @@ export const contentManifest: ContentItem[] = [
       "struktur",
       "mep"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Design and Documentation",
       "heading": "Koordinasi Arsitektur, Struktur, dan MEP: Proses, Bukan Detail Teknis Siap Pakai",
       "summary": "Koordinasi antar disiplin mencegah konflik yang baru terdeteksi di lapangan — panduan ini menjelaskan proses identifikasi interface, bukan ukuran atau clearance teknis.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/koordinasi-arsitektur-struktur-mep/hero.webp",
+      "imageAlt": "Kamar tidur modern dengan pencahayaan tersembunyi"
     },
     "relationships": {
       "services": [
@@ -11619,7 +11639,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-design-and-build",
@@ -11629,7 +11649,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/koordinasi-arsitektur-struktur-mep",
-    "sourcePath": "content/guides/koordinasi-arsitektur-struktur-mep.mdx",
+    "sourcePath": "content\\guides\\koordinasi-arsitektur-struktur-mep.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -11652,14 +11672,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/gambar-kerja-vs-gambar-desain",
       "/panduan/apa-itu-design-and-build"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-manajemen-konstruksi-vs-kontraktor",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Manajemen Konstruksi vs Kontraktor: Perbandingan Peran",
     "slug": "manajemen-konstruksi-vs-kontraktor",
     "description": "Perbandingan peran, posisi kontraktual, dan tanggung jawab antara manajemen konstruksi dan kontraktor pelaksana — bukan menyatakan salah satu selalu lebih baik.",
@@ -11677,17 +11697,17 @@ export const contentManifest: ContentItem[] = [
       "pengawasan",
       "kontrak"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Manajemen Risiko dan Pengendalian Proyek",
       "heading": "Manajemen Konstruksi vs Kontraktor: Posisi Kontraktual yang Berbeda",
       "summary": "Perbandingan peran, posisi kontraktual, dan tanggung jawab antara manajemen konstruksi dan kontraktor pelaksana — bukan menyatakan salah satu selalu lebih unggul.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/manajemen-konstruksi-vs-kontraktor/hero.webp",
+      "imageAlt": "Gerbang dan jalan utama kawasan hunian"
     },
     "relationships": {
       "services": [
@@ -11754,7 +11774,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "comparison",
       "pillar": "guide-apa-itu-manajemen-konstruksi",
@@ -11764,7 +11784,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/manajemen-konstruksi-vs-kontraktor",
-    "sourcePath": "content/guides/manajemen-konstruksi-vs-kontraktor.mdx",
+    "sourcePath": "content\\guides\\manajemen-konstruksi-vs-kontraktor.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -11788,7 +11808,7 @@ export const contentManifest: ContentItem[] = [
       "/panduan/owner-representative-proyek-konstruksi",
       "/panduan/apa-itu-manajemen-konstruksi"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
@@ -11822,8 +11842,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Memperkuat Struktur Rumah Lama: Proses Umum, Bukan Solusi Teknis Siap Pakai",
       "summary": "Gambaran umum proses perkuatan struktur rumah lama — solusi teknis spesifik hanya dapat ditentukan insinyur struktur setelah kajian langsung.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/memperkuat-struktur-rumah-lama/hero.webp",
+      "imageAlt": "Kamar tidur modern dengan pencahayaan tersembunyi"
     },
     "relationships": {
       "services": [
@@ -11888,7 +11908,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/memperkuat-struktur-rumah-lama",
-    "sourcePath": "content/guides/memperkuat-struktur-rumah-lama.mdx",
+    "sourcePath": "content\\guides\\memperkuat-struktur-rumah-lama.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -11918,7 +11938,7 @@ export const contentManifest: ContentItem[] = [
     "schemaVersion": 1,
     "id": "guide-owner-representative-proyek-konstruksi",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Apa Itu Owner Representative Proyek Konstruksi?",
     "slug": "owner-representative-proyek-konstruksi",
     "description": "Owner representative memantau kepentingan proyek, mengonsolidasikan informasi, dan mendokumentasikan keputusan sesuai mandat yang disepakati — bukan pengganti penasihat hukum.",
@@ -11936,17 +11956,17 @@ export const contentManifest: ContentItem[] = [
       "dokumentasi",
       "kontrak"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Manajemen Risiko dan Pengendalian Proyek",
       "heading": "Owner Representative: Mandat Owner, Bukan Kuasa Hukum",
       "summary": "Owner representative membantu mengonsolidasikan informasi dan mendokumentasikan keputusan proyek sesuai mandat yang disepakati — bukan pengganti penasihat hukum atau seluruh keputusan owner.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/owner-representative-proyek-konstruksi/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
     "relationships": {
       "services": [
@@ -12013,7 +12033,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-manajemen-konstruksi",
@@ -12023,7 +12043,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/owner-representative-proyek-konstruksi",
-    "sourcePath": "content/guides/owner-representative-proyek-konstruksi.mdx",
+    "sourcePath": "content\\guides\\owner-representative-proyek-konstruksi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -12046,14 +12066,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/tugas-manajemen-konstruksi",
       "/panduan/manajemen-konstruksi-vs-kontraktor"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-pengendalian-biaya-proyek",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Apa Itu Pengendalian Biaya Proyek?",
     "slug": "pengendalian-biaya-proyek",
     "description": "Pengendalian biaya proyek memantau budget baseline terhadap committed cost, actual cost, variance, dan forecast — berbeda dari estimasi awal, penyusunan RAB, dan audit biaya.",
@@ -12070,17 +12090,17 @@ export const contentManifest: ContentItem[] = [
       "biaya",
       "risiko"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Manajemen Risiko dan Pengendalian Proyek",
       "heading": "Pengendalian Biaya Proyek: Baseline, Variance, dan Forecast",
       "summary": "Pengendalian biaya proyek memantau budget baseline terhadap committed cost, actual cost, dan forecast — bukan sekadar mencatat pengeluaran setelah terjadi.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/pengendalian-biaya-proyek/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai dengan taman depan"
     },
     "relationships": {
       "services": [
@@ -12141,7 +12161,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-manajemen-konstruksi",
@@ -12151,7 +12171,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/pengendalian-biaya-proyek",
-    "sourcePath": "content/guides/pengendalian-biaya-proyek.mdx",
+    "sourcePath": "content\\guides\\pengendalian-biaya-proyek.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -12175,14 +12195,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/value-engineering-untuk-mengendalikan-biaya",
       "/panduan/apa-itu-manajemen-konstruksi"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-pengendalian-cashflow-proyek",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Apa Itu Cashflow Proyek Konstruksi?",
     "slug": "pengendalian-cashflow-proyek",
     "description": "Pengendalian cashflow proyek memantau kebutuhan dana time-phased, planned payment, dan actual disbursement — berbeda dari total cost control, laba-rugi, dan pembiayaan.",
@@ -12199,17 +12219,17 @@ export const contentManifest: ContentItem[] = [
       "biaya",
       "jadwal"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Manajemen Risiko dan Pengendalian Proyek",
       "heading": "Cashflow Proyek: Soal Waktu Kebutuhan Dana, Bukan Hanya Total Biaya",
       "summary": "Pengendalian cashflow proyek memantau kebutuhan dana dari waktu ke waktu — proyek dengan total biaya sesuai anggaran tetap bisa mengalami masalah cashflow.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/pengendalian-cashflow-proyek/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai pada malam hari dengan pencahayaan fasad"
     },
     "relationships": {
       "services": [
@@ -12269,7 +12289,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-manajemen-konstruksi",
@@ -12279,7 +12299,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/pengendalian-cashflow-proyek",
-    "sourcePath": "content/guides/pengendalian-cashflow-proyek.mdx",
+    "sourcePath": "content\\guides\\pengendalian-cashflow-proyek.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -12302,14 +12322,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/apa-itu-value-engineering-konstruksi",
       "/panduan/apa-itu-manajemen-konstruksi"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-perawatan-atap-bangunan",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Perawatan Atap Bangunan: Tanda yang Perlu Diperhatikan",
     "slug": "perawatan-atap-bangunan",
     "description": "Tanda kondisi atap yang perlu diperhatikan dari area aman — drainase, sambungan, dan tanda kerusakan — beserta kapan perlu melibatkan spesialis. Bukan tutorial perbaikan atap.",
@@ -12326,17 +12346,17 @@ export const contentManifest: ContentItem[] = [
       "perawatan",
       "risiko"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Building Maintenance",
       "heading": "Perawatan Atap: Kenali Tanda dari Area Aman, Serahkan Perbaikan ke Spesialis",
       "summary": "Panduan mengenali tanda kondisi atap yang perlu diperhatikan dari area aman, beserta kapan perlu mengeskalasi ke spesialis — bukan tutorial naik ke atap atau memperbaiki sendiri.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/perawatan-atap-bangunan/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai dengan taman depan"
     },
     "relationships": {
       "services": [
@@ -12397,7 +12417,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-building-maintenance",
@@ -12407,7 +12427,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/perawatan-atap-bangunan",
-    "sourcePath": "content/guides/perawatan-atap-bangunan.mdx",
+    "sourcePath": "content\\guides\\perawatan-atap-bangunan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -12432,14 +12452,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/renovasi-atap-bocor",
       "/panduan/apa-itu-building-maintenance"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-perawatan-fasad-bangunan",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Perawatan Fasad Bangunan: Tanda yang Perlu Diperhatikan",
     "slug": "perawatan-fasad-bangunan",
     "description": "Tanda kondisi fasad yang perlu diperhatikan — retak, sealant, elemen lepas, dan water ingress — beserta kapan perlu melibatkan spesialis. Bukan panduan kerja di ketinggian.",
@@ -12456,17 +12476,17 @@ export const contentManifest: ContentItem[] = [
       "perawatan",
       "risiko"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Building Maintenance",
       "heading": "Perawatan Fasad: Kenali Tanda Visual, Serahkan Akses Ketinggian ke Spesialis",
       "summary": "Panduan mengenali tanda kondisi fasad yang perlu diperhatikan, beserta kapan perlu mengeskalasi ke spesialis — bukan instruksi kerja di ketinggian, scaffolding, gondola, atau rope access.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/perawatan-fasad-bangunan/hero.webp",
+      "imageAlt": "Deretan rumah tinggal dua lantai saat senja"
     },
     "relationships": {
       "services": [
@@ -12527,7 +12547,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-building-maintenance",
@@ -12537,7 +12557,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/perawatan-fasad-bangunan",
-    "sourcePath": "content/guides/perawatan-fasad-bangunan.mdx",
+    "sourcePath": "content\\guides\\perawatan-fasad-bangunan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -12562,14 +12582,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/renovasi-fasad-rumah",
       "/panduan/apa-itu-building-maintenance"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-perawatan-mep-bangunan",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Perawatan MEP Bangunan: Tanda yang Perlu Diperhatikan",
     "slug": "perawatan-mep-bangunan",
     "description": "Asset register dan indikasi abnormal pada sistem MEP bangunan — mekanikal, elektrikal, plumbing. Pekerjaan sistem harus dilakukan tenaga kompeten.",
@@ -12587,17 +12607,17 @@ export const contentManifest: ContentItem[] = [
       "risiko",
       "mep"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Building Maintenance",
       "heading": "Perawatan MEP: Kenali Indikasi, Serahkan Pekerjaan Sistem ke Tenaga Kompeten",
       "summary": "Panduan mengenali indikasi abnormal pada sistem mekanikal, elektrikal, dan plumbing, beserta kapan perlu melibatkan tenaga kompeten — bukan instruksi membuka atau memperbaiki sistem sendiri.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/perawatan-mep-bangunan/hero.webp",
+      "imageAlt": "Dapur modern dengan kabinet kayu dan peralatan built-in"
     },
     "relationships": {
       "services": [
@@ -12658,7 +12678,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-building-maintenance",
@@ -12668,7 +12688,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/perawatan-mep-bangunan",
-    "sourcePath": "content/guides/perawatan-mep-bangunan.mdx",
+    "sourcePath": "content\\guides\\perawatan-mep-bangunan.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -12692,14 +12712,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/perawatan-fasad-bangunan",
       "/panduan/apa-itu-building-maintenance"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-preventive-vs-corrective-maintenance",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Preventive vs Corrective Maintenance: Perbandingan",
     "slug": "preventive-vs-corrective-maintenance",
     "description": "Perbandingan trigger, tujuan, timing, data, dan dokumentasi antara preventive dan corrective maintenance — keduanya saling melengkapi, bukan saling menggantikan.",
@@ -12716,17 +12736,17 @@ export const contentManifest: ContentItem[] = [
       "perawatan",
       "risiko"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Building Maintenance",
       "heading": "Preventive vs Corrective Maintenance: Saling Melengkapi, Bukan Saling Menggantikan",
       "summary": "Perbandingan trigger, tujuan, dan timing antara preventive dan corrective maintenance — preventive tidak menghilangkan kebutuhan corrective.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/preventive-vs-corrective-maintenance/hero.webp",
+      "imageAlt": "Deretan rumah tinggal dua lantai saat senja"
     },
     "relationships": {
       "services": [
@@ -12788,7 +12808,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "comparison",
       "pillar": "guide-apa-itu-building-maintenance",
@@ -12798,7 +12818,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/preventive-vs-corrective-maintenance",
-    "sourcePath": "content/guides/preventive-vs-corrective-maintenance.mdx",
+    "sourcePath": "content\\guides\\preventive-vs-corrective-maintenance.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -12821,7 +12841,7 @@ export const contentManifest: ContentItem[] = [
       "/panduan/kontrak-building-maintenance",
       "/panduan/apa-itu-building-maintenance"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
@@ -12855,8 +12875,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Atap Bocor: Penyebab Umum dan Kapan Perlu Penanganan Segera",
       "summary": "Gambaran penyebab umum kebocoran atap dan langkah penanganannya, termasuk indikasi yang memerlukan tindakan segera untuk mencegah kerusakan lebih lanjut.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/renovasi-atap-bocor/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai dengan taman depan"
     },
     "relationships": {
       "services": [
@@ -12921,7 +12941,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/renovasi-atap-bocor",
-    "sourcePath": "content/guides/renovasi-atap-bocor.mdx",
+    "sourcePath": "content\\guides\\renovasi-atap-bocor.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -12978,8 +12998,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Renovasi Dapur: Tata Letak, Utilitas, dan Kelancaran Aktivitas Harian",
       "summary": "Pertimbangan dan tahapan renovasi dapur rumah, termasuk cara mengelola gangguan terhadap aktivitas memasak harian selama pekerjaan berlangsung.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/renovasi-dapur/hero.webp",
+      "imageAlt": "Dapur modern dengan kabinet kayu dan peralatan built-in"
     },
     "relationships": {
       "services": [
@@ -13044,7 +13064,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/renovasi-dapur",
-    "sourcePath": "content/guides/renovasi-dapur.mdx",
+    "sourcePath": "content\\guides\\renovasi-dapur.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -13100,8 +13120,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Renovasi Fasad Rumah: Tampilan Baru dengan Perlindungan yang Tepat",
       "summary": "Tahapan dan pertimbangan renovasi fasad rumah, dengan perhatian pada kondisi eksisting dan waterproofing dinding luar agar tampilan baru tidak menimbulkan masalah baru.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/renovasi-fasad-rumah/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik dengan carport, tampak depan"
     },
     "relationships": {
       "services": [
@@ -13166,7 +13186,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/renovasi-fasad-rumah",
-    "sourcePath": "content/guides/renovasi-fasad-rumah.mdx",
+    "sourcePath": "content\\guides\\renovasi-fasad-rumah.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -13223,8 +13243,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Renovasi Kamar Mandi: Waterproofing sebagai Prioritas Utama",
       "summary": "Tahapan dan pertimbangan renovasi kamar mandi, dengan perhatian khusus pada waterproofing untuk mengurangi risiko kebocoran ke area lain setelah renovasi.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/renovasi-kamar-mandi/hero.webp",
+      "imageAlt": "Ruang tamu bergaya modern dengan pencahayaan hangat"
     },
     "relationships": {
       "services": [
@@ -13289,7 +13309,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/renovasi-kamar-mandi",
-    "sourcePath": "content/guides/renovasi-kamar-mandi.mdx",
+    "sourcePath": "content\\guides\\renovasi-kamar-mandi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -13345,8 +13365,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Renovasi Rumah Sambil Dihuni: Kapan Memungkinkan dan Kapan Sebaiknya Tidak",
       "summary": "Pertimbangan yang menentukan apakah rumah Anda tetap bisa dihuni selama renovasi, beserta batasan dan dampaknya terhadap jadwal dan kenyamanan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/renovasi-rumah-sambil-dihuni/hero.webp",
+      "imageAlt": "Dapur modern dengan kabinet kayu dan peralatan built-in"
     },
     "relationships": {
       "services": [
@@ -13412,7 +13432,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/renovasi-rumah-sambil-dihuni",
-    "sourcePath": "content/guides/renovasi-rumah-sambil-dihuni.mdx",
+    "sourcePath": "content\\guides\\renovasi-rumah-sambil-dihuni.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -13470,8 +13490,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Menambah Lantai Rumah: Kajian Struktur Dulu, Baru Desain",
       "summary": "Pertimbangan utama sebelum menambah lantai pada rumah eksisting — kajian struktur adalah langkah wajib pertama, bukan opsional.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/renovasi-rumah-satu-jadi-dua-lantai/hero.webp",
+      "imageAlt": "Kamar tidur modern tampak atas dengan penataan rapi"
     },
     "relationships": {
       "services": [
@@ -13537,7 +13557,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/renovasi-rumah-satu-jadi-dua-lantai",
-    "sourcePath": "content/guides/renovasi-rumah-satu-jadi-dua-lantai.mdx",
+    "sourcePath": "content\\guides\\renovasi-rumah-satu-jadi-dua-lantai.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -13594,8 +13614,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Renovasi Total atau Sebagian? Menentukan Skala Sebelum Menentukan Anggaran",
       "summary": "Peta keputusan renovasi rumah — apa yang membedakan renovasi total dari renovasi sebagian, dan panduan mana yang relevan untuk tahap yang sedang Anda hadapi.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/renovasi-total-vs-renovasi-sebagian/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai dengan taman depan"
     },
     "relationships": {
       "services": [
@@ -13663,7 +13683,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/renovasi-total-vs-renovasi-sebagian",
-    "sourcePath": "content/guides/renovasi-total-vs-renovasi-sebagian.mdx",
+    "sourcePath": "content\\guides\\renovasi-total-vs-renovasi-sebagian.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -13730,8 +13750,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Mengapa Biaya Renovasi Sering Membengkak, dan Cara Mengelolanya",
       "summary": "Sumber umum pembengkakan biaya pada proyek renovasi rumah, beserta langkah yang dapat membantu menjaga anggaran tetap terkendali.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/risiko-pembengkakan-biaya-renovasi/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai pada malam hari dengan pencahayaan fasad"
     },
     "relationships": {
       "services": [
@@ -13798,7 +13818,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/risiko-pembengkakan-biaya-renovasi",
-    "sourcePath": "content/guides/risiko-pembengkakan-biaya-renovasi.mdx",
+    "sourcePath": "content\\guides\\risiko-pembengkakan-biaya-renovasi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -13829,7 +13849,7 @@ export const contentManifest: ContentItem[] = [
     "schemaVersion": 1,
     "id": "guide-shop-drawing-konstruksi",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Apa Itu Shop Drawing Konstruksi?",
     "slug": "shop-drawing-konstruksi",
     "description": "Shop drawing menerjemahkan design documents menjadi informasi fabrikasi dan instalasi — tujuan, alur review, dan status approval bergantung kontrak, bukan aturan universal.",
@@ -13846,17 +13866,17 @@ export const contentManifest: ContentItem[] = [
       "dokumentasi",
       "arsitektur"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Design and Documentation",
       "heading": "Shop Drawing: Informasi Fabrikasi, Bukan Pengalihan Tanggung Jawab Desain",
       "summary": "Shop drawing menerjemahkan design documents menjadi informasi fabrikasi dan instalasi — kewenangan penyiapan dan review-nya bergantung pada kontrak setiap proyek.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/shop-drawing-konstruksi/hero.webp",
+      "imageAlt": "Kamar tidur modern tampak atas dengan penataan rapi"
     },
     "relationships": {
       "services": [
@@ -13916,7 +13936,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-design-and-build",
@@ -13926,7 +13946,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/shop-drawing-konstruksi",
-    "sourcePath": "content/guides/shop-drawing-konstruksi.mdx",
+    "sourcePath": "content\\guides\\shop-drawing-konstruksi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -13949,7 +13969,7 @@ export const contentManifest: ContentItem[] = [
       "/panduan/koordinasi-arsitektur-struktur-mep",
       "/panduan/apa-itu-design-and-build"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
@@ -13983,8 +14003,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangun Rumah",
       "heading": "Tahapan Bangun Rumah dari Nol, dari Perencanaan hingga Serah Terima",
       "summary": "Peta lengkap proses membangun rumah — apa yang perlu diputuskan di setiap tahap, dan panduan mana yang relevan untuk masing-masing tahap tersebut.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/tahapan-bangun-rumah-dari-nol/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
     "relationships": {
       "services": [
@@ -14054,7 +14074,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/tahapan-bangun-rumah-dari-nol",
-    "sourcePath": "content/guides/tahapan-bangun-rumah-dari-nol.mdx",
+    "sourcePath": "content\\guides\\tahapan-bangun-rumah-dari-nol.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -14116,8 +14136,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Bangunan Komersial",
       "heading": "Tahapan Proyek Bangunan Komersial, dari Kebutuhan Bisnis hingga Siap Operasional",
       "summary": "Peta lengkap siklus proyek bangunan komersial untuk pemilik usaha, investor, pengembang, dan operator bangunan — apa yang perlu diputuskan di setiap tahap, dan panduan mana yang relevan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/tahapan-proyek-bangunan-komersial/hero.webp",
+      "imageAlt": "Area kawasan hunian dengan sistem satu pintu (one gate system)"
     },
     "relationships": {
       "services": [
@@ -14206,7 +14226,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/tahapan-proyek-bangunan-komersial",
-    "sourcePath": "content/guides/tahapan-proyek-bangunan-komersial.mdx",
+    "sourcePath": "content\\guides\\tahapan-proyek-bangunan-komersial.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -14270,8 +14290,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Panduan Renovasi Rumah",
       "heading": "Indikasi yang Perlu Dikaji Insinyur Struktur Sebelum Renovasi",
       "summary": "Daftar indikasi umum yang perlu mendorong Anda menghubungi insinyur struktur — bukan panduan untuk menilai sendiri kondisi struktur atau melakukan perbaikan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/tanda-rumah-perlu-perkuatan-struktur/hero.webp",
+      "imageAlt": "Kamar tidur dengan skema warna cokelat dan penyimpanan built-in"
     },
     "relationships": {
       "services": [
@@ -14337,7 +14357,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/tanda-rumah-perlu-perkuatan-struktur",
-    "sourcePath": "content/guides/tanda-rumah-perlu-perkuatan-struktur.mdx",
+    "sourcePath": "content\\guides\\tanda-rumah-perlu-perkuatan-struktur.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -14368,7 +14388,7 @@ export const contentManifest: ContentItem[] = [
     "schemaVersion": 1,
     "id": "guide-tugas-manajemen-konstruksi",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Tugas Manajemen Konstruksi: Aktivitas dan Deliverables",
     "slug": "tugas-manajemen-konstruksi",
     "description": "Aktivitas dan deliverables yang dapat termasuk dalam mandat manajemen konstruksi, dan bagaimana membedakannya dari kewenangan serta tanggung jawab pihak lain.",
@@ -14386,17 +14406,17 @@ export const contentManifest: ContentItem[] = [
       "pengawasan",
       "dokumentasi"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Manajemen Risiko dan Pengendalian Proyek",
       "heading": "Tugas Manajemen Konstruksi: Bergantung pada Mandat, Bukan Daftar Universal",
       "summary": "Aktivitas dan deliverables manajemen konstruksi bervariasi tergantung ruang lingkup yang disepakati — pahami bedanya dengan kewenangan dan tanggung jawab pihak lain.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/tugas-manajemen-konstruksi/hero.webp",
+      "imageAlt": "Area kawasan hunian dengan sistem satu pintu (one gate system)"
     },
     "relationships": {
       "services": [
@@ -14463,7 +14483,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "explainer",
       "pillar": "guide-apa-itu-manajemen-konstruksi",
@@ -14473,7 +14493,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/tugas-manajemen-konstruksi",
-    "sourcePath": "content/guides/tugas-manajemen-konstruksi.mdx",
+    "sourcePath": "content\\guides\\tugas-manajemen-konstruksi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -14497,14 +14517,14 @@ export const contentManifest: ContentItem[] = [
       "/panduan/owner-representative-proyek-konstruksi",
       "/panduan/apa-itu-manajemen-konstruksi"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
     "schemaVersion": 1,
     "id": "guide-value-engineering-untuk-mengendalikan-biaya",
     "type": "guide",
-    "status": "review",
+    "status": "published",
     "title": "Value Engineering untuk Mengendalikan Biaya Proyek",
     "slug": "value-engineering-untuk-mengendalikan-biaya",
     "description": "Proses penerapan value engineering untuk mengendalikan biaya — identifikasi cost driver, definisi fungsi, pengembangan alternatif, evaluasi, dan dokumentasi keputusan.",
@@ -14521,17 +14541,17 @@ export const contentManifest: ContentItem[] = [
       "perencanaan",
       "risiko"
     ],
-    "publishedAt": null,
-    "updatedAt": null,
-    "lastReviewedAt": null,
+    "publishedAt": "2026-08-06",
+    "updatedAt": "2026-08-06",
+    "lastReviewedAt": "2026-08-06",
     "author": "arkavena-editorial",
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Manajemen Risiko dan Pengendalian Proyek",
       "heading": "Menerapkan Value Engineering: Proses, Bukan Sekadar Keputusan Sepihak",
       "summary": "Langkah konseptual menerapkan value engineering untuk mengendalikan biaya proyek, dari identifikasi cost driver hingga dokumentasi keputusan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/guides/value-engineering-untuk-mengendalikan-biaya/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik dengan carport, tampak depan"
     },
     "relationships": {
       "services": [
@@ -14592,7 +14612,7 @@ export const contentManifest: ContentItem[] = [
         "accessedAt": "2026-07-28"
       }
     ],
-    "ownerVerified": false,
+    "ownerVerified": true,
     "article": {
       "articleType": "process",
       "pillar": "guide-apa-itu-manajemen-konstruksi",
@@ -14602,7 +14622,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "guides",
     "route": "/panduan/value-engineering-untuk-mengendalikan-biaya",
-    "sourcePath": "content/guides/value-engineering-untuk-mengendalikan-biaya.mdx",
+    "sourcePath": "content\\guides\\value-engineering-untuk-mengendalikan-biaya.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -14626,7 +14646,7 @@ export const contentManifest: ContentItem[] = [
       "/panduan/pengendalian-biaya-proyek",
       "/panduan/apa-itu-manajemen-konstruksi"
     ],
-    "isIndexable": false,
+    "isIndexable": true,
     "isFollowable": true
   },
   {
@@ -14657,8 +14677,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Studi Proyek",
       "heading": "Hunian di Lamongan (2022)",
       "summary": "Ringkasan awal berdasarkan data yang tersedia. Sebagian besar detail scope, proses, dan hasil masih menunggu konfirmasi owner sebelum dapat dipublikasikan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Placeholder — foto proyek belum tersedia untuk publikasi"
+      "image": "/images/projects/hunian-lamongan-2022/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai dengan taman depan"
     },
     "relationships": {
       "services": [],
@@ -14705,7 +14725,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "projects",
     "route": "/proyek/hunian-lamongan-2022",
-    "sourcePath": "content/projects/hunian-lamongan-2022.mdx",
+    "sourcePath": "content\\projects\\hunian-lamongan-2022.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -14720,7 +14740,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/proyek/hunian-lamongan-2022"
       }
     ],
-    "wordCount": 301,
+    "wordCount": 312,
     "readingMinutes": 2,
     "internalLinks": [
       "/wilayah/lamongan"
@@ -14756,8 +14776,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Studi Proyek",
       "heading": "Kos-Kosan di Dau, Malang (2020)",
       "summary": "Ringkasan awal berdasarkan data yang tersedia. Sebagian besar detail scope, proses, dan hasil masih menunggu konfirmasi owner sebelum dapat dipublikasikan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Placeholder — foto proyek belum tersedia untuk publikasi"
+      "image": "/images/projects/kos-dau-malang-2020/hero.webp",
+      "imageAlt": "Deretan unit hunian sewa dua lantai"
     },
     "relationships": {
       "services": [],
@@ -14804,7 +14824,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "projects",
     "route": "/proyek/kos-dau-malang-2020",
-    "sourcePath": "content/projects/kos-dau-malang-2020.mdx",
+    "sourcePath": "content\\projects\\kos-dau-malang-2020.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -14819,7 +14839,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/proyek/kos-dau-malang-2020"
       }
     ],
-    "wordCount": 286,
+    "wordCount": 297,
     "readingMinutes": 1,
     "internalLinks": [
       "/wilayah/malang"
@@ -14855,8 +14875,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Studi Proyek",
       "heading": "Portofolio Kos Multi-Lokasi Sidoarjo (2023–2026)",
       "summary": "Ringkasan awal berdasarkan data yang tersedia. Sebagian besar detail scope, proses, dan hasil masih menunggu konfirmasi owner sebelum dapat dipublikasikan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Placeholder — foto proyek belum tersedia untuk publikasi"
+      "image": "/images/projects/kos-sidoarjo-2023-2026/hero.webp",
+      "imageAlt": "Bangunan hunian sewa bergaya klasik saat senja"
     },
     "relationships": {
       "services": [],
@@ -14903,7 +14923,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "projects",
     "route": "/proyek/kos-sidoarjo-2023-2026",
-    "sourcePath": "content/projects/kos-sidoarjo-2023-2026.mdx",
+    "sourcePath": "content\\projects\\kos-sidoarjo-2023-2026.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -14918,7 +14938,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/proyek/kos-sidoarjo-2023-2026"
       }
     ],
-    "wordCount": 380,
+    "wordCount": 391,
     "readingMinutes": 2,
     "internalLinks": [
       "/wilayah/sidoarjo"
@@ -14954,8 +14974,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Studi Proyek",
       "heading": "Portofolio Kos Multi-Lokasi Surabaya (2023–2026)",
       "summary": "Ringkasan awal berdasarkan data yang tersedia. Sebagian besar detail scope, proses, dan hasil masih menunggu konfirmasi owner sebelum dapat dipublikasikan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Placeholder — foto proyek belum tersedia untuk publikasi"
+      "image": "/images/projects/kos-surabaya-2023-2026/hero.webp",
+      "imageAlt": "Bangunan hunian sewa (kos) dua lantai gaya klasik modern"
     },
     "relationships": {
       "services": [],
@@ -15002,7 +15022,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "projects",
     "route": "/proyek/kos-surabaya-2023-2026",
-    "sourcePath": "content/projects/kos-surabaya-2023-2026.mdx",
+    "sourcePath": "content\\projects\\kos-surabaya-2023-2026.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -15017,7 +15037,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/proyek/kos-surabaya-2023-2026"
       }
     ],
-    "wordCount": 380,
+    "wordCount": 391,
     "readingMinutes": 2,
     "internalLinks": [
       "/wilayah/surabaya"
@@ -15053,8 +15073,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Studi Proyek",
       "heading": "Perumahan di Karangploso, Malang (2018)",
       "summary": "Ringkasan awal berdasarkan data yang tersedia. Sebagian besar detail scope, proses, dan hasil masih menunggu konfirmasi owner sebelum dapat dipublikasikan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Placeholder — foto proyek belum tersedia untuk publikasi"
+      "image": "/images/projects/perumahan-karangploso-malang-2018/hero.webp",
+      "imageAlt": "Gerbang masuk kawasan hunian dengan pos keamanan"
     },
     "relationships": {
       "services": [],
@@ -15101,7 +15121,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "projects",
     "route": "/proyek/perumahan-karangploso-malang-2018",
-    "sourcePath": "content/projects/perumahan-karangploso-malang-2018.mdx",
+    "sourcePath": "content\\projects\\perumahan-karangploso-malang-2018.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -15116,7 +15136,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/proyek/perumahan-karangploso-malang-2018"
       }
     ],
-    "wordCount": 282,
+    "wordCount": 293,
     "readingMinutes": 1,
     "internalLinks": [
       "/wilayah/malang"
@@ -15152,8 +15172,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Studi Proyek",
       "heading": "Rumah Tinggal di Malang Kota (2019)",
       "summary": "Ringkasan awal berdasarkan data yang tersedia. Sebagian besar detail scope, proses, dan hasil masih menunggu konfirmasi owner sebelum dapat dipublikasikan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Placeholder — foto proyek belum tersedia untuk publikasi"
+      "image": "/images/projects/rumah-tinggal-malang-kota-2019/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai pada malam hari dengan pencahayaan fasad"
     },
     "relationships": {
       "services": [],
@@ -15200,7 +15220,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "projects",
     "route": "/proyek/rumah-tinggal-malang-kota-2019",
-    "sourcePath": "content/projects/rumah-tinggal-malang-kota-2019.mdx",
+    "sourcePath": "content\\projects\\rumah-tinggal-malang-kota-2019.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -15215,7 +15235,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/proyek/rumah-tinggal-malang-kota-2019"
       }
     ],
-    "wordCount": 274,
+    "wordCount": 285,
     "readingMinutes": 1,
     "internalLinks": [
       "/wilayah/malang"
@@ -15250,8 +15270,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Studi Proyek",
       "heading": "Rumah Tinggal di Solo (2024)",
       "summary": "Ringkasan awal berdasarkan data yang tersedia. Sebagian besar detail scope, proses, dan hasil masih menunggu konfirmasi owner sebelum dapat dipublikasikan.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Placeholder — foto proyek belum tersedia untuk publikasi"
+      "image": "/images/projects/rumah-tinggal-solo-2024/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik Eropa dengan jendela lengkung"
     },
     "relationships": {
       "services": [],
@@ -15296,7 +15316,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "projects",
     "route": "/proyek/rumah-tinggal-solo-2024",
-    "sourcePath": "content/projects/rumah-tinggal-solo-2024.mdx",
+    "sourcePath": "content\\projects\\rumah-tinggal-solo-2024.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -15311,7 +15331,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/proyek/rumah-tinggal-solo-2024"
       }
     ],
-    "wordCount": 402,
+    "wordCount": 413,
     "readingMinutes": 2,
     "internalLinks": [],
     "isIndexable": false,
@@ -15344,8 +15364,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Bangun Rumah Surabaya",
       "heading": "Bangun Rumah di Surabaya dengan Ruang Lingkup dan Pengendalian yang Jelas",
       "summary": "Arkavena membantu mengelola proses pembangunan rumah di Surabaya melalui perencanaan, pelaksanaan, pemantauan, dan pelaporan sesuai ruang lingkup proyek.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/landing/bangun-rumah-surabaya/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
     "relationships": {
       "services": [],
@@ -15395,7 +15415,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "landing",
     "route": "/lp/bangun-rumah-surabaya",
-    "sourcePath": "content/landing/bangun-rumah-surabaya.mdx",
+    "sourcePath": "content\\landing\\bangun-rumah-surabaya.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -15443,8 +15463,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Building Maintenance",
       "heading": "Perawatan Bangunan yang Terencana, Bukan Reaktif",
       "summary": "Arkavena membantu mengelola perawatan bangunan melalui inspeksi, prioritas pekerjaan berbasis risiko, dan dokumentasi riwayat yang terencana.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/landing/building-maintenance/hero.webp",
+      "imageAlt": "Rumah tinggal dua lantai dengan taman depan"
     },
     "relationships": {
       "services": [],
@@ -15494,7 +15514,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "landing",
     "route": "/lp/building-maintenance",
-    "sourcePath": "content/landing/building-maintenance.mdx",
+    "sourcePath": "content\\landing\\building-maintenance.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -15542,8 +15562,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Manajemen Konstruksi",
       "heading": "Manajemen Konstruksi dengan Pengelolaan Proyek Terintegrasi",
       "summary": "Arkavena membantu mengelola ruang lingkup, biaya, jadwal, mutu, dan risiko proyek secara menyeluruh agar Anda memiliki gambaran yang konsisten.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/landing/manajemen-konstruksi/hero.webp",
+      "imageAlt": "Bangunan kos/rumah kontrakan bergaya art deco"
     },
     "relationships": {
       "services": [],
@@ -15593,7 +15613,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "landing",
     "route": "/lp/manajemen-konstruksi",
-    "sourcePath": "content/landing/manajemen-konstruksi.mdx",
+    "sourcePath": "content\\landing\\manajemen-konstruksi.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",
@@ -15641,8 +15661,8 @@ export const contentManifest: ContentItem[] = [
       "eyebrow": "Renovasi Rumah Surabaya",
       "heading": "Renovasi Rumah di Surabaya dengan Perhatian pada Kondisi Eksisting",
       "summary": "Arkavena membantu mengelola proses renovasi rumah di Surabaya dengan memperhatikan kondisi eksisting, kebutuhan penghuni, dan integrasi pekerjaan baru dan lama.",
-      "image": "/images/placeholders/hero.png",
-      "imageAlt": "Ilustrasi abstrak komposisi geometris bertema konstruksi dengan garis dan bidang terstruktur"
+      "image": "/images/landing/renovasi-rumah-surabaya/hero.webp",
+      "imageAlt": "Rumah tinggal bergaya klasik dengan carport, tampak depan"
     },
     "relationships": {
       "services": [],
@@ -15692,7 +15712,7 @@ export const contentManifest: ContentItem[] = [
     },
     "collection": "landing",
     "route": "/lp/renovasi-rumah-surabaya",
-    "sourcePath": "content/landing/renovasi-rumah-surabaya.mdx",
+    "sourcePath": "content\\landing\\renovasi-rumah-surabaya.mdx",
     "breadcrumb": [
       {
         "name": "Beranda",

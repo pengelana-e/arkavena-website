@@ -36,7 +36,7 @@ export function GuideTemplate({
       <ContentBreadcrumbs trail={item.breadcrumb} />
       <ContentHero item={item} />
 
-      <p className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-[#68757D]">
+      <p className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-text-secondary">
         <span>{ARTICLE_TYPE_LABELS[item.article.articleType]}</span>
         <span aria-hidden="true">·</span>
         <span>{item.readingMinutes} menit baca</span>
@@ -69,3 +69,5 @@ export function GuideTemplate({
     </ContentLayout>
   );
 }
+
+
