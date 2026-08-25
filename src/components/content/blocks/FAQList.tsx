@@ -15,8 +15,8 @@ export function FAQList({ title = "Pertanyaan umum", items }: FAQListProps) {
   if (items.length === 0) return null;
 
   return (
-    <section className="my-12">
-      <h2 className="mb-6 font-display text-2xl font-bold text-text">
+    <section className="my-8">
+      <h2 className="mb-7 max-w-[var(--measure-title)] font-display text-[length:var(--step-h3)] font-semibold leading-snug tracking-snug text-text">
         {title}
       </h2>
       <FaqAccordion faqs={items} />

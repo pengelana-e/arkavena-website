@@ -1,15 +1,16 @@
 import * as React from "react";
 import {
-  ContentBreadcrumbs,
-  ContentHero,
-  DraftBadge,
+  ContentHeroSection,
+  ContentLayout,
+  FactList,
+  TagList,
 } from "@/components/content/content-shell";
 import { FAQList } from "@/components/content/blocks/FAQList";
 import { SourceNote } from "@/components/content/blocks/SourceNote";
 import { RelatedContent } from "@/components/content/blocks/RelatedContent";
 import { ContentCTA } from "@/components/content/blocks/CTA";
-import type { ContentItem, GuideItem } from "@/schemas/content-types";
 import { SectionShell } from "@/components/ds/layout/SectionShell";
+import type { ContentItem, GuideItem } from "@/schemas/content-types";
 
 export function GuideTemplate({
   item,
@@ -20,32 +21,53 @@ export function GuideTemplate({
   related: ContentItem[];
   children: React.ReactNode;
 }) {
+  const rail = (
+    <>
+      <FactList
+        title="Catatan editorial"
+        entries={[
+          { label: "Waktu baca", value: `${item.readingMinutes} menit` },
+          { label: "Diterbitkan", value: item.publishedAt },
+          { label: "Diperbarui", value: item.updatedAt },
+          { label: "Penelaah", value: item.reviewedBy },
+        ]}
+      />
+      <TagList label="Topik" items={item.tags} />
+    </>
+  );
+
   return (
-    <main className="bg-bg">
-      <SectionShell width="text" rhythm="standard" style={{ paddingTop: 'clamp(100px, 12vw, 120px)' }}>
-        <DraftBadge item={item} />
-        <ContentBreadcrumbs trail={item.breadcrumb} />
-        <ContentHero item={item} />
+    <div className="bg-bg">
+      <ContentHeroSection item={item} />
+
+      <SectionShell ground="light" rhythm="open" seam>
+        <ContentLayout rail={rail}>{children}</ContentLayout>
       </SectionShell>
 
-      <SectionShell width="text" rhythm="tight" seam>
-        <div className="mdx-body">{children}</div>
+      {(item.faq.length > 0 || item.sources.length > 0) && (
+        <SectionShell ground="alt" rhythm="standard">
+          <div className="content-editorial-grid">
+            <div>
+              <span className="arka-label">REFERENSI</span>
+              <h2 className="mt-6 font-display text-[length:var(--step-h3)] font-semibold leading-snug tracking-snug">
+                Pertanyaan dan sumber
+              </h2>
+            </div>
+            <div>
+              <FAQList items={item.faq} />
+              <SourceNote sources={item.sources} />
+            </div>
+          </div>
+        </SectionShell>
+      )}
+
+      <SectionShell ground="deep" rhythm="tight" seam width="text">
+        <ContentCTA item={item} />
       </SectionShell>
 
-      <SectionShell width="text" rhythm="standard">
-        <FAQList items={item.faq} />
-        <SourceNote sources={item.sources} />
-      </SectionShell>
-
-      <SectionShell width="full" ground="alt">
-        <div className="max-w-[var(--container-text)] mx-auto">
-          <ContentCTA item={item} />
-        </div>
-      </SectionShell>
-
-      <SectionShell width="text" rhythm="standard" seam>
+      <SectionShell ground="light" rhythm="standard" seam>
         <RelatedContent items={related} title="Panduan dan layanan terkait" />
       </SectionShell>
-    </main>
+    </div>
   );
 }

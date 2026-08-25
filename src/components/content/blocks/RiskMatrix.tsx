@@ -20,7 +20,7 @@ function LevelTag({ level }: { level: RiskLevel }) {
   return (
     <span
       className={cn(
-        "inline-flex rounded-full px-2.5 py-0.5 text-xs font-semibold capitalize",
+        "inline-flex rounded-xs px-2.5 py-1 font-mono text-3xs font-medium uppercase tracking-meta",
         LEVEL_STYLES[level]
       )}
     >
@@ -39,37 +39,36 @@ export function RiskMatrix({ caption, entries }: RiskMatrixProps) {
 
   return (
     <figure className="my-8">
-      <div className="overflow-x-auto rounded-lg border border-border bg-surface">
+      <div className="overflow-x-auto border border-border bg-surface">
         <table className="w-full min-w-[600px] border-collapse text-left text-sm">
           {caption && <caption className="sr-only">{caption}</caption>}
-          <thead className="bg-inverse text-text-inverse">
+          <thead className="bg-surface-sunken text-text-muted">
             <tr>
-              <th scope="col" className="px-4 py-3 font-semibold">Risiko</th>
-              <th scope="col" className="px-4 py-3 font-semibold">Kemungkinan</th>
-              <th scope="col" className="px-4 py-3 font-semibold">Dampak</th>
-              <th scope="col" className="px-4 py-3 font-semibold">Pengendalian</th>
+              {['Risiko', 'Kemungkinan', 'Dampak', 'Pengendalian'].map((label) => (
+                <th key={label} scope="col" className="px-5 py-3 font-mono text-3xs font-medium uppercase tracking-label">{label}</th>
+              ))}
             </tr>
           </thead>
           <tbody>
             {entries.map((entry) => (
               <tr key={entry.risk} className="border-t border-border text-text-secondary">
-                <th scope="row" className="px-4 py-3 font-medium text-text">
+                <th scope="row" className="px-5 py-4 font-medium text-text">
                   {entry.risk}
                 </th>
-                <td className="px-4 py-3">
+                <td className="px-5 py-4">
                   <LevelTag level={entry.likelihood} />
                 </td>
-                <td className="px-4 py-3">
+                <td className="px-5 py-4">
                   <LevelTag level={entry.impact} />
                 </td>
-                <td className="px-4 py-3 leading-relaxed">{entry.mitigation}</td>
+                <td className="px-5 py-4 leading-relaxed">{entry.mitigation}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
       {caption && (
-        <figcaption className="mt-2 text-sm text-text-secondary">{caption}</figcaption>
+        <figcaption className="mt-3 font-mono text-2xs leading-relaxed tracking-meta text-text-muted">{caption}</figcaption>
       )}
     </figure>
   );

@@ -104,7 +104,7 @@ export function LandingLeadForm({
 
   if (state === "error") {
     return (
-      <div className="rounded-lg border border-border bg-white p-6">
+      <div className="border border-border bg-surface p-7">
         <p className="mb-4 text-sm text-text">
           Formulir belum dapat dikirim otomatis saat ini. Silakan hubungi kami
           langsung melalui salah satu jalur berikut — kebutuhan Anda tetap
@@ -119,7 +119,7 @@ export function LandingLeadForm({
     <form
       onSubmit={handleSubmit}
       onFocus={handleFocus}
-      className="flex flex-col gap-4 rounded-lg border border-border bg-white p-6"
+      className="flex flex-col gap-5 border border-border bg-surface p-7 sm:p-9"
     >
       {/* Honeypot — hidden from real users, never rendered visibly. */}
       <input
@@ -149,7 +149,7 @@ export function LandingLeadForm({
           rows={3}
           maxLength={1000}
           placeholder="Ceritakan singkat rencana proyek Anda"
-          className="flex w-full rounded-md border border-border bg-white px-3 py-2 text-sm text-text placeholder:text-text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+          className="flex min-h-28 w-full rounded-sm border border-border-strong bg-surface px-4 py-3 text-base text-text placeholder:text-text-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus-ring)]"
         />
       </div>
       <Button type="submit" size="lg" isLoading={state === "submitting"}>

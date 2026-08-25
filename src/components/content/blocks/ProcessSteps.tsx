@@ -1,5 +1,6 @@
 import * as React from "react";
 import { ProcessStep as DSProcessStep } from "@/components/ds/surfaces/ProcessStep";
+import { RuledGrid } from "@/components/ds/surfaces/RuledGrid";
 
 export interface ProcessStepData {
   title: string;
@@ -16,13 +17,13 @@ export function ProcessSteps({ title, steps }: ProcessStepsProps) {
   if (steps.length === 0) return null;
 
   return (
-    <section className="my-10">
+    <section className="my-12">
       {title && (
-        <h3 className="mb-6 font-display text-2xl font-bold text-text">
+        <h3 className="mb-7 max-w-[var(--measure-title)] font-display text-[length:var(--step-h3)] font-semibold leading-snug tracking-snug text-text">
           {title}
         </h3>
       )}
-      <div className="grid gap-8 sm:grid-cols-2">
+      <RuledGrid columns={2} minCell={260} padding="var(--space-7)">
         {steps.map((step, index) => (
           <DSProcessStep 
             key={step.title}
@@ -41,7 +42,7 @@ export function ProcessSteps({ title, steps }: ProcessStepsProps) {
             }
           />
         ))}
-      </div>
+      </RuledGrid>
     </section>
   );
 }

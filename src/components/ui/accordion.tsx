@@ -21,11 +21,11 @@ export function Accordion({ items, className }: AccordionProps) {
   };
 
   return (
-    <div className={cn('w-full divide-y divide-[#E8DED0]', className)}>
+    <div className={cn('w-full border-y border-border divide-y divide-border', className)}>
       {items.map((item) => {
         const isOpen = openId === item.id;
         return (
-          <div key={item.id} className="py-4">
+          <div key={item.id} className="py-5">
             <button
               type="button"
               className="flex w-full items-center justify-between text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm"
@@ -34,12 +34,12 @@ export function Accordion({ items, className }: AccordionProps) {
               aria-controls={`accordion-content-${item.id}`}
               id={`accordion-header-${item.id}`}
             >
-              <span className="font-display text-lg font-semibold text-text">
+              <span className="max-w-[var(--measure-card)] pr-6 font-display text-[length:var(--step-h4)] font-medium leading-snug tracking-snug text-text">
                 {item.title}
               </span>
               <ChevronDown
                 className={cn(
-                  'h-5 w-5 text-text-secondary transition-transform duration-200',
+                'h-5 w-5 flex-none text-text-accent transition-transform duration-200',
                   isOpen && 'rotate-180 transform'
                 )}
               />

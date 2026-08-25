@@ -66,7 +66,7 @@ export default function HomePage() {
           />
           <div style={{ gridArea: '1 / 1', position: 'relative', zIndex: 1, width: '100%', maxWidth: 'var(--container)', marginInline: 'auto', paddingInline: 'var(--gutter-page)', paddingBlock: 'var(--rhythm-section-open)' }}>
             <span className="arka-label" style={{ color: 'var(--gold-400)' }}>CONSTRUCTION &bull; RENOVATION &bull; FACILITY CARE</span>
-            <h1 style={{ marginTop: 'var(--space-9)', fontFamily: 'var(--font-display)', fontWeight: 'var(--weight-bold)', fontSize: 'var(--step-hero)', lineHeight: 'var(--leading-hero)', letterSpacing: 'var(--tracking-hero)', color: 'var(--bone-050)', maxWidth: '24ch' }}>
+            <h1 style={{ marginTop: 'var(--space-9)', fontFamily: 'var(--font-display)', fontWeight: 'var(--weight-semibold)', fontSize: 'var(--step-hero)', lineHeight: 'var(--leading-hero)', letterSpacing: 'var(--tracking-hero)', color: 'var(--bone-050)', maxWidth: '24ch' }}>
               Bangunan bukan investasi terbesar Anda.<br /><span style={{ fontWeight: 'var(--weight-medium)', color: 'var(--navy-200)' }}>Yang lebih berharga adalah kendali atas proses membangunnya.</span>
             </h1>
             <p style={{ marginTop: 'var(--rhythm-stack)', fontSize: 'var(--step-lede)', lineHeight: 'var(--leading-normal)', color: 'var(--bone-200)', maxWidth: 'var(--measure-lede)' }}>

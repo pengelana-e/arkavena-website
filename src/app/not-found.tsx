@@ -1,33 +1,14 @@
-import Link from 'next/link';
-import { Button } from '@/components/ui/button';
-import { SectionShell } from '@/components/ds/layout/SectionShell';
+import Link from "next/link";
+import { ArrowLeft, MessageCircle } from "lucide-react";
+import { SectionShell } from "@/components/ds/layout/SectionShell";
 
 export default function NotFound() {
-  return (
-    <div className="min-h-screen bg-white flex items-center justify-center py-40">
-      <div className="max-w-[var(--container-text)] mx-auto px-6">
-        <div className="max-w-2xl mx-auto text-center">
-          <h1 className="text-6xl md:text-7xl font-display font-bold text-white leading-none mb-8 tracking-tighter">
-            404
-          </h1>
-          <h2 className="text-xl md:text-2xl lg:text-3xl font-display font-bold text-text mb-6 tracking-tight">
-            Halaman tidak ditemukan.
-          </h2>
-          <p className="text-xl text-text-secondary mb-12 leading-relaxed">
-            Halaman yang Anda cari tidak tersedia. Mari kembali ke halaman utama atau hubungi tim kami apabila membutuhkan bantuan.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="w-full sm:w-auto">
-              <Link href="/">Kembali ke Halaman Utama</Link>
-            </Button>
-            <Button size="lg" variant="secondary" className="w-full sm:w-auto">
-              <Link href="/kontak">Hubungi Kami</Link>
-            </Button>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+  return <div className="min-h-screen bg-[var(--bg-inverse-deep)]">
+    <SectionShell ground="dark" rhythm="open" grid width="text" innerStyle={{ paddingTop: "calc(var(--rhythm-section-open) + 72px)", textAlign: "center" }}>
+      <span className="font-mono text-sm tracking-meta text-text-accent">ERROR / 404</span>
+      <h1 className="mx-auto mt-7 font-display text-[length:var(--step-hero)] font-semibold leading-hero tracking-hero text-text-inverse">Halaman tidak ditemukan</h1>
+      <p className="mx-auto mt-7 max-w-[var(--measure-lede)] text-[length:var(--step-lede)] leading-normal text-text-inverse-secondary">Halaman yang Anda cari tidak tersedia. Kembali ke beranda atau hubungi tim kami bila membutuhkan bantuan.</p>
+      <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row"><Link href="/" className="inline-flex min-h-[54px] items-center justify-center gap-3 rounded-sm bg-[var(--btn-primary-bg)] px-[30px] py-4 font-display text-lg font-medium text-[var(--btn-primary-fg)] no-underline"><ArrowLeft className="h-4 w-4"/>Kembali ke beranda</Link><Link href="/kontak" className="inline-flex min-h-[54px] items-center justify-center gap-3 rounded-sm border border-[var(--btn-inverse-border)] px-[30px] py-4 font-display text-lg font-medium text-text-inverse no-underline"><MessageCircle className="h-4 w-4"/>Hubungi kami</Link></div>
+    </SectionShell>
+  </div>;
 }
-
-

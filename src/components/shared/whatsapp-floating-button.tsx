@@ -27,15 +27,11 @@ export function WhatsAppFloatingButton() {
       rel="noopener noreferrer"
       onClick={handleClick}
       aria-label="Hubungi ARKAVENA via WhatsApp"
-      className="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 bg-[#25D366] text-white px-4 py-3 rounded-full shadow-lg hover:bg-[#20bd5a] hover:scale-105 active:scale-95 transition-all duration-200 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2"
+      className="fixed bottom-5 right-5 z-50 flex min-h-12 items-center gap-2.5 rounded-tag border border-border-inverse bg-primary px-4 py-3 text-text-inverse transition-colors hover:bg-[var(--navy-700)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus-ring)] sm:bottom-8 sm:right-8 sm:px-5"
     >
-      <MessageCircle className="w-5 h-5 fill-current shrink-0" />
-      <span className="text-sm font-bold font-[family-name:var(--font-inter)] hidden sm:inline-block">
+      <MessageCircle className="h-5 w-5 shrink-0 text-[var(--gold-400)]" strokeWidth={1.5} />
+      <span className="hidden font-display text-sm font-medium sm:inline-block">
         Chat via WhatsApp
-      </span>
-      <span className="relative flex h-2 w-2">
-        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
-        <span className="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
       </span>
     </a>
   );

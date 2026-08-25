@@ -1,5 +1,6 @@
 import * as React from "react";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { collectionForType } from "@/config/collections";
 import { byId } from "@/lib/content/queries";
 import type { ContentItem } from "@/schemas/content-types";
@@ -24,26 +25,38 @@ export function RelatedContent({
   if (resolved.length === 0) return null;
 
   return (
-    <nav aria-label={title} className="my-12">
-      <h2 className="mb-6 font-display text-2xl font-bold text-text">
-        {title}
-      </h2>
-      <ul className="grid gap-6 sm:grid-cols-2">
-        {resolved.map((item) => (
+    <nav aria-label={title}>
+      <div className="content-editorial-grid mb-[var(--rhythm-block)]">
+        <div>
+          <span className="arka-label">LANJUTKAN MEMBACA</span>
+          <h2 className="mt-6 max-w-[var(--measure-title)] font-display text-[length:var(--step-h2)] font-semibold leading-tight tracking-tight text-text">
+            {title}
+          </h2>
+        </div>
+        <p className="arka-lede">
+          Halaman berikut terhubung melalui layanan, sektor, wilayah, atau keputusan proyek yang sama.
+        </p>
+      </div>
+      <ul className="content-index-grid list-none p-0">
+        {resolved.map((item, index) => (
           <li key={item.id}>
             <Link
               href={item.route}
-              className="block h-full border border-border bg-surface p-6 transition-colors hover:border-accent group"
+              className="group flex h-full min-h-52 flex-col border-0 p-7 text-inherit no-underline transition-colors hover:bg-surface-alt sm:p-9"
             >
-              <span className="text-2xs font-mono uppercase tracking-label text-accent font-bold">
-                {collectionForType(item.type).label}
+              <span className="flex justify-between gap-5 font-mono text-3xs uppercase tracking-label text-text-accent">
+                <span>{collectionForType(item.type).label}</span>
+                <span>{String(index + 1).padStart(2, "0")}</span>
               </span>
-              <span className="mt-3 block font-display text-lg font-bold text-text group-hover:text-accent transition-colors">
+              <span className="mt-6 block max-w-[var(--measure-card)] font-display text-[length:var(--step-h4)] font-semibold leading-snug tracking-snug text-text">
                 {item.title}
               </span>
-              <span className="mt-2 block text-sm leading-relaxed text-text-secondary line-clamp-3">
+              <span className="mt-3 block max-w-[var(--measure-card)] text-sm leading-relaxed text-text-secondary">
                 {item.excerpt}
               </span>
+            <span className="mt-auto pt-7 text-text-accent" aria-hidden="true">
+              <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
+            </span>
             </Link>
           </li>
         ))}

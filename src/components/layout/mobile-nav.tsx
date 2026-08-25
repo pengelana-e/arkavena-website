@@ -1,11 +1,11 @@
 'use client';
 
 import * as React from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { ArrowRight, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { X } from 'lucide-react';
-import { Button } from '../ui/button';
 
 interface MobileNavProps {
   isOpen: boolean;
@@ -15,89 +15,84 @@ interface MobileNavProps {
 
 export function MobileNav({ isOpen, onClose, items }: MobileNavProps) {
   const pathname = usePathname();
-  const menuRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+    if (!isOpen) return;
+    const handleKey = (event: KeyboardEvent) => event.key === 'Escape' && onClose();
+    window.addEventListener('keydown', handleKey);
     return () => {
       document.body.style.overflow = '';
+      window.removeEventListener('keydown', handleKey);
     };
-  }, [isOpen]);
+  }, [isOpen, onClose]);
 
   React.useEffect(() => {
-    if (isOpen) {
-      onClose();
-    }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
+    if (isOpen) onClose();
+    // Close only after navigation changes.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pathname]);
 
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex" role="dialog" aria-modal="true" ref={menuRef}>
-      {/* Backdrop */}
-      <div 
-        className="fixed inset-0 bg-black/40 backdrop-blur-sm transition-opacity"
-        onClick={onClose}
-        aria-hidden="true"
-      />
+    <div
+      data-theme="inverse"
+      className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-[var(--bg-inverse-deep)]"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Navigasi utama"
+    >
+      <div className="flex h-20 flex-none items-center border-b border-border-inverse px-[var(--gutter-page)]">
+        <Link href="/" onClick={onClose} className="border-0">
+          <Image
+            src="/logo.png"
+            alt="ARKAVENA"
+            width={160}
+            height={48}
+            className="h-9 w-auto object-contain"
+            unoptimized
+          />
+        </Link>
+        <button
+          type="button"
+          className="ml-auto flex h-11 w-11 items-center justify-center border-0 bg-transparent text-text-inverse"
+          onClick={onClose}
+          aria-label="Tutup menu"
+        >
+          <X className="h-6 w-6" strokeWidth={1.5} />
+        </button>
+      </div>
 
-      {/* Slide-over panel */}
-      <div className="relative flex w-full max-w-[280px] flex-col overflow-y-auto bg-inverse-deep pb-12 shadow-xl ml-auto animate-in slide-in-from-right duration-300 border-l border-border/20">
-        <div className="flex px-4 pb-2 pt-5">
-          <button
-            type="button"
-            className="ml-auto flex h-10 w-10 items-center justify-center rounded-md text-text-secondary hover:text-text-inverse focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            onClick={onClose}
-          >
-            <span className="sr-only">Close menu</span>
-            <X className="h-6 w-6" aria-hidden="true" />
-          </button>
-        </div>
-
-        <div className="mt-2 space-y-2 px-4">
-          <Link href="/" className="mb-6 flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm" onClick={onClose}>
-            <span className="font-display text-2xl font-bold text-text-inverse leading-none mb-1">ARKAVENA</span>
-            <span className="text-[10px] uppercase tracking-widest text-text-secondary leading-none">
-              Project Control Partner
-            </span>
-          </Link>
-          
-          <nav className="flex flex-col space-y-4 mb-8">
-            {items.map((item) => {
-              const isActive = pathname === item.href || pathname.startsWith(`${item.href}/`);
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  onClick={onClose}
-                  className={cn(
-                    'text-lg transition-colors',
-                    isActive ? 'text-text-inverse font-bold' : 'text-text-secondary font-medium hover:text-text-inverse'
-                  )}
-                >
-                  {item.label}
-                </Link>
-              );
-            })}
-          </nav>
-          
-          <div className="pt-6 border-t border-border/20">
-            <Link href="/konsultasi-proyek" onClick={onClose}>
-              <Button className="w-full">
-                Konsultasikan Proyek
-              </Button>
+      <nav className="flex-1 py-6">
+        {items.map((item) => {
+          const isActive = pathname === item.href || pathname.startsWith(`${item.href}/`);
+          return (
+            <Link
+              key={item.href}
+              href={item.href}
+              onClick={onClose}
+              className={cn(
+                'flex min-h-14 items-center border-0 border-b border-border-inverse border-l-2 px-[var(--gutter-page)] font-display text-xl font-medium text-text-inverse-secondary no-underline',
+                isActive && 'border-l-accent text-text-inverse'
+              )}
+            >
+              {item.label}
+              <ArrowRight className="ml-auto h-4 w-4 opacity-50" strokeWidth={1.5} />
             </Link>
-          </div>
-        </div>
+          );
+        })}
+      </nav>
+
+      <div className="flex-none px-[var(--gutter-page)] pb-10 pt-6">
+        <Link
+          href="/konsultasi-proyek"
+          onClick={onClose}
+          className="flex min-h-[54px] w-full items-center justify-center rounded-sm border border-transparent bg-[var(--btn-primary-bg)] px-[30px] py-4 font-display text-lg font-medium leading-tight text-[var(--btn-primary-fg)] no-underline"
+        >
+          Konsultasikan proyek
+        </Link>
       </div>
     </div>
   );
 }
-
-
-

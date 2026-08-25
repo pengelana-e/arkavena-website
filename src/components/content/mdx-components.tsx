@@ -69,56 +69,56 @@ function MdxLink({ href = "", children, ...props }: AnchorProps) {
 const typography: MDXComponents = {
   h1: (props) => (
     <h1
-      className="mt-10 mb-4 font-display text-3xl font-bold text-text"
+      className="mb-5 mt-12 max-w-[var(--measure-title)] font-display text-[length:var(--step-h1)] font-semibold leading-tight tracking-tight text-text"
       {...props}
     />
   ),
   h2: (props) => (
     <h2
-      className="mt-10 mb-3 font-display text-2xl font-bold text-text"
+      className="mb-5 mt-14 max-w-[var(--measure-title)] font-display text-[length:var(--step-h2)] font-semibold leading-tight tracking-tight text-text"
       {...props}
     />
   ),
   h3: (props) => (
     <h3
-      className="mt-8 mb-2 font-display text-xl font-semibold text-text"
+      className="mb-3 mt-10 max-w-[var(--measure-card)] font-display text-[length:var(--step-h3)] font-semibold leading-snug tracking-snug text-text"
       {...props}
     />
   ),
   h4: (props) => (
-    <h4 className="mt-6 mb-2 text-lg font-semibold text-text" {...props} />
+    <h4 className="mb-3 mt-8 font-display text-[length:var(--step-h4)] font-medium leading-snug tracking-snug text-text" {...props} />
   ),
   p: (props) => (
-    <p className="my-4 leading-relaxed text-text-secondary" {...props} />
+    <p className="my-5 max-w-[var(--measure-body)] leading-relaxed text-text-secondary" {...props} />
   ),
   ul: (props) => (
-    <ul className="my-4 list-disc space-y-2 pl-6 text-text-secondary" {...props} />
+    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-text-secondary marker:text-text-accent" {...props} />
   ),
   ol: (props) => (
-    <ol className="my-4 list-decimal space-y-2 pl-6 text-text-secondary" {...props} />
+    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-text-secondary marker:font-mono marker:text-text-accent" {...props} />
   ),
   blockquote: (props) => (
     <blockquote
-      className="my-6 border-l-4 border-accent pl-5 italic text-text-secondary"
+      className="my-8 border-l-2 border-accent bg-surface-alt px-6 py-5 text-[length:var(--step-lede)] leading-normal text-text-secondary"
       {...props}
     />
   ),
   code: (props) => (
     <code
-      className="rounded bg-bg px-1.5 py-0.5 font-mono text-sm text-text"
+      className="rounded-xs bg-surface-sunken px-1.5 py-0.5 font-mono text-sm text-text"
       {...props}
     />
   ),
   table: (props) => (
-    <div className="my-6 overflow-x-auto rounded-lg border border-border bg-white">
+    <div className="my-8 overflow-x-auto border border-border bg-surface">
       <table className="w-full border-collapse text-left text-sm" {...props} />
     </div>
   ),
   th: (props) => (
-    <th className="border-b border-border px-4 py-3 font-semibold text-text" {...props} />
+    <th className="border-b border-border bg-surface-sunken px-5 py-3 font-mono text-3xs font-medium uppercase tracking-label text-text-muted" {...props} />
   ),
   td: (props) => (
-    <td className="border-b border-border px-4 py-3 text-text-secondary" {...props} />
+    <td className="border-b border-border px-5 py-4 text-text-secondary" {...props} />
   ),
   a: MdxLink,
   img: (props) => {
@@ -130,7 +130,7 @@ const typography: MDXComponents = {
         alt={alt ?? ""}
         width={1200}
         height={800}
-        className="my-6 h-auto w-full rounded-lg"
+        className="my-8 h-auto w-full"
       />
     );
   },

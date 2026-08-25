@@ -10,23 +10,23 @@ export const metadata: Metadata = {
 export default function KebijakanPrivasiPage() {
   return (
     <>
-      <SectionShell ground="light" rhythm="open">
+      <SectionShell ground="dark" rhythm="open" grid innerStyle={{ paddingTop: "calc(var(--rhythm-section-open) + 72px)" }}>
           <FadeIn>
             <div className="max-w-3xl mx-auto text-center">
-              <span className="inline-block text-2xs font-bold tracking-widest uppercase text-text-secondary mb-8">
+              <span className="mb-8 inline-block font-mono text-2xs tracking-meta text-text-accent">
                 Legal
               </span>
-              <h1 className="text-xl md:text-2xl lg:text-4xl font-display font-bold text-text leading-[1.1] tracking-tight mb-8">
+              <h1 className="mb-8 font-display text-[length:var(--step-h1)] font-semibold leading-tight tracking-tight text-text-inverse">
                 Kebijakan Privasi
               </h1>
-              <p className="text-lg text-text-secondary">Terakhir diperbarui: 23 Juli 2026</p>
+              <p className="font-mono text-sm text-text-inverse-secondary">Terakhir diperbarui: 23 Juli 2026</p>
             </div>
           </FadeIn>
         </SectionShell>
 
       <SectionShell ground="light" rhythm="open">
           <FadeIn delay={100}>
-            <div className="max-w-3xl mx-auto prose prose-zinc prose-lg">
+            <div className="legal-body mx-auto max-w-3xl">
               <p>Di ARKAVENA, kami menghargai privasi Anda dan berkomitmen untuk melindungi informasi pribadi yang Anda bagikan kepada kami. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan menjaga data Anda saat mengunjungi situs web kami atau menggunakan layanan kami.</p>
               
               <h3>1. Informasi yang Kami Kumpulkan</h3>

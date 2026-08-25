@@ -7,8 +7,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: 'Jasa Kontraktor Sipil, Arsitektur, dan Perawatan Fasilitas Berpengalaman.',
     start_url: '/',
     display: 'standalone',
-    background_color: '#F6F3ED',
-    theme_color: '#0E1B26',
+    background_color: '#F5F2EC',
+    theme_color: '#0E1626',
     icons: [
       {
         src: '/icon-192x192.png',

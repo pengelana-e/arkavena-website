@@ -19,7 +19,7 @@ export default function OpengraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#14171B",
+          backgroundColor: "#0E1626",
           padding: "72px",
         }}
       >
@@ -28,7 +28,7 @@ export default function OpengraphImage() {
             style={{
               fontSize: 30,
               letterSpacing: 12,
-              color: "#B88A4A",
+              color: "#C1955C",
               fontWeight: 700,
             }}
           >
@@ -39,7 +39,7 @@ export default function OpengraphImage() {
               marginTop: 32,
               fontSize: 68,
               lineHeight: 1.15,
-              color: "#FFFFFF",
+              color: "#FCFAF7",
               fontWeight: 700,
               maxWidth: 900,
             }}
@@ -54,7 +54,7 @@ export default function OpengraphImage() {
             justifyContent: "space-between",
             alignItems: "flex-end",
             fontSize: 26,
-            color: "#9AA5AC",
+            color: "#9AA6BC",
           }}
         >
           <span>{siteConfig.englishDescriptor}</span>

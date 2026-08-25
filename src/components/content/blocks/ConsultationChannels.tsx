@@ -74,25 +74,25 @@ export function ConsultationChannels({ whatsappMessage }: ConsultationChannelsPr
   return (
     <>
       {channels.some((channel) => channel.temporary) && (
-        <p className="mb-3 text-xs font-medium text-[var(--signal-hold)]">
+        <p className="mb-4 border-l-2 border-[var(--signal-hold)] bg-[var(--signal-hold-soft)] px-4 py-3 text-sm text-text-secondary">
           Kontak WhatsApp resmi belum tersedia. Untuk saat ini, gunakan email
           di bawah — halaman ini akan diperbarui begitu nomor WhatsApp resmi
           aktif.
         </p>
       )}
-      <ul className="my-6 flex flex-col gap-3">
+      <ul className="content-ruled-list my-6">
         {channels.map((channel) => (
           <li key={channel.label}>
             <a
               href={channel.href}
               target={channel.href.startsWith("http") ? "_blank" : undefined}
               rel={channel.href.startsWith("http") ? "noopener noreferrer" : undefined}
-              className="inline-flex items-center gap-2 rounded-md border border-border bg-surface px-4 py-2.5 font-medium text-text transition-colors hover:border-accent/40"
+              className="flex w-full items-center justify-between gap-4 border-0 px-5 py-4 font-medium text-text no-underline transition-colors hover:bg-surface-alt"
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-accent">
+              <span className="font-mono text-3xs font-medium uppercase tracking-label text-text-accent">
                 {channel.label}
               </span>
-              <span>{channel.value}</span>
+              <span className="text-right text-sm text-text-secondary">{channel.value}</span>
             </a>
           </li>
         ))}

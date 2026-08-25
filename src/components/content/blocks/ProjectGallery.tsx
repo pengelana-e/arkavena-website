@@ -16,15 +16,15 @@ export function ProjectGallery({ title, images }: ProjectGalleryProps) {
   if (images.length === 0) return null;
 
   return (
-    <section className="my-8">
+    <section className="my-10">
       {title && (
-        <h3 className="mb-4 font-display text-xl font-bold text-text">
+        <h3 className="mb-6 font-display text-[length:var(--step-h3)] font-semibold leading-snug tracking-snug text-text">
           {title}
         </h3>
       )}
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid border border-border sm:grid-cols-2 sm:divide-x sm:divide-border">
         {images.map((image) => (
-          <figure key={image.src} className="overflow-hidden rounded-lg border border-border bg-surface">
+          <figure key={image.src} className="overflow-hidden border-b border-border bg-surface last:border-b-0 sm:border-b-0">
             <div className="relative aspect-[4/3]">
               <Image
                 src={image.src}
@@ -35,7 +35,7 @@ export function ProjectGallery({ title, images }: ProjectGalleryProps) {
               />
             </div>
             {image.caption && (
-              <figcaption className="px-4 py-3 text-sm text-text-secondary">
+              <figcaption className="border-t border-border px-5 py-3 font-mono text-2xs leading-relaxed tracking-meta text-text-muted">
                 {image.caption}
               </figcaption>
             )}

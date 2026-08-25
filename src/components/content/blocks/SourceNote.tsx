@@ -20,18 +20,18 @@ export function SourceNote({ title = "Sumber", sources }: SourceNoteProps) {
   if (sources.length === 0) return null;
 
   return (
-    <section className="my-8 rounded-lg border border-border bg-bg p-5">
-      <h3 className="mb-3 text-xs font-bold uppercase tracking-wider text-text-secondary">
+    <section className="my-8 border-t border-border pt-6">
+      <h3 className="mb-5 font-mono text-3xs font-medium uppercase tracking-label text-text-muted">
         {title}
       </h3>
-      <ol className="space-y-2 text-sm text-text-secondary">
+      <ol className="content-ruled-list list-none text-sm text-text-secondary">
         {sources.map((source) => (
-          <li key={source.url}>
+          <li key={source.url} className="px-5 py-4 leading-relaxed">
             <a
               href={source.url}
               rel="nofollow noopener noreferrer"
               target="_blank"
-              className="font-medium text-text underline underline-offset-2 hover:text-accent"
+              className="font-medium text-text underline underline-offset-4 hover:text-accent"
             >
               {source.label}
             </a>

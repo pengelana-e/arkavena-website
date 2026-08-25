@@ -46,11 +46,11 @@ export function ProjectViewPreview() {
   ];
 
   return (
-    <div className="w-full max-w-5xl mx-auto bg-[#14171B] rounded-xl overflow-hidden border border-white/10 shadow-2xl flex flex-col font-inter text-sm">
+    <div className="mx-auto flex w-full max-w-5xl flex-col overflow-hidden border border-border-inverse bg-[var(--navy-900)] font-sans text-sm">
       {/* Header */}
-      <div className="bg-[#14171B] border-b border-white/10 px-5 py-3 flex justify-between items-center gap-4">
+      <div className="flex items-center justify-between gap-4 border-b border-border-inverse bg-[var(--navy-900)] px-5 py-3">
         <div className="flex items-center gap-3 min-w-0">
-          <div className="bg-white/5 p-1.5 rounded text-accent">
+          <div className="border border-border-inverse p-1.5 text-text-accent">
             <Activity size={16} />
           </div>
           <div className="min-w-0">
@@ -60,15 +60,15 @@ export function ProjectViewPreview() {
         </div>
         <Link
           href="/projectview"
-          className="shrink-0 bg-white/10 hover:bg-white/20 text-white text-xs font-medium px-3 py-1.5 rounded-md transition-colors"
+          className="shrink-0 rounded-sm border border-border-inverse px-3 py-1.5 text-xs font-medium text-text-inverse transition-colors hover:border-[var(--gold-400)]"
         >
           Selengkapnya
         </Link>
       </div>
 
-      <div className="p-6 space-y-5 bg-[#14171B]">
+      <div className="space-y-5 bg-[var(--navy-900)] p-6">
         {/* 1. STATUS DALAM SATU KALIMAT */}
-        <div className="bg-white/[0.03] border border-white/10 rounded-lg p-5">
+        <div className="border border-border-inverse bg-white/[0.03] p-5">
           <div className="flex items-center gap-2 mb-3">
             <CircleDot size={14} className="text-emerald-400" />
             <span className="text-emerald-400 text-xs font-medium uppercase tracking-wider">
@@ -80,7 +80,7 @@ export function ProjectViewPreview() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           {/* 2. CATATAN & FOTO LAPANGAN */}
-          <div className="md:col-span-2 bg-white/[0.03] border border-white/10 rounded-lg p-5">
+          <div className="border border-border-inverse bg-white/[0.03] p-5 md:col-span-2">
             <h4 className="text-white/40 font-medium mb-4 text-xs uppercase tracking-wider">
               Catatan Lapangan Terbaru
             </h4>
@@ -103,7 +103,7 @@ export function ProjectViewPreview() {
 
           <div className="space-y-5">
             {/* 3. MENUNGGU PERSETUJUAN ANDA */}
-            <div className="bg-white/[0.03] border border-accent/40 rounded-lg p-5">
+            <div className="border border-[var(--gold-500)] bg-white/[0.03] p-5">
               <h4 className="text-accent font-medium mb-3 text-xs uppercase tracking-wider">
                 Menunggu Persetujuan Anda
               </h4>
@@ -116,14 +116,14 @@ export function ProjectViewPreview() {
               </p>
               <button
                 type="button"
-                className="bg-accent hover:bg-[#a2793f] text-text text-xs px-3 py-1.5 rounded w-full transition-colors font-medium"
+                className="w-full rounded-sm bg-[var(--gold-500)] px-3 py-1.5 text-xs font-medium text-[var(--navy-950)] transition-colors hover:bg-[var(--gold-400)]"
               >
                 Lihat Rincian
               </button>
             </div>
 
             {/* 4. TERMIN PEMBAYARAN */}
-            <div className="bg-white/[0.03] border border-white/10 rounded-lg p-5">
+            <div className="border border-border-inverse bg-white/[0.03] p-5">
               <h4 className="text-white/40 font-medium mb-3 text-xs uppercase tracking-wider">
                 Termin Pembayaran
               </h4>

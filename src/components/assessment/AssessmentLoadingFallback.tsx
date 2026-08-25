@@ -19,7 +19,7 @@ export function AssessmentLoadingFallback() {
       <p className="mb-4">Loading form...</p>
       {showWA && (
          <Link href="https://wa.me/6285128071580" target="_blank">
-           <Button className="bg-[#E2A63C] text-text hover:bg-[#c9922f] flex items-center gap-2">
+           <Button className="flex items-center gap-2 bg-[var(--gold-500)] text-[var(--navy-950)] hover:bg-[var(--gold-400)]">
              <MessageCircle className="w-4 h-4" /> Hubungi via WhatsApp
            </Button>
          </Link>

@@ -18,17 +18,17 @@ export default function ProjectViewPage() {
   return (
     <>
       {/* SECTION 01: HERO */}
-      <SectionShell ground="light" seam rhythm="open">
+      <SectionShell ground="dark" seam rhythm="open" grid innerStyle={{ paddingTop: "calc(var(--rhythm-section-open) + 72px)" }}>
           <FadeIn>
             <div className="max-w-4xl">
-              <span className="inline-block text-2xs font-bold tracking-widest uppercase text-text-secondary mb-8">
+              <span className="mb-8 inline-block font-mono text-2xs font-medium tracking-meta text-text-accent">
                 Project Transparency System
               </span>
-              <h1 className="text-xl md:text-2xl lg:text-4xl font-display font-bold text-text leading-[1.05] tracking-tight mb-8">
-                Tetap Mengetahui Perkembangan Proyek,
-                <br /><span className="text-text-secondary">Tanpa Harus Selalu Berada di Lokasi.</span>
+              <h1 className="mb-8 font-display text-[length:var(--step-h1)] font-semibold leading-tight tracking-tight text-text-inverse">
+                Tetap mengetahui perkembangan proyek,
+                <br /><span className="text-text-inverse-secondary">tanpa harus selalu berada di lokasi.</span>
               </h1>
-              <div className="text-lg text-text-secondary leading-relaxed font-inter max-w-3xl mb-8 space-y-6">
+              <div className="mb-8 max-w-3xl space-y-6 text-[length:var(--step-lede)] leading-normal text-text-inverse-secondary">
                 <p>Kami percaya bahwa pemilik proyek tidak seharusnya menunggu laporan untuk mengetahui apa yang sedang terjadi.</p>
                 <p>Melalui sistem ProjectView, setiap perkembangan proyek didokumentasikan secara terstruktur sehingga Anda mengetahui progres, keputusan, perubahan, dan kondisi lapangan dengan lebih jelas.</p>
               </div>
@@ -59,9 +59,9 @@ export default function ProjectViewPage() {
       {/* SECTION 02: APA YANG BISA ANDA PANTAU */}
       <SectionShell ground="dark" rhythm="open">
           <FadeIn>
-            <div className="max-w-3xl mb-16">
-              <h2 className="text-xl md:text-2xl lg:text-3xl font-display font-bold text-white leading-[1.1] tracking-tight">
-                Apa Yang Bisa Anda Pantau
+            <div className="mb-16 max-w-3xl">
+              <h2 className="font-display text-[length:var(--step-h2)] font-semibold leading-tight tracking-tight text-text-inverse">
+                Apa yang bisa Anda pantau
               </h2>
             </div>
 
@@ -74,12 +74,12 @@ export default function ProjectViewPage() {
                 { title: "Persetujuan Perubahan", desc: "Setiap perubahan beserta dampak biaya dan waktunya \u2014 menunggu keputusan Anda sebelum dikerjakan.", icon: Settings2 },
                 { title: "Status Termin", desc: "Termin yang sudah dibayar, termin berikutnya, dan apa yang memicunya.", icon: FileSignature }
               ].map((item, idx) => (
-                <div key={idx} className="bg-inverse p-8 lg:p-10 hover:bg-inverse transition-colors">
-                  <div className="w-12 h-12 bg-inverse border border-white/10 rounded-xl flex items-center justify-center mb-8 text-text-secondary">
+                <div key={idx} className="bg-[var(--bg-inverse)] p-8 lg:p-10">
+                  <div className="mb-8 flex h-12 w-12 items-center justify-center border border-border-inverse text-text-accent">
                     <item.icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-xl font-display font-bold text-white mb-4">{item.title}</h3>
-                  <p className="text-text-secondary leading-relaxed">{item.desc}</p>
+                  <h3 className="mb-4 font-display text-xl font-medium text-text-inverse">{item.title}</h3>
+                  <p className="leading-relaxed text-text-inverse-secondary">{item.desc}</p>
                 </div>
               ))}
             </div>

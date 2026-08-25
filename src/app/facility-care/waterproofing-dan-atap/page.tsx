@@ -1,8 +1,5 @@
-import { Metadata } from "next";
-import Image from "next/image";
-import Link from "next/link";
-import { FadeIn } from "@/components/shared/fade-in";
-import { CheckCircle2, ShieldCheck, Ruler } from "lucide-react";
+import type { Metadata } from "next";
+import { MarketingServiceTemplate } from "@/components/content/templates/MarketingServiceTemplate";
 
 export const metadata: Metadata = {
   title: "Waterproofing & Perbaikan Atap | ARKAVENA",
@@ -10,164 +7,26 @@ export const metadata: Metadata = {
 };
 
 export default function FacilityServicePage() {
-  return (
-    <main className="min-h-screen bg-surface text-text">
-      <section className="relative overflow-hidden z-0 bg-inverse text-white py-24 px-6 min-h-[70vh] flex items-center">
-        <Image 
-          src="/images/waterproofing_pabrik_gresik_v6.jpg"
-          alt="Hero Background"
-          fill
-          className="object-cover opacity-30 mix-blend-overlay pointer-events-none"
-          priority
-         sizes="(max-width: 1200px) 100vw, 50vw" />
-        <div className="relative z-10 w-full">
-          <div className="max-w-5xl mx-auto">
-            <FadeIn>
-              <div className="text-sm text-bronze font-semibold uppercase tracking-wider mb-6 flex items-center gap-2">
-                <Link href="/facility-care" className="hover:text-white transition-colors">Facility Care</Link> 
-                <span className="text-slate-500">/</span> Waterproofing Dan Atap
-              </div>
-              <h1 className="text-xl md:text-2xl lg:text-4xl font-bold font-display leading-tight mb-8 text-white max-w-4xl">
-                Tuntaskan Kebocoran Atap Secara Permanen
-              </h1>
-              <p className="text-xl text-slate-300 max-w-2xl leading-relaxed">
-                Kebocoran bukan sekadar air yang menetes, melainkan risiko kerusakan mesin produksi dan dokumen penting. Kami mengatasi kebocoran dari sumbernya.
-              </p>
-            </FadeIn>
-          </div>
-        </div>
-      </section>
-
-      {/* TRUST BAR — GOOGLE ADS READY */}
-      <section className="bg-inverse border-b border-white/10 py-5">
-        <div className="max-w-5xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          <div>
-            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-accent">ScopeLock</div>
-            <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Ruang lingkup dikunci di awal</div>
-          </div>
-          <div>
-            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-accent">Change Order</div>
-            <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Perubahan disetujui tertulis</div>
-          </div>
-          <div>
-            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-accent">ProjectView</div>
-            <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Progres & keputusan tercatat</div>
-          </div>
-          <div>
-            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-accent">Surabaya+</div>
-            <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Sidoarjo & Gresik</div>
-          </div>
-        </div>
-      </section>
-
-
-      <section className="py-24 px-6">
-        <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
-          <FadeIn direction="left">
-            <h2 className="text-3xl font-bold font-display mb-8 text-text">Ruang Lingkup Pekerjaan</h2>
-            <div className="space-y-8">
-              
-              <div className="flex gap-4">
-                <div className="mt-1 bg-slate-100 p-3 rounded-xl h-fit border border-slate-200">
-                  <Ruler className="w-6 h-6 text-text" />
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-text mb-2">Waterproofing Dak Beton</h3>
-                  <p className="text-text-secondary leading-relaxed">Aplikasi membran bakar, polyurethane (PU), atau cementitious waterproofing tergantung kondisi paparan sinar matahari dan genangan.</p>
-                </div>
-              </div>
-              <div className="flex gap-4">
-                <div className="mt-1 bg-slate-100 p-3 rounded-xl h-fit border border-slate-200">
-                  <Ruler className="w-6 h-6 text-text" />
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-text mb-2">Perbaikan Atap Pabrik (Metal Roof)</h3>
-                  <p className="text-text-secondary leading-relaxed">Penanganan korosi, penggantian insulasi atap (glasswool), dan perbaikan sealant talang jurai.</p>
-                </div>
-              </div>
-              <div className="flex gap-4">
-                <div className="mt-1 bg-slate-100 p-3 rounded-xl h-fit border border-slate-200">
-                  <Ruler className="w-6 h-6 text-text" />
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-text mb-2">Injeksi Beton</h3>
-                  <p className="text-text-secondary leading-relaxed">Penanganan retak struktural pada basement atau dinding penahan tanah (retaining wall) menggunakan sistem injeksi PU.</p>
-                </div>
-              </div>
-            </div>
-          </FadeIn>
-
-          <FadeIn direction="right" delay={0.2}>
-            <div className="bg-inverse text-white p-10 rounded-2xl h-full border border-slate-700 shadow-xl shadow-slate-900/10">
-              <h2 className="text-2xl font-bold font-display mb-8 text-text-inverse-secondary">Standar & Jaminan ARKAVENA</h2>
-              <div className="space-y-8">
-                
-                <div className="flex gap-4">
-                  <CheckCircle2 className="w-6 h-6 text-bronze shrink-0 mt-1" />
-                  <div>
-                    <h3 className="text-lg font-bold text-white mb-2">Water Test Wajib</h3>
-                    <p className="text-slate-400 text-sm leading-relaxed">Semua pekerjaan waterproofing tidak akan diserahterimakan sebelum lolos uji genang air (water test) 1x24 jam.</p>
-                  </div>
-                </div>
-                <div className="flex gap-4">
-                  <CheckCircle2 className="w-6 h-6 text-bronze shrink-0 mt-1" />
-                  <div>
-                    <h3 className="text-lg font-bold text-white mb-2">Garansi Tertulis</h3>
-                    <p className="text-slate-400 text-sm leading-relaxed">Kami memberikan garansi pemeliharaan khusus waterproofing yang tercantum resmi di dalam kontrak.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      <section className="bg-surface-alt py-24 px-6 relative overflow-hidden">
-        <div className="max-w-3xl mx-auto text-center relative z-10">
-          <FadeIn>
-            <ShieldCheck className="w-16 h-16 text-text mx-auto mb-8" />
-            <h2 className="text-xl md:text-2xl lg:text-3xl font-bold font-display mb-6 text-text">Amankan Aset Bisnis Anda</h2>
-            <p className="text-text-secondary mb-10 text-lg">Jangan biarkan kerusakan minor menghentikan operasi bisnis Anda. Jadwalkan audit kondisi gedung hari ini.</p>
-            <Link href="/assessment" className="inline-block bg-inverse text-white px-10 py-5 rounded-md font-bold hover:bg-opacity-90 transition-all text-lg shadow-lg">
-              Jadwalkan Audit Fasilitas
-            </Link>
-          </FadeIn>
-        </div>
-      </section>
-    
-      {/* TESTIMONIAL & CTA SECTION */}
-      <section className="py-20 bg-inverse text-white px-6">
-        <div className="max-w-4xl mx-auto text-center space-y-8">
-          <div className="p-8 bg-white/5 border border-white/10 rounded-2xl max-w-2xl mx-auto">
-            <p className="text-white/80 text-lg leading-relaxed mb-6">
-              Setiap perubahan pekerjaan dibahas, dicatat, dan disetujui tertulis sebelum dikerjakan &mdash; sehingga biaya akhir tidak pernah menjadi kejutan di akhir proyek.
-            </p>
-            <div className="text-xs font-[family-name:var(--font-ibm-plex-mono)] uppercase tracking-widest text-accent">
-              Cara Kerja ARKAVENA
-            </div>
-          </div>
-
-          <h2 className="text-2xl md:text-3xl font-bold font-display text-white">
-            Siap Memulai Diskusi Proyek Anda?
-          </h2>
-          <p className="text-white/60 max-w-xl mx-auto text-base">
-            Konsultasikan kebutuhan Anda bersama tim ARKAVENA. Kami melayani area Surabaya, Sidoarjo, dan Gresik.
-          </p>
-          
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
-            <Link href="/assessment" className="w-full sm:w-auto inline-block bg-accent text-text font-bold px-8 py-4 rounded-xl hover:bg-[#c9922f] transition-all text-center">
-              Diskusikan Proyek Anda
-            </Link>
-            <a href="https://wa.me/6285128071580" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-white/30 text-white font-medium px-8 py-4 rounded-xl hover:bg-white/10 transition-all text-center">
-              Chat via WhatsApp
-            </a>
-          </div>
-        </div>
-      </section>
-
-</main>
-  );
+  return <MarketingServiceTemplate
+    category="Facility Care"
+    categoryHref="/facility-care"
+    eyebrow="Waterproofing & atap"
+    heading="Tuntaskan kebocoran atap secara permanen"
+    summary="Kebocoran bukan sekadar air yang menetes, melainkan risiko kerusakan mesin produksi dan dokumen penting. Kami mengatasi kebocoran dari sumbernya."
+    image="/images/waterproofing_pabrik_gresik_v6.jpg"
+    imageAlt="Pekerjaan waterproofing atap fasilitas oleh ARKAVENA"
+    scope={[
+      { title: "Waterproofing dak beton", description: "Aplikasi membran bakar, polyurethane (PU), atau cementitious waterproofing tergantung kondisi paparan sinar matahari dan genangan.", icon: "droplets" },
+      { title: "Perbaikan atap pabrik (metal roof)", description: "Penanganan korosi, penggantian insulasi atap (glasswool), dan perbaikan sealant talang jurai.", icon: "warehouse" },
+      { title: "Injeksi beton", description: "Penanganan retak struktural pada basement atau dinding penahan tanah (retaining wall) menggunakan sistem injeksi PU.", icon: "syringe" },
+    ]}
+    differenceTitle="Standar & jaminan ARKAVENA"
+    differences={[
+      { title: "Water test wajib", description: "Semua pekerjaan waterproofing tidak akan diserahterimakan sebelum lolos uji genang air (water test) 1x24 jam." },
+      { title: "Garansi tertulis", description: "Kami memberikan garansi pemeliharaan khusus waterproofing yang tercantum resmi di dalam kontrak." },
+    ]}
+    ctaTitle="Amankan aset bisnis Anda"
+    ctaBody="Jangan biarkan kerusakan minor menghentikan operasi bisnis Anda. Jadwalkan audit kondisi gedung hari ini."
+    ctaLabel="Jadwalkan audit fasilitas"
+  />;
 }
-
-
-

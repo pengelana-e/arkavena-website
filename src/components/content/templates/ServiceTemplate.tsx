@@ -1,8 +1,8 @@
 import * as React from "react";
+import { Check } from "lucide-react";
 import {
-  ContentBreadcrumbs,
-  ContentHero,
-  DraftBadge,
+  ContentHeroSection,
+  ContentLayout,
   FactList,
   TagList,
 } from "@/components/content/content-shell";
@@ -10,8 +10,8 @@ import { FAQList } from "@/components/content/blocks/FAQList";
 import { SourceNote } from "@/components/content/blocks/SourceNote";
 import { RelatedContent } from "@/components/content/blocks/RelatedContent";
 import { ContentCTA } from "@/components/content/blocks/CTA";
-import type { ContentItem, ServiceItem } from "@/schemas/content-types";
 import { SectionShell } from "@/components/ds/layout/SectionShell";
+import type { ContentItem, ServiceItem } from "@/schemas/content-types";
 
 const PRICING_LABELS: Record<string, string> = {
   consultation: "Ditentukan setelah konsultasi dan survei",
@@ -28,67 +28,68 @@ export function ServiceTemplate({
   related: ContentItem[];
   children: React.ReactNode;
 }) {
+  const rail = (
+    <>
+      <FactList
+        title="Ringkasan layanan"
+        entries={[
+          { label: "Jenis layanan", value: item.service.serviceType },
+          {
+            label: "Model biaya",
+            value: PRICING_LABELS[item.service.pricingMode],
+          },
+        ]}
+      />
+      <TagList label="Untuk siapa" items={item.service.audience} />
+      <TagList label="Area layanan" items={item.service.areaServed} />
+      {item.service.deliverables.length > 0 && (
+        <section>
+          <p className="arka-label mb-5">Yang Anda terima</p>
+          <ul className="content-ruled-list">
+            {item.service.deliverables.map((deliverable) => (
+              <li key={deliverable} className="flex gap-4 px-5 py-4 text-sm leading-relaxed text-text-secondary">
+                <Check className="mt-0.5 h-4 w-4 flex-none text-text-accent" strokeWidth={1.5} />
+                <span>{deliverable}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </>
+  );
+
   return (
-    <main className="bg-bg">
-      <SectionShell width="text" rhythm="standard" style={{ paddingTop: 'clamp(100px, 12vw, 120px)' }}>
-        <DraftBadge item={item} />
-        <ContentBreadcrumbs trail={item.breadcrumb} />
-        <ContentHero item={item} />
+    <div className="bg-bg">
+      <ContentHeroSection item={item} />
 
-        <FactList
-          title="Ringkasan layanan"
-          entries={[
-            { label: "Jenis layanan", value: item.service.serviceType },
-            {
-              label: "Model penetapan biaya",
-              value: PRICING_LABELS[item.service.pricingMode],
-            },
-          ]}
-        />
-
-        <div className="my-8 grid gap-6 sm:grid-cols-2">
-          <TagList label="Untuk siapa" items={item.service.audience} />
-          <TagList label="Area layanan" items={item.service.areaServed} />
-        </div>
-
-        {item.service.deliverables.length > 0 && (
-          <section className="my-10">
-            <h2 className="mb-6 font-display text-2xl font-bold text-text">
-              Yang Anda terima
-            </h2>
-            <ul className="space-y-4">
-              {item.service.deliverables.map((deliverable) => (
-                <li key={deliverable} className="flex gap-4 text-text-secondary">
-                  <span
-                    aria-hidden="true"
-                    className="mt-1 flex-none flex h-5 w-5 items-center justify-center rounded-sm bg-accent/10 text-accent font-bold"
-                  >✓</span>
-                  <span className="leading-relaxed">{deliverable}</span>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
+      <SectionShell ground="light" rhythm="open" seam>
+        <ContentLayout rail={rail}>{children}</ContentLayout>
       </SectionShell>
 
-      <SectionShell width="text" rhythm="tight" seam>
-        <div className="mdx-body">{children}</div>
+      {(item.faq.length > 0 || item.sources.length > 0) && (
+        <SectionShell ground="alt" rhythm="standard">
+          <div className="content-editorial-grid">
+            <div>
+              <span className="arka-label">DOKUMENTASI</span>
+              <h2 className="mt-6 font-display text-[length:var(--step-h3)] font-semibold leading-snug tracking-snug">
+                Pertanyaan dan sumber
+              </h2>
+            </div>
+            <div>
+              <FAQList items={item.faq} />
+              <SourceNote sources={item.sources} />
+            </div>
+          </div>
+        </SectionShell>
+      )}
+
+      <SectionShell ground="deep" rhythm="tight" seam width="text">
+        <ContentCTA item={item} />
       </SectionShell>
 
-      <SectionShell width="text" rhythm="standard">
-        <FAQList items={item.faq} />
-        <SourceNote sources={item.sources} />
-      </SectionShell>
-
-      <SectionShell width="full" ground="alt">
-        <div className="max-w-[var(--container-text)] mx-auto">
-          <ContentCTA item={item} />
-        </div>
-      </SectionShell>
-
-      <SectionShell width="text" rhythm="standard" seam>
+      <SectionShell ground="light" rhythm="standard" seam>
         <RelatedContent items={related} title="Layanan dan panduan terkait" />
       </SectionShell>
-    </main>
+    </div>
   );
 }

@@ -6,10 +6,12 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
   variant?: 'primary' | 'secondary' | 'inverse' | 'tertiary' | 'ghost' | 'danger';
   size?: 'sm' | 'md' | 'lg';
   isLoading?: boolean;
+  iconLeft?: React.ReactNode;
+  iconRight?: React.ReactNode;
 }
 
 export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant = 'primary', size = 'md', isLoading = false, children, disabled, ...props }, ref) => {
+  ({ className, variant = 'primary', size = 'md', isLoading = false, iconLeft, iconRight, children, disabled, ...props }, ref) => {
     
     // Map legacy variants to new DS variants
     const resolvedVariant = variant === 'ghost' ? 'tertiary' : variant === 'danger' ? 'primary' : variant;
@@ -45,7 +47,9 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         {...props}
       >
         {isLoading && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
+        {!isLoading && iconLeft}
         {children}
+        {iconRight}
       </button>
     );
   }

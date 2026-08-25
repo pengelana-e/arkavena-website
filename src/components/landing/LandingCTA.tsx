@@ -41,7 +41,7 @@ export function LandingCTA({ campaign, pagePath, label, href, whatsappMessage }:
       target={isWhatsApp ? "_blank" : undefined}
       rel={isWhatsApp ? "noopener noreferrer" : undefined}
       onClick={handleClick}
-      className="inline-flex items-center justify-center rounded-md bg-accent px-6 py-3.5 font-semibold text-white transition-colors hover:bg-[#a2793f]"
+      className="inline-flex min-h-[54px] w-full items-center justify-center rounded-sm border border-transparent bg-[var(--btn-primary-bg)] px-[30px] py-4 font-display text-lg font-medium leading-tight text-[var(--btn-primary-fg)] no-underline transition-colors hover:bg-[var(--btn-primary-bg-hover)] sm:w-auto"
     >
       {label}
     </a>
