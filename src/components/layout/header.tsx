@@ -50,11 +50,11 @@ export function Header() {
       <header
         className={cn(
           'fixed top-0 left-0 right-0 z-40 transition-all duration-300 ease-in-out',
-          showSolidHeader ? 'bg-[#14171B] py-2.5 shadow-sm border-b border-border/20' : 'bg-transparent py-4'
+          showSolidHeader ? 'bg-inverse py-2.5 shadow-sm border-b border-inverse' : 'bg-transparent py-4'
         )}
       >
         <Container className="flex items-center justify-between">
-          <Link href="/" className="flex focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2A63C] rounded-sm shrink-0 items-center">
+          <Link href="/" className="flex focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm shrink-0 items-center">
             <Image 
               src="/logo.png" 
               alt="ARKAVENA Construction & Facility Care" 
@@ -75,8 +75,8 @@ export function Header() {
                     key={item.href}
                     href={item.href}
                     className={cn(
-                      'text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2A63C] rounded-sm whitespace-nowrap',
-                      isActive ? 'text-white font-bold' : 'text-text-secondary hover:text-white font-medium'
+                      'text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm whitespace-nowrap',
+                      isActive ? 'text-text-inverse font-bold border-b-2 border-accent pb-1' : 'text-text-inverse-secondary hover:text-text-inverse font-medium'
                     )}
                   >
                     {item.label}
@@ -94,7 +94,7 @@ export function Header() {
 
           <button
             type="button"
-            className={cn("lg:hidden p-2 -mr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2A63C] rounded-md text-white")}
+            className={cn("lg:hidden p-2 -mr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md text-white")}
             onClick={() => setMobileMenuOpen(true)}
             aria-expanded={mobileMenuOpen}
             aria-label="Open menu"
@@ -112,4 +112,5 @@ export function Header() {
     </>
   );
 }
+
 
