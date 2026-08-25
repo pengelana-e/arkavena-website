@@ -6,16 +6,10 @@ import type { ContentItem } from "@/schemas/content-types";
 
 export interface RelatedContentProps {
   title?: string;
-  /** Pre-computed items, supplied by a template. */
   items?: ContentItem[];
-  /** Explicit content IDs, used when the block is placed inside MDX. */
   ids?: string[];
 }
 
-/**
- * Related links are rendered as crawlable anchors with descriptive text.
- * Nothing is injected into body paragraphs automatically (ARCHITECTURE.md §11).
- */
 export function RelatedContent({
   title = "Konten terkait",
   items,
@@ -30,24 +24,24 @@ export function RelatedContent({
   if (resolved.length === 0) return null;
 
   return (
-    <nav aria-label={title} className="my-10">
-      <h2 className="mb-4 font-display text-xl font-bold text-text">
+    <nav aria-label={title} className="my-12">
+      <h2 className="mb-6 font-display text-2xl font-bold text-text">
         {title}
       </h2>
-      <ul className="grid gap-4 sm:grid-cols-2">
+      <ul className="grid gap-6 sm:grid-cols-2">
         {resolved.map((item) => (
           <li key={item.id}>
             <Link
               href={item.route}
-              className="block h-full rounded-lg border border-border bg-white p-5 transition-colors hover:border-accent/40"
+              className="block h-full border border-border bg-surface p-6 transition-colors hover:border-accent group"
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-accent">
+              <span className="text-2xs font-mono uppercase tracking-label text-accent font-bold">
                 {collectionForType(item.type).label}
               </span>
-              <span className="mt-1 block font-semibold text-text">
+              <span className="mt-3 block font-display text-lg font-bold text-text group-hover:text-accent transition-colors">
                 {item.title}
               </span>
-              <span className="mt-2 block text-sm leading-relaxed text-text-secondary">
+              <span className="mt-2 block text-sm leading-relaxed text-text-secondary line-clamp-3">
                 {item.excerpt}
               </span>
             </Link>
@@ -57,5 +51,3 @@ export function RelatedContent({
     </nav>
   );
 }
-
-

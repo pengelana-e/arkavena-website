@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Container } from '@/components/ui/container';
+import { SectionShell } from '@/components/ds/layout/SectionShell';
 import { FadeIn } from '@/components/shared/fade-in';
 import { ProjectViewPreview } from '@/components/home/projectview-preview';
 import { 
@@ -18,18 +18,17 @@ export default function ProjectViewPage() {
   return (
     <>
       {/* SECTION 01: HERO */}
-      <section className="bg-[#ECE8E1] pt-28 pb-20 lg:pt-36 lg:pb-28 border-b border-[#C9C3B8]">
-        <Container>
+      <SectionShell ground="light" seam rhythm="open">
           <FadeIn>
             <div className="max-w-4xl">
-              <span className="inline-block text-[11px] font-bold tracking-widest uppercase text-[#3F4954] mb-8">
+              <span className="inline-block text-2xs font-bold tracking-widest uppercase text-text-secondary mb-8">
                 Project Transparency System
               </span>
-              <h1 className="text-xl md:text-2xl lg:text-4xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] leading-[1.05] tracking-tight mb-8">
+              <h1 className="text-xl md:text-2xl lg:text-4xl font-display font-bold text-text leading-[1.05] tracking-tight mb-8">
                 Tetap Mengetahui Perkembangan Proyek,
-                <br /><span className="text-[#3F4954]">Tanpa Harus Selalu Berada di Lokasi.</span>
+                <br /><span className="text-text-secondary">Tanpa Harus Selalu Berada di Lokasi.</span>
               </h1>
-              <div className="text-lg text-[#3F4954] leading-relaxed font-inter max-w-3xl mb-8 space-y-6">
+              <div className="text-lg text-text-secondary leading-relaxed font-inter max-w-3xl mb-8 space-y-6">
                 <p>Kami percaya bahwa pemilik proyek tidak seharusnya menunggu laporan untuk mengetahui apa yang sedang terjadi.</p>
                 <p>Melalui sistem ProjectView, setiap perkembangan proyek didokumentasikan secara terstruktur sehingga Anda mengetahui progres, keputusan, perubahan, dan kondisi lapangan dengan lebih jelas.</p>
               </div>
@@ -43,34 +42,30 @@ export default function ProjectViewPage() {
               </div>
             </div>
           </FadeIn>
-        </Container>
-      </section>
+        </SectionShell>
 
       {/* PREVIEW SECTION */}
-      <section id="preview" className="py-24 lg:py-32 bg-[#ECE8E1] border-b border-[#C9C3B8]">
-        <Container>
+      <SectionShell ground="light" seam rhythm="open">
           <FadeIn>
             <div className="mb-16">
-              <h2 className="text-xl md:text-2xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] tracking-tight">
+              <h2 className="text-xl md:text-2xl font-display font-bold text-text tracking-tight">
                 Simulasi ProjectView
               </h2>
             </div>
             <ProjectViewPreview />
           </FadeIn>
-        </Container>
-      </section>
+        </SectionShell>
 
       {/* SECTION 02: APA YANG BISA ANDA PANTAU */}
-      <section className="py-24 lg:py-32 bg-[#14171B] text-white">
-        <Container>
+      <SectionShell ground="dark" rhythm="open">
           <FadeIn>
             <div className="max-w-3xl mb-16">
-              <h2 className="text-xl md:text-2xl lg:text-3xl font-[family-name:var(--font-space-grotesk)] font-bold text-white leading-[1.1] tracking-tight">
+              <h2 className="text-xl md:text-2xl lg:text-3xl font-display font-bold text-white leading-[1.1] tracking-tight">
                 Apa Yang Bisa Anda Pantau
               </h2>
             </div>
 
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-[#ECE8E1]/10 border border-white/10">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-surface/10 border border-white/10">
               {[
                 { title: "Status Proyek", desc: "Kondisi proyek hari ini dalam satu kalimat yang jelas \u2014 bukan angka yang perlu Anda tafsirkan sendiri.", icon: CalendarDays },
                 { title: "Dokumentasi Lapangan", desc: "Foto kondisi terbaru dari lokasi, dengan tanggalnya.", icon: ImageIcon },
@@ -79,28 +74,26 @@ export default function ProjectViewPage() {
                 { title: "Persetujuan Perubahan", desc: "Setiap perubahan beserta dampak biaya dan waktunya \u2014 menunggu keputusan Anda sebelum dikerjakan.", icon: Settings2 },
                 { title: "Status Termin", desc: "Termin yang sudah dibayar, termin berikutnya, dan apa yang memicunya.", icon: FileSignature }
               ].map((item, idx) => (
-                <div key={idx} className="bg-[#14171B] p-8 lg:p-10 hover:bg-[#14171B] transition-colors">
-                  <div className="w-12 h-12 bg-[#14171B] border border-white/10 rounded-xl flex items-center justify-center mb-8 text-[#3F4954]">
+                <div key={idx} className="bg-inverse p-8 lg:p-10 hover:bg-inverse transition-colors">
+                  <div className="w-12 h-12 bg-inverse border border-white/10 rounded-xl flex items-center justify-center mb-8 text-text-secondary">
                     <item.icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-xl font-[family-name:var(--font-space-grotesk)] font-bold text-white mb-4">{item.title}</h3>
-                  <p className="text-[#3F4954] leading-relaxed">{item.desc}</p>
+                  <h3 className="text-xl font-display font-bold text-white mb-4">{item.title}</h3>
+                  <p className="text-text-secondary leading-relaxed">{item.desc}</p>
                 </div>
               ))}
             </div>
           </FadeIn>
-        </Container>
-      </section>
+        </SectionShell>
 
       {/* SECTION 03: MENGAPA TRANSPARANSI ITU PENTING? */}
-      <section className="py-24 lg:py-32 bg-[#ECE8E1] border-b border-[#C9C3B8]">
-        <Container>
+      <SectionShell ground="light" seam rhythm="open">
           <FadeIn>
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-xl md:text-2xl lg:text-3xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] leading-[1.1] tracking-tight mb-12">
+              <h2 className="text-xl md:text-2xl lg:text-3xl font-display font-bold text-text leading-[1.1] tracking-tight mb-12">
                 Mengapa Transparansi Itu Penting?
               </h2>
-              <div className="text-lg text-[#3F4954] leading-relaxed space-y-6 mb-16">
+              <div className="text-lg text-text-secondary leading-relaxed space-y-6 mb-16">
                 <p>Semakin besar nilai investasi sebuah proyek, semakin penting pemilik proyek mengetahui apa yang sedang terjadi.</p>
                 <p>Kami percaya bahwa kepercayaan dibangun melalui visibilitas, bukan asumsi.</p>
               </div>
@@ -109,8 +102,8 @@ export default function ProjectViewPage() {
               </Button>
             </div>
           </FadeIn>
-        </Container>
-      </section>
+        </SectionShell>
     </>
   );
 }
+

@@ -56,7 +56,7 @@ function AdminLoginForm() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="w-full bg-bronze text-[#0E1B26] py-2 rounded font-medium hover:bg-opacity-90 transition-colors disabled:opacity-50"
+            className="w-full bg-bronze text-text py-2 rounded font-medium hover:bg-opacity-90 transition-colors disabled:opacity-50"
           >
             {isSubmitting ? 'Memeriksa...' : 'Masuk'}
           </button>
@@ -73,3 +73,4 @@ export default function AdminLogin() {
     </Suspense>
   );
 }
+

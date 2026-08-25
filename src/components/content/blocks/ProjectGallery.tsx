@@ -24,7 +24,7 @@ export function ProjectGallery({ title, images }: ProjectGalleryProps) {
       )}
       <div className="grid gap-4 sm:grid-cols-2">
         {images.map((image) => (
-          <figure key={image.src} className="overflow-hidden rounded-lg border border-border bg-white">
+          <figure key={image.src} className="overflow-hidden rounded-lg border border-border bg-surface">
             <div className="relative aspect-[4/3]">
               <Image
                 src={image.src}
@@ -45,5 +45,6 @@ export function ProjectGallery({ title, images }: ProjectGalleryProps) {
     </section>
   );
 }
+
 
 

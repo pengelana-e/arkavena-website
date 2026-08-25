@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Container } from '@/components/ui/container';
+import { SectionShell } from '@/components/ds/layout/SectionShell';
 import { FadeIn } from '@/components/shared/fade-in';
 import { Suspense } from 'react';
 import { CheckCircle2, ArrowDown } from 'lucide-react';
@@ -17,25 +17,24 @@ export default function AssessmentPage() {
   return (
     <>
       {/* SECTION 01: HERO */}
-      <section className="bg-[#ECE8E1] pt-28 pb-20 lg:pt-36 lg:pb-28 border-b border-[#C9C3B8]">
-        <Container>
+      <SectionShell ground="light" seam rhythm="open">
           <div className="grid lg:grid-cols-12 gap-16">
             <div className="lg:col-span-6">
               <FadeIn>
-                <span className="inline-block text-[11px] font-[family-name:var(--font-ibm-plex-mono)] font-bold tracking-widest uppercase text-[#3F4954] mb-8">
+                <span className="inline-block text-2xs font-[family-name:var(--font-ibm-plex-mono)] font-bold tracking-widest uppercase text-text-secondary mb-8">
                   Project Readiness Assessment
                 </span>
-                <h1 className="text-xl md:text-2xl lg:text-4xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] leading-[1.05] tracking-tight mb-8">
+                <h1 className="text-xl md:text-2xl lg:text-4xl font-display font-bold text-text leading-[1.05] tracking-tight mb-8">
                   Sebelum Memulai Proyek,
-                  <br /><span className="text-[#3F4954]">Pastikan Proyek Anda Sudah Siap.</span>
+                  <br /><span className="text-text-secondary">Pastikan Proyek Anda Sudah Siap.</span>
                 </h1>
-                <div className="text-lg text-[#3F4954] leading-relaxed font-[family-name:var(--font-inter)] mb-8 space-y-6">
+                <div className="text-lg text-text-secondary leading-relaxed font-[family-name:var(--font-inter)] mb-8 space-y-6">
                   <p>Banyak proyek mengalami kendala bukan karena pelaksanaannya. Tetapi karena persiapannya.</p>
                   <p>Assessment ini membantu Anda memahami kondisi proyek saat ini dan mengetahui apa saja yang masih perlu dipersiapkan sebelum pembangunan dimulai.</p>
                 </div>
 
                 <div className="mt-16">
-                  <h3 className="text-xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] mb-6">Apa Yang Akan Anda Dapatkan?</h3>
+                  <h3 className="text-xl font-display font-bold text-text mb-6">Apa Yang Akan Anda Dapatkan?</h3>
                   <div className="space-y-4">
                     {[
                       "Gambaran kesiapan proyek",
@@ -45,24 +44,24 @@ export default function AssessmentPage() {
                       "Kesempatan berdiskusi bersama tim ARKAVENA"
                     ].map((item, idx) => (
                       <div key={idx} className="flex items-start gap-3">
-                        <CheckCircle2 className="w-6 h-6 text-[#3F4954] shrink-0" />
-                        <span className="text-[#3F4954] font-medium">{item}</span>
+                        <CheckCircle2 className="w-6 h-6 text-text-secondary shrink-0" />
+                        <span className="text-text-secondary font-medium">{item}</span>
                       </div>
                     ))}
                   </div>
                 </div>
 
-                <div className="mt-16 p-8 bg-[#ECE8E1] border border-[#C9C3B8] rounded-xl">
-                  <h3 className="text-sm font-[family-name:var(--font-ibm-plex-mono)] font-bold tracking-widest uppercase text-[#3F4954] mb-6">Assessment Mencakup</h3>
-                  <div className="space-y-4 text-[#14171B] font-medium">
+                <div className="mt-16 p-8 bg-surface border border-border rounded-xl">
+                  <h3 className="text-sm font-[family-name:var(--font-ibm-plex-mono)] font-bold tracking-widest uppercase text-text-secondary mb-6">Assessment Mencakup</h3>
+                  <div className="space-y-4 text-text font-medium">
                     <p>Apakah lahan sudah siap?</p>
-                    <ArrowDown className="w-4 h-4 text-[#3F4954]" />
+                    <ArrowDown className="w-4 h-4 text-text-secondary" />
                     <p>Apakah desain sudah tersedia?</p>
-                    <ArrowDown className="w-4 h-4 text-[#3F4954]" />
+                    <ArrowDown className="w-4 h-4 text-text-secondary" />
                     <p>Apakah anggaran sudah ditentukan?</p>
-                    <ArrowDown className="w-4 h-4 text-[#3F4954]" />
+                    <ArrowDown className="w-4 h-4 text-text-secondary" />
                     <p>Apakah target waktu sudah jelas?</p>
-                    <ArrowDown className="w-4 h-4 text-[#3F4954]" />
+                    <ArrowDown className="w-4 h-4 text-text-secondary" />
                     <p>Apa tantangan terbesar proyek Anda?</p>
                   </div>
                 </div>
@@ -71,10 +70,10 @@ export default function AssessmentPage() {
 
             <div className="lg:col-span-6">
               <FadeIn delay={200}>
-                <div className="bg-[#ECE8E1] border border-[#C9C3B8] rounded-2xl p-8 lg:p-10 shadow-sm sticky top-32">
+                <div className="bg-surface border border-border rounded-2xl p-8 lg:p-10 shadow-sm sticky top-32">
                   <div className="mb-8">
-                    <h2 className="text-2xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] mb-2">Ceritakan Proyek Anda.</h2>
-                    <p className="text-[#3F4954]">Semakin lengkap informasi yang Anda berikan, semakin baik kami memahami kebutuhan proyek Anda.</p>
+                    <h2 className="text-2xl font-display font-bold text-text mb-2">Ceritakan Proyek Anda.</h2>
+                    <p className="text-text-secondary">Semakin lengkap informasi yang Anda berikan, semakin baik kami memahami kebutuhan proyek Anda.</p>
                   </div>
                   <Suspense fallback={<AssessmentLoadingFallback />}>
                     <AssessmentForm />
@@ -83,8 +82,8 @@ export default function AssessmentPage() {
               </FadeIn>
             </div>
           </div>
-        </Container>
-      </section>
+        </SectionShell>
     </>
   );
 }
+

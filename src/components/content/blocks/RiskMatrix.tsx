@@ -39,10 +39,10 @@ export function RiskMatrix({ caption, entries }: RiskMatrixProps) {
 
   return (
     <figure className="my-8">
-      <div className="overflow-x-auto rounded-lg border border-border bg-white">
+      <div className="overflow-x-auto rounded-lg border border-border bg-surface">
         <table className="w-full min-w-[600px] border-collapse text-left text-sm">
           {caption && <caption className="sr-only">{caption}</caption>}
-          <thead className="bg-inverse text-white">
+          <thead className="bg-inverse text-text-inverse">
             <tr>
               <th scope="col" className="px-4 py-3 font-semibold">Risiko</th>
               <th scope="col" className="px-4 py-3 font-semibold">Kemungkinan</th>
@@ -74,5 +74,6 @@ export function RiskMatrix({ caption, entries }: RiskMatrixProps) {
     </figure>
   );
 }
+
 
 

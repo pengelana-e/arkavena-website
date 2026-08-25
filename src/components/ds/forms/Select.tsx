@@ -3,7 +3,7 @@
 import React from 'react';
 import { Icon } from '../core/Icon';
 
-export function Select({options=[],tone='default',placeholder,style,...rest}){
+export function Select({options=[],tone='default',placeholder,style={},...rest}){
   const [f,setF]=React.useState(false);
   const inv=tone==='inverse';
   return <span style={{position:'relative',display:'block'}}>
@@ -15,6 +15,8 @@ export function Select({options=[],tone='default',placeholder,style,...rest}){
     <span style={{position:'absolute',right:13,top:'50%',transform:'translateY(-50%)',pointerEvents:'none',color:inv?'var(--text-on-inverse-secondary)':'var(--text-muted)',display:'flex'}}><Icon name="chevron-down" size={17}/></span>
   </span>;
 }
+
+
 
 
 

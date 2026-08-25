@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import { Container } from '@/components/ui/container';
+import { SectionShell } from '@/components/ds/layout/SectionShell';
 import { FadeIn } from '@/components/shared/fade-in';
 
 export const metadata: Metadata = {
@@ -10,24 +10,21 @@ export const metadata: Metadata = {
 export default function SyaratKetentuanPage() {
   return (
     <>
-      <section className="bg-white pt-40 pb-20 border-b border-[#C9C3B8]">
-        <Container>
+      <SectionShell ground="light" rhythm="open">
           <FadeIn>
             <div className="max-w-3xl mx-auto text-center">
-              <span className="inline-block text-[11px] font-bold tracking-widest uppercase text-[#3F4954] mb-8">
+              <span className="inline-block text-2xs font-bold tracking-widest uppercase text-text-secondary mb-8">
                 Legal
               </span>
-              <h1 className="text-xl md:text-2xl lg:text-4xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] leading-[1.1] tracking-tight mb-8">
+              <h1 className="text-xl md:text-2xl lg:text-4xl font-display font-bold text-text leading-[1.1] tracking-tight mb-8">
                 Syarat & Ketentuan
               </h1>
-              <p className="text-lg text-[#3F4954]">Terakhir diperbarui: 23 Juli 2026</p>
+              <p className="text-lg text-text-secondary">Terakhir diperbarui: 23 Juli 2026</p>
             </div>
           </FadeIn>
-        </Container>
-      </section>
+        </SectionShell>
 
-      <section className="py-20 bg-white">
-        <Container>
+      <SectionShell ground="light" rhythm="open">
           <FadeIn delay={100}>
             <div className="max-w-3xl mx-auto prose prose-zinc prose-lg">
               <p>Selamat datang di situs web ARKAVENA. Dengan mengakses dan menggunakan situs ini, Anda setuju untuk terikat oleh Syarat & Ketentuan berikut. Jika Anda tidak setuju dengan ketentuan ini, mohon untuk tidak menggunakan situs kami.</p>
@@ -54,8 +51,8 @@ export default function SyaratKetentuanPage() {
               <p>Kami berhak untuk merevisi Syarat & Ketentuan ini kapan saja tanpa pemberitahuan sebelumnya. Penggunaan situs ini setelah adanya perubahan merupakan persetujuan Anda terhadap ketentuan yang baru.</p>
             </div>
           </FadeIn>
-        </Container>
-      </section>
+        </SectionShell>
     </>
   );
 }
+

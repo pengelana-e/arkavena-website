@@ -14,7 +14,7 @@ function look(variant,h,a){
   }
 }
 
-export function Button({variant='primary',size='md',disabled=false,fullWidth=false,iconLeft,iconRight,href,onClick,style,children,...rest}){
+export function Button({variant='primary',size='md',disabled=false,fullWidth=false,iconLeft,iconRight,href,onClick,style={},children,...rest}){
   const [h,setH]=React.useState(false),[a,setA]=React.useState(false);
   const Tag=href?'a':'button';
   return <Tag href={href} onClick={disabled?undefined:onClick} disabled={Tag==='button'?disabled:undefined}
@@ -24,6 +24,8 @@ export function Button({variant='primary',size='md',disabled=false,fullWidth=fal
     {iconLeft}{children}{iconRight}
   </Tag>;
 }
+
+
 
 
 

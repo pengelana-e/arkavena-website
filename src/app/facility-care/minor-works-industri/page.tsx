@@ -11,8 +11,8 @@ export const metadata: Metadata = {
 
 export default function FacilityServicePage() {
   return (
-    <main className="min-h-screen bg-[#ECE8E1] text-[#0E1B26]">
-      <section className="relative overflow-hidden z-0 bg-[#0E1B26] text-white py-24 px-6 min-h-[70vh] flex items-center">
+    <main className="min-h-screen bg-surface text-text">
+      <section className="relative overflow-hidden z-0 bg-inverse text-white py-24 px-6 min-h-[70vh] flex items-center">
         <Image 
           src="/images/hero_facility_industri_v4.jpg"
           alt="Hero Background"
@@ -27,7 +27,7 @@ export default function FacilityServicePage() {
                 <Link href="/facility-care" className="hover:text-white transition-colors">Facility Care</Link> 
                 <span className="text-slate-500">/</span> Minor Works Industri
               </div>
-              <h1 className="text-xl md:text-2xl lg:text-4xl font-bold font-[family-name:var(--font-space-grotesk)] leading-tight mb-8 text-white max-w-4xl">
+              <h1 className="text-xl md:text-2xl lg:text-4xl font-bold font-display leading-tight mb-8 text-white max-w-4xl">
                 Pekerjaan Sipil Industri yang Mematuhi HSE
               </h1>
               <p className="text-xl text-slate-300 max-w-2xl leading-relaxed">
@@ -39,22 +39,22 @@ export default function FacilityServicePage() {
       </section>
 
       {/* TRUST BAR — GOOGLE ADS READY */}
-      <section className="bg-[#14171B] border-b border-white/10 py-5">
+      <section className="bg-inverse border-b border-white/10 py-5">
         <div className="max-w-5xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-[#E2A63C]">ScopeLock</div>
+            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-accent">ScopeLock</div>
             <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Ruang lingkup dikunci di awal</div>
           </div>
           <div>
-            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-[#E2A63C]">Change Order</div>
+            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-accent">Change Order</div>
             <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Perubahan disetujui tertulis</div>
           </div>
           <div>
-            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-[#E2A63C]">ProjectView</div>
+            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-accent">ProjectView</div>
             <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Progres & keputusan tercatat</div>
           </div>
           <div>
-            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-[#E2A63C]">Surabaya+</div>
+            <div className="font-[family-name:var(--font-ibm-plex-mono)] text-xl md:text-2xl font-bold text-accent">Surabaya+</div>
             <div className="text-xs text-white/60 font-[family-name:var(--font-inter)] uppercase tracking-wider mt-1">Sidoarjo & Gresik</div>
           </div>
         </div>
@@ -64,42 +64,42 @@ export default function FacilityServicePage() {
       <section className="py-24 px-6">
         <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
           <FadeIn direction="left">
-            <h2 className="text-3xl font-bold font-[family-name:var(--font-space-grotesk)] mb-8 text-[#0E1B26]">Ruang Lingkup Pekerjaan</h2>
+            <h2 className="text-3xl font-bold font-display mb-8 text-text">Ruang Lingkup Pekerjaan</h2>
             <div className="space-y-8">
               
               <div className="flex gap-4">
                 <div className="mt-1 bg-slate-100 p-3 rounded-xl h-fit border border-slate-200">
-                  <Ruler className="w-6 h-6 text-[#0E1B26]" />
+                  <Ruler className="w-6 h-6 text-text" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-[#0E1B26] mb-2">Pembuatan Pondasi Mesin</h3>
-                  <p className="text-[#68757D] leading-relaxed">Pengecoran pondasi beton bertulang (reinforced concrete) dengan spesifikasi mutu tinggi untuk menahan getaran mesin industri.</p>
+                  <h3 className="text-xl font-bold text-text mb-2">Pembuatan Pondasi Mesin</h3>
+                  <p className="text-text-secondary leading-relaxed">Pengecoran pondasi beton bertulang (reinforced concrete) dengan spesifikasi mutu tinggi untuk menahan getaran mesin industri.</p>
                 </div>
               </div>
               <div className="flex gap-4">
                 <div className="mt-1 bg-slate-100 p-3 rounded-xl h-fit border border-slate-200">
-                  <Ruler className="w-6 h-6 text-[#0E1B26]" />
+                  <Ruler className="w-6 h-6 text-text" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-[#0E1B26] mb-2">Perbaikan Lantai Gudang</h3>
-                  <p className="text-[#68757D] leading-relaxed">Aplikasi epoxy lantai industri yang tahan terhadap bahan kimia dan beban forklift (heavy traffic).</p>
+                  <h3 className="text-xl font-bold text-text mb-2">Perbaikan Lantai Gudang</h3>
+                  <p className="text-text-secondary leading-relaxed">Aplikasi epoxy lantai industri yang tahan terhadap bahan kimia dan beban forklift (heavy traffic).</p>
                 </div>
               </div>
               <div className="flex gap-4">
                 <div className="mt-1 bg-slate-100 p-3 rounded-xl h-fit border border-slate-200">
-                  <Ruler className="w-6 h-6 text-[#0E1B26]" />
+                  <Ruler className="w-6 h-6 text-text" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-[#0E1B26] mb-2">Konstruksi Fasilitas Pendukung</h3>
-                  <p className="text-[#68757D] leading-relaxed">Pembuatan pos satpam, ruang genset, perbaikan saluran drainase pabrik, dan dinding pembatas.</p>
+                  <h3 className="text-xl font-bold text-text mb-2">Konstruksi Fasilitas Pendukung</h3>
+                  <p className="text-text-secondary leading-relaxed">Pembuatan pos satpam, ruang genset, perbaikan saluran drainase pabrik, dan dinding pembatas.</p>
                 </div>
               </div>
             </div>
           </FadeIn>
 
           <FadeIn direction="right" delay={0.2}>
-            <div className="bg-[#1C2D38] text-white p-10 rounded-2xl h-full border border-slate-700 shadow-xl shadow-slate-900/10">
-              <h2 className="text-2xl font-bold font-[family-name:var(--font-space-grotesk)] mb-8 text-[#E8DED0]">Standar & Jaminan ARKAVENA</h2>
+            <div className="bg-inverse text-white p-10 rounded-2xl h-full border border-slate-700 shadow-xl shadow-slate-900/10">
+              <h2 className="text-2xl font-bold font-display mb-8 text-text-inverse-secondary">Standar & Jaminan ARKAVENA</h2>
               <div className="space-y-8">
                 
                 <div className="flex gap-4">
@@ -122,13 +122,13 @@ export default function FacilityServicePage() {
         </div>
       </section>
 
-      <section className="bg-[#E8DED0] py-24 px-6 relative overflow-hidden">
+      <section className="bg-surface-alt py-24 px-6 relative overflow-hidden">
         <div className="max-w-3xl mx-auto text-center relative z-10">
           <FadeIn>
-            <ShieldCheck className="w-16 h-16 text-[#0E1B26] mx-auto mb-8" />
-            <h2 className="text-xl md:text-2xl lg:text-3xl font-bold font-[family-name:var(--font-space-grotesk)] mb-6 text-[#0E1B26]">Amankan Aset Bisnis Anda</h2>
-            <p className="text-[#68757D] mb-10 text-lg">Jangan biarkan kerusakan minor menghentikan operasi bisnis Anda. Jadwalkan audit kondisi gedung hari ini.</p>
-            <Link href="/assessment" className="inline-block bg-[#0E1B26] text-white px-10 py-5 rounded-md font-bold hover:bg-opacity-90 transition-all text-lg shadow-lg">
+            <ShieldCheck className="w-16 h-16 text-text mx-auto mb-8" />
+            <h2 className="text-xl md:text-2xl lg:text-3xl font-bold font-display mb-6 text-text">Amankan Aset Bisnis Anda</h2>
+            <p className="text-text-secondary mb-10 text-lg">Jangan biarkan kerusakan minor menghentikan operasi bisnis Anda. Jadwalkan audit kondisi gedung hari ini.</p>
+            <Link href="/assessment" className="inline-block bg-inverse text-white px-10 py-5 rounded-md font-bold hover:bg-opacity-90 transition-all text-lg shadow-lg">
               Jadwalkan Audit Fasilitas
             </Link>
           </FadeIn>
@@ -136,18 +136,18 @@ export default function FacilityServicePage() {
       </section>
     
       {/* TESTIMONIAL & CTA SECTION */}
-      <section className="py-20 bg-[#14171B] text-white px-6">
+      <section className="py-20 bg-inverse text-white px-6">
         <div className="max-w-4xl mx-auto text-center space-y-8">
           <div className="p-8 bg-white/5 border border-white/10 rounded-2xl max-w-2xl mx-auto">
             <p className="text-white/80 text-lg leading-relaxed mb-6">
               Setiap perubahan pekerjaan dibahas, dicatat, dan disetujui tertulis sebelum dikerjakan &mdash; sehingga biaya akhir tidak pernah menjadi kejutan di akhir proyek.
             </p>
-            <div className="text-xs font-[family-name:var(--font-ibm-plex-mono)] uppercase tracking-widest text-[#E2A63C]">
+            <div className="text-xs font-[family-name:var(--font-ibm-plex-mono)] uppercase tracking-widest text-accent">
               Cara Kerja ARKAVENA
             </div>
           </div>
 
-          <h2 className="text-2xl md:text-3xl font-bold font-[family-name:var(--font-space-grotesk)] text-white">
+          <h2 className="text-2xl md:text-3xl font-bold font-display text-white">
             Siap Memulai Diskusi Proyek Anda?
           </h2>
           <p className="text-white/60 max-w-xl mx-auto text-base">
@@ -155,7 +155,7 @@ export default function FacilityServicePage() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
-            <Link href="/assessment" className="w-full sm:w-auto inline-block bg-[#E2A63C] text-[#14171B] font-bold px-8 py-4 rounded-xl hover:bg-[#c9922f] transition-all text-center">
+            <Link href="/assessment" className="w-full sm:w-auto inline-block bg-accent text-text font-bold px-8 py-4 rounded-xl hover:bg-[#c9922f] transition-all text-center">
               Diskusikan Proyek Anda
             </Link>
             <a href="https://wa.me/6285128071580" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-white/30 text-white font-medium px-8 py-4 rounded-xl hover:bg-white/10 transition-all text-center">
@@ -168,3 +168,6 @@ export default function FacilityServicePage() {
 </main>
   );
 }
+
+
+

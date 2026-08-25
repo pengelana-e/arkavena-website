@@ -3,7 +3,7 @@
 import React from 'react';
 import { Icon } from '../core/Icon';
 
-export function ProcessStep({index,icon,title,body,tone='default',style}){
+export function ProcessStep({index,icon,title,body,tone='default',style={}}){
   const inv=tone==='inverse';
   return <div style={{...style}}>
     <div style={{display:'flex',alignItems:'center',gap:'var(--space-4)',paddingBottom:'var(--space-4)',borderBottom:'1px solid '+(inv?'var(--border-inverse)':'var(--border-subtle)')}}>
@@ -14,6 +14,9 @@ export function ProcessStep({index,icon,title,body,tone='default',style}){
     <p style={{marginTop:'var(--space-3)',fontSize:'var(--text-sm)',lineHeight:'var(--leading-relaxed)',color:inv?'var(--text-on-inverse-secondary)':'var(--text-secondary)',maxWidth:'30ch'}}>{body}</p>
   </div>;
 }
+
+
+
 
 
 

@@ -2,7 +2,7 @@
 "use client";
 import React from 'react';
 
-export function RuledGrid({columns=2,minCell=280,tone='default',padding='var(--space-9)',children,style,...rest}){
+export function RuledGrid({columns=2,minCell=280,tone='default',padding='var(--space-9)',children,style={},...rest}){
   const items=React.Children.toArray(children);
   const line=tone==='inverse'?'var(--border-inverse)':'var(--border)';
   const ref=React.useRef(null);
@@ -23,6 +23,8 @@ export function RuledGrid({columns=2,minCell=280,tone='default',padding='var(--s
     })}
   </div>;
 }
+
+
 
 
 

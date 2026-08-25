@@ -21,7 +21,7 @@ export function BeforeAfter({ before, after, caption }: BeforeAfterProps) {
         ].map(({ label, image }) => (
           <div
             key={label}
-            className="overflow-hidden rounded-lg border border-border bg-white"
+            className="overflow-hidden rounded-lg border border-border bg-surface"
           >
             <div className="relative aspect-[4/3]">
               <Image
@@ -44,5 +44,6 @@ export function BeforeAfter({ before, after, caption }: BeforeAfterProps) {
     </figure>
   );
 }
+
 
 

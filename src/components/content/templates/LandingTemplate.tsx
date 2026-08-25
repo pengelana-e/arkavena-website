@@ -1,5 +1,4 @@
 import * as React from "react";
-import { Container } from "@/components/ui/container";
 import { DraftBadge } from "@/components/content/content-shell";
 import { FAQList } from "@/components/content/blocks/FAQList";
 import { LandingCTA } from "@/components/landing/LandingCTA";
@@ -7,14 +6,9 @@ import { LandingLeadForm } from "@/components/landing/LandingLeadForm";
 import { LandingViewTracker } from "@/components/landing/LandingViewTracker";
 import { routeForContent } from "@/config/collections";
 import type { LandingItem } from "@/schemas/content-types";
+import { SectionShell } from "@/components/ds/layout/SectionShell";
+import { SectionIntro } from "@/components/ds/layout/SectionIntro";
 
-/**
- * Paid landing pages are always noindex and never appear in the sitemap.
- *
- * Global site navigation is suppressed on /lp/* by src/components/site-chrome.tsx
- * (a pathname-based swap in the root layout), matching
- * `landing.showGlobalNavigation: false` without a second root layout.
- */
 export function LandingTemplate({
   item,
   children,
@@ -25,22 +19,20 @@ export function LandingTemplate({
   const pagePath = routeForContent("landing", item.slug);
 
   return (
-    <Container className="py-12 lg:py-16">
+    <main className="bg-bg">
       <LandingViewTracker campaign={item.landing.campaign} pagePath={pagePath} />
-      <article className="mx-auto w-full max-w-3xl">
+      
+      <SectionShell width="text" rhythm="standard" style={{ paddingTop: 'clamp(100px, 12vw, 120px)' }}>
         <DraftBadge item={item} />
 
-        <header className="mb-10">
-          <p className="text-xs font-bold uppercase tracking-wider text-accent">
-            {item.hero.eyebrow}
-          </p>
-          <h1 className="mt-3 font-display text-3xl font-bold tracking-tight text-text sm:text-4xl">
-            {item.hero.heading}
-          </h1>
-          <p className="mt-4 text-lg leading-relaxed text-text-secondary">
-            {item.hero.summary}
-          </p>
-          <div className="mt-6">
+        <header className="mb-12">
+          <SectionIntro
+            eyebrow={item.hero.eyebrow}
+            title={item.hero.heading}
+            lede={item.hero.summary}
+            size="h1"
+          />
+          <div className="mt-8">
             <LandingCTA
               campaign={item.landing.campaign}
               pagePath={pagePath}
@@ -50,25 +42,27 @@ export function LandingTemplate({
             />
           </div>
         </header>
+      </SectionShell>
 
+      <SectionShell width="text" rhythm="tight" seam>
         <div className="mdx-body">{children}</div>
+      </SectionShell>
 
+      <SectionShell width="text" rhythm="standard">
         <FAQList items={item.faq} />
+      </SectionShell>
 
-        <section className="my-10">
-          <h2 className="mb-4 font-display text-2xl font-bold text-text">
-            {item.conversion.primaryCta.label}
-          </h2>
-          <LandingLeadForm
-            campaign={item.landing.campaign}
-            pagePath={pagePath}
-            thankYouPath={item.landing.thankYouPath}
-            whatsappMessage={item.conversion.primaryCta.whatsappMessage}
-          />
-        </section>
-      </article>
-    </Container>
+      <SectionShell width="text" rhythm="standard" ground="alt" innerStyle={{ borderRadius: 'var(--radius-lg)' }}>
+        <h2 className="mb-6 font-display text-2xl font-bold text-text">
+          {item.conversion.primaryCta.label}
+        </h2>
+        <LandingLeadForm
+          campaign={item.landing.campaign}
+          pagePath={pagePath}
+          thankYouPath={item.landing.thankYouPath}
+          whatsappMessage={item.conversion.primaryCta.whatsappMessage}
+        />
+      </SectionShell>
+    </main>
   );
 }
-
-

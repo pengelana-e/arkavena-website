@@ -3,6 +3,8 @@ import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import { buildWhatsAppUrl } from "@/lib/contact/whatsapp";
 import type { ContentItem } from "@/schemas/content-types";
+import { Button } from "@/components/ui/button";
+import { SectionShell } from "@/components/ds/layout/SectionShell";
 
 export interface CTALink {
   label: string;
@@ -19,63 +21,53 @@ export interface CTAProps {
 
 function CTAButton({
   link,
-  className,
+  variant = "primary"
 }: {
   link: CTALink;
-  className: string;
+  variant?: "primary" | "secondary" | "inverse";
 }) {
+  const btn = (
+    <Button variant={variant} size="lg" className="w-full sm:w-auto">
+      {link.label}
+    </Button>
+  );
+
   if (link.external) {
     return (
-      <a
-        href={link.href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={className}
-      >
-        {link.label}
+      <a href={link.href} target="_blank" rel="noopener noreferrer" className="block sm:inline-block w-full sm:w-auto">
+        {btn}
       </a>
     );
   }
 
   return (
-    <Link href={link.href} className={className}>
-      {link.label}
+    <Link href={link.href} className="block sm:inline-block w-full sm:w-auto">
+      {btn}
     </Link>
   );
 }
 
 export function CTA({ heading, body, primary, secondary }: CTAProps) {
   return (
-    <section className="my-10 rounded-lg bg-inverse px-6 py-8 text-white sm:px-8">
-      {heading && (
-        <h2 className="font-display text-2xl font-bold text-white">
-          {heading}
-        </h2>
-      )}
-      {body && <p className="mt-2 max-w-2xl text-white/80">{body}</p>}
-      <div className="mt-6 flex flex-wrap gap-3">
-        <CTAButton
-          link={primary}
-          className="inline-flex items-center rounded-md bg-accent px-5 py-3 font-semibold text-white transition-colors hover:bg-[#a2793f]"
-        />
-        {secondary && (
-          <CTAButton
-            link={secondary}
-            className="inline-flex items-center rounded-md border border-white/30 px-5 py-3 font-semibold text-white transition-colors hover:bg-white/10"
-          />
+    <div className="my-12">
+      <SectionShell ground="dark" seam rhythm="standard" innerStyle={{ borderRadius: 'var(--radius-lg)' }}>
+        {heading && (
+          <h2 className="font-display text-2xl font-bold text-text-inverse mb-3">
+            {heading}
+          </h2>
         )}
-      </div>
-    </section>
+        {body && <p className="max-w-2xl text-text-inverse-secondary leading-relaxed">{body}</p>}
+        <div className="mt-8 flex flex-col sm:flex-row gap-4">
+          <CTAButton link={primary} />
+          {secondary && (
+            <CTAButton link={secondary} variant="secondary" />
+          )}
+        </div>
+      </SectionShell>
+    </div>
   );
 }
 
-/**
- * CTA driven by the page's own conversion frontmatter. When a WhatsApp
- * number is configured, the primary button opens WhatsApp with the page's
- * prefilled message; the frontmatter href is only ever used as the fallback
- * when no number is configured (ARCHITECTURE.md Batch 01 §11: the number
- * always comes from business config, never from frontmatter).
- */
 export function ContentCTA({ item }: { item: ContentItem }) {
   const whatsAppUrl = buildWhatsAppUrl({
     number: siteConfig.whatsApp,
@@ -95,5 +87,4 @@ export function ContentCTA({ item }: { item: ContentItem }) {
     />
   );
 }
-
 

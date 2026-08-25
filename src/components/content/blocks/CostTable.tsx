@@ -20,10 +20,10 @@ export function CostTable({ caption, dataAsOf, rows }: CostTableProps) {
 
   return (
     <figure className="my-8">
-      <div className="overflow-x-auto rounded-lg border border-border bg-white">
+      <div className="overflow-x-auto rounded-lg border border-border bg-surface">
         <table className="w-full min-w-[560px] border-collapse text-left text-sm">
           <caption className="sr-only">{caption}</caption>
-          <thead className="bg-inverse text-white">
+          <thead className="bg-inverse text-text-inverse">
             <tr>
               <th scope="col" className="px-4 py-3 font-semibold">Item</th>
               <th scope="col" className="px-4 py-3 font-semibold">Satuan</th>
@@ -58,5 +58,6 @@ export function CostTable({ caption, dataAsOf, rows }: CostTableProps) {
     </figure>
   );
 }
+
 
 

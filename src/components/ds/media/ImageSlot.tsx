@@ -8,7 +8,7 @@ import React from 'react';
    composition can be judged — and later filled — without redesigning it. */
 const RATIOS={'21:9':'21 / 9','16:9':'16 / 9','3:2':'3 / 2','4:3':'4 / 3','1:1':'1 / 1','4:5':'4 / 5','3:4':'3 / 4','2:3':'2 / 3'};
 
-export function ImageSlot({name,src,alt='',ratio='3:2',ratioMobile,focal='50% 50%',overlay='none',tone='dark',intent,chrome='full',children,style,...rest}){
+export function ImageSlot({name,src,alt='',ratio='3:2',ratioMobile,focal='50% 50%',overlay='none',tone='dark',intent,chrome='full',children,style={},...rest}){
   const [mobile,setMobile]=React.useState(false);
   React.useEffect(()=>{
     const mq=window.matchMedia('(max-width:600px)');
@@ -34,6 +34,9 @@ export function ImageSlot({name,src,alt='',ratio='3:2',ratioMobile,focal='50% 50
     {children&&<div style={{position:'relative',height:'100%'}}>{children}</div>}
   </div>;
 }
+
+
+
 
 
 

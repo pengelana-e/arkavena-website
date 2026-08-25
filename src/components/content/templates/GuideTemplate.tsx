@@ -2,24 +2,14 @@ import * as React from "react";
 import {
   ContentBreadcrumbs,
   ContentHero,
-  ContentLayout,
   DraftBadge,
 } from "@/components/content/content-shell";
 import { FAQList } from "@/components/content/blocks/FAQList";
 import { SourceNote } from "@/components/content/blocks/SourceNote";
 import { RelatedContent } from "@/components/content/blocks/RelatedContent";
 import { ContentCTA } from "@/components/content/blocks/CTA";
-import { Callout } from "@/components/content/blocks/Callout";
 import type { ContentItem, GuideItem } from "@/schemas/content-types";
-
-const ARTICLE_TYPE_LABELS: Record<string, string> = {
-  explainer: "Penjelasan",
-  cost: "Panduan biaya",
-  comparison: "Perbandingan",
-  checklist: "Checklist",
-  process: "Proses",
-  pillar: "Panduan utama",
-};
+import { SectionShell } from "@/components/ds/layout/SectionShell";
 
 export function GuideTemplate({
   item,
@@ -31,43 +21,31 @@ export function GuideTemplate({
   children: React.ReactNode;
 }) {
   return (
-    <ContentLayout>
-      <DraftBadge item={item} />
-      <ContentBreadcrumbs trail={item.breadcrumb} />
-      <ContentHero item={item} />
+    <main className="bg-bg">
+      <SectionShell width="text" rhythm="standard" style={{ paddingTop: 'clamp(100px, 12vw, 120px)' }}>
+        <DraftBadge item={item} />
+        <ContentBreadcrumbs trail={item.breadcrumb} />
+        <ContentHero item={item} />
+      </SectionShell>
 
-      <p className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-text-secondary">
-        <span>{ARTICLE_TYPE_LABELS[item.article.articleType]}</span>
-        <span aria-hidden="true">·</span>
-        <span>{item.readingMinutes} menit baca</span>
-        {item.updatedAt && (
-          <>
-            <span aria-hidden="true">·</span>
-            <span>Diperbarui {item.updatedAt}</span>
-          </>
-        )}
-        {item.article.dataAsOf && (
-          <>
-            <span aria-hidden="true">·</span>
-            <span>Data per {item.article.dataAsOf}</span>
-          </>
-        )}
-      </p>
+      <SectionShell width="text" rhythm="tight" seam>
+        <div className="mdx-body">{children}</div>
+      </SectionShell>
 
-      {item.article.answerFirst && (
-        <Callout tone="info" title="Ringkasan jawaban">
-          <p>{item.excerpt}</p>
-        </Callout>
-      )}
+      <SectionShell width="text" rhythm="standard">
+        <FAQList items={item.faq} />
+        <SourceNote sources={item.sources} />
+      </SectionShell>
 
-      <div className="mdx-body">{children}</div>
+      <SectionShell width="full" ground="alt">
+        <div className="max-w-[var(--container-text)] mx-auto">
+          <ContentCTA item={item} />
+        </div>
+      </SectionShell>
 
-      <FAQList items={item.faq} />
-      <SourceNote sources={item.sources} />
-      <ContentCTA item={item} />
-      <RelatedContent items={related} title="Baca juga" />
-    </ContentLayout>
+      <SectionShell width="text" rhythm="standard" seam>
+        <RelatedContent items={related} title="Panduan dan layanan terkait" />
+      </SectionShell>
+    </main>
   );
 }
-
-

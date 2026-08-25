@@ -1,6 +1,7 @@
 import * as React from "react";
+import { ProcessStep as DSProcessStep } from "@/components/ds/surfaces/ProcessStep";
 
-export interface ProcessStep {
+export interface ProcessStepData {
   title: string;
   description: string;
   output?: string;
@@ -8,40 +9,39 @@ export interface ProcessStep {
 
 export interface ProcessStepsProps {
   title?: string;
-  steps: ProcessStep[];
+  steps: ProcessStepData[];
 }
 
 export function ProcessSteps({ title, steps }: ProcessStepsProps) {
   if (steps.length === 0) return null;
 
   return (
-    <section className="my-8">
+    <section className="my-10">
       {title && (
-        <h3 className="mb-5 font-display text-xl font-bold text-text">
+        <h3 className="mb-6 font-display text-2xl font-bold text-text">
           {title}
         </h3>
       )}
-      <ol className="space-y-5 border-l border-border pl-6">
+      <div className="grid gap-8 sm:grid-cols-2">
         {steps.map((step, index) => (
-          <li key={step.title} className="relative">
-            <span
-              aria-hidden="true"
-              className="absolute -left-[33px] flex h-6 w-6 items-center justify-center rounded-full bg-accent text-xs font-bold text-white"
-            >
-              {index + 1}
-            </span>
-            <h4 className="font-semibold text-text">{step.title}</h4>
-            <p className="mt-1 leading-relaxed text-text-secondary">{step.description}</p>
-            {step.output && (
-              <p className="mt-1 text-sm text-text-secondary">
-                <span className="font-semibold">Keluaran:</span> {step.output}
-              </p>
-            )}
-          </li>
+          <DSProcessStep 
+            key={step.title}
+            index={index + 1}
+            icon="arrow-right"
+            title={step.title}
+            body={
+              <>
+                {step.description}
+                {step.output && (
+                  <span className="block mt-2 text-xs font-medium text-text-muted">
+                    Keluaran: {step.output}
+                  </span>
+                )}
+              </>
+            }
+          />
         ))}
-      </ol>
+      </div>
     </section>
   );
 }
-
-

@@ -2,7 +2,7 @@
 "use client";
 import React from 'react';
 
-export function SectionIntro({eyebrow,title,lede,meta,align='left',rule=false,level=2,size='h2',style}){
+export function SectionIntro({eyebrow,title,lede,meta=null,align='left',rule=false,level=2,size='h2',style={}}){
   const H='h'+level;
   const step=size==='h1'?'var(--step-h1)':size==='h3'?'var(--step-h3)':'var(--step-h2)';
   return <div style={{textAlign:align,maxWidth:align==='center'?'var(--container-text)':undefined,marginInline:align==='center'?'auto':undefined,...style}}>
@@ -13,6 +13,10 @@ export function SectionIntro({eyebrow,title,lede,meta,align='left',rule=false,le
     {meta&&<div style={{marginTop:'var(--rhythm-stack)',display:'flex',flexDirection:'column',gap:'var(--space-5)',fontSize:'var(--text-base)',lineHeight:'var(--leading-relaxed)',color:'var(--text-secondary)',maxWidth:'var(--measure-body)',marginInline:align==='center'?'auto':undefined}}>{meta}</div>}
   </div>;
 }
+
+
+
+
 
 
 

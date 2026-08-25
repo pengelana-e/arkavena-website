@@ -5,7 +5,7 @@ import { Icon } from '../core/Icon';
 
 const map={ok:['--signal-ok','--signal-ok-soft','check'],hold:['--signal-hold','--signal-hold-soft','clock'],risk:['--signal-risk','--signal-risk-soft','alert-triangle'],info:['--signal-info','--signal-info-soft','info']};
 
-export function Callout({status='info',title,children,style,...rest}){
+export function Callout({status='info',title,children,style={},...rest}){
   const [edge,soft,icon]=map[status];
   return <div style={{display:'flex',gap:'var(--space-4)',padding:'var(--space-6)',background:`var(${soft})`,borderLeft:`2px solid var(${edge})`,...style}} {...rest}>
     <span style={{color:`var(${edge})`,flex:'none',marginTop:2}}><Icon name={icon} size={18}/></span>
@@ -15,6 +15,9 @@ export function Callout({status='info',title,children,style,...rest}){
     </div>
   </div>;
 }
+
+
+
 
 
 

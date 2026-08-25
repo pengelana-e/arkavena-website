@@ -14,7 +14,7 @@ function ensureLucide(){
   return loading;
 }
 
-export function Icon({name,size=20,strokeWidth=1.5,style,...rest}){
+export function Icon({name,size=20,strokeWidth=1.5,style={},...rest}){
   const ref=React.useRef(null);
   React.useEffect(()=>{
     let dead=false;
@@ -33,6 +33,8 @@ export function Icon({name,size=20,strokeWidth=1.5,style,...rest}){
   return <span ref={ref} aria-hidden="true" style={{display:'inline-flex',width:size,height:size,flex:'none',...style}} {...rest}/>;
 }
 function toPascal(n){return String(n).split('-').map(p=>p[0].toUpperCase()+p.slice(1)).join('')}
+
+
 
 
 

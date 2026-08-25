@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import { Container } from '@/components/ui/container';
+import { SectionShell } from '@/components/ds/layout/SectionShell';
 import { FadeIn } from '@/components/shared/fade-in';
 
 export const metadata: Metadata = {
@@ -10,24 +10,21 @@ export const metadata: Metadata = {
 export default function KebijakanPrivasiPage() {
   return (
     <>
-      <section className="bg-white pt-40 pb-20 border-b border-[#C9C3B8]">
-        <Container>
+      <SectionShell ground="light" rhythm="open">
           <FadeIn>
             <div className="max-w-3xl mx-auto text-center">
-              <span className="inline-block text-[11px] font-bold tracking-widest uppercase text-[#3F4954] mb-8">
+              <span className="inline-block text-2xs font-bold tracking-widest uppercase text-text-secondary mb-8">
                 Legal
               </span>
-              <h1 className="text-xl md:text-2xl lg:text-4xl font-[family-name:var(--font-space-grotesk)] font-bold text-[#14171B] leading-[1.1] tracking-tight mb-8">
+              <h1 className="text-xl md:text-2xl lg:text-4xl font-display font-bold text-text leading-[1.1] tracking-tight mb-8">
                 Kebijakan Privasi
               </h1>
-              <p className="text-lg text-[#3F4954]">Terakhir diperbarui: 23 Juli 2026</p>
+              <p className="text-lg text-text-secondary">Terakhir diperbarui: 23 Juli 2026</p>
             </div>
           </FadeIn>
-        </Container>
-      </section>
+        </SectionShell>
 
-      <section className="py-20 bg-white">
-        <Container>
+      <SectionShell ground="light" rhythm="open">
           <FadeIn delay={100}>
             <div className="max-w-3xl mx-auto prose prose-zinc prose-lg">
               <p>Di ARKAVENA, kami menghargai privasi Anda dan berkomitmen untuk melindungi informasi pribadi yang Anda bagikan kepada kami. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan menjaga data Anda saat mengunjungi situs web kami atau menggunakan layanan kami.</p>
@@ -56,8 +53,8 @@ export default function KebijakanPrivasiPage() {
               <p>Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini, silakan hubungi kami melalui email di <strong>hello@arkavena.com</strong>.</p>
             </div>
           </FadeIn>
-        </Container>
-      </section>
+        </SectionShell>
     </>
   );
 }
+
