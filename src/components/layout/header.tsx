@@ -8,6 +8,7 @@ import { Menu } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Container } from '@/components/ui/container';
 import { MobileNav } from '@/components/layout/mobile-nav';
+import { conversionSystem } from '@/config/conversion';
 
 export const navItems = [
   { label: 'Layanan', href: '/layanan' },
@@ -79,7 +80,7 @@ export function Header() {
             href="/konsultasi-proyek"
             className="hidden min-h-[38px] items-center justify-center rounded-sm border border-transparent bg-[var(--btn-primary-bg)] px-[15px] py-[9px] font-display text-sm font-medium leading-tight text-[var(--btn-primary-fg)] no-underline transition-colors hover:bg-[var(--btn-primary-bg-hover)] lg:inline-flex"
           >
-            Konsultasikan proyek
+            {conversionSystem.consultation.label}
           </Link>
 
           <button

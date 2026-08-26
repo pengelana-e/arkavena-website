@@ -1,5 +1,5 @@
 import * as React from "react";
-import Image from "next/image";
+import { ImageSlot } from "@/components/ds/media/ImageSlot";
 
 export interface GalleryImage {
   src: string;
@@ -25,15 +25,19 @@ export function ProjectGallery({ title, images }: ProjectGalleryProps) {
       <div className="grid border border-border sm:grid-cols-2 sm:divide-x sm:divide-border">
         {images.map((image) => (
           <figure key={image.src} className="overflow-hidden border-b border-border bg-surface last:border-b-0 sm:border-b-0">
-            <div className="relative aspect-[4/3]">
-              <Image
-                src={image.src}
-                alt={image.alt}
-                fill
-                sizes="(min-width: 640px) 50vw, 100vw"
-                className="object-cover"
-              />
-            </div>
+            <ImageSlot
+              name="PROJECT_GALLERY_IMAGE"
+              src={image.src}
+              alt={image.alt}
+              ratio="4:3"
+              ratioMobile="4:3"
+              chrome="none"
+              overlay="none"
+              tone="light"
+              intent={undefined}
+            >
+              {null}
+            </ImageSlot>
             {image.caption && (
               <figcaption className="border-t border-border px-5 py-3 font-mono text-2xs leading-relaxed tracking-meta text-text-muted">
                 {image.caption}

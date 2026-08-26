@@ -4,7 +4,7 @@ import { contentModules } from "@/generated/content-modules.generated";
 import { mdxComponents } from "@/components/content/mdx-components";
 import { GuideTemplate } from "@/components/content/templates/GuideTemplate";
 import { JsonLd } from "@/components/seo/json-ld";
-import { bySlug, relatedFor, routableSlugs } from "@/lib/content/queries";
+import { relatedFor, routableBySlug, routableSlugs } from "@/lib/content/queries";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { buildJsonLdGraph } from "@/lib/seo/schema-builders";
 
@@ -20,7 +20,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const item = bySlug("guides", "guide", slug);
+  const item = routableBySlug("guides", "guide", slug);
   return item ? buildMetadata(item) : {};
 }
 
@@ -30,7 +30,7 @@ export default async function GuidePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const item = bySlug("guides", "guide", slug);
+  const item = routableBySlug("guides", "guide", slug);
   const loadModule = contentModules[`guides/${slug}`];
 
   if (!item || !loadModule) notFound();

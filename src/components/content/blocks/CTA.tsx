@@ -2,6 +2,7 @@ import * as React from "react";
 import Link from "next/link";
 import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { conversionSystem } from "@/config/conversion";
 import { buildWhatsAppUrl } from "@/lib/contact/whatsapp";
 import type { ContentItem } from "@/schemas/content-types";
 
@@ -21,7 +22,7 @@ export interface CTAProps {
 const ACTION_BASE =
   "inline-flex min-h-[54px] w-full items-center justify-center gap-3 rounded-sm border px-[30px] py-4 font-display text-lg font-medium leading-tight no-underline transition-colors sm:w-auto";
 
-function ActionLink({ link, inverse = false }: { link: CTALink; inverse?: boolean }) {
+export function ActionLink({ link, inverse = false }: { link: CTALink; inverse?: boolean }) {
   const className = `${ACTION_BASE} ${
     inverse
       ? "border-[var(--btn-inverse-border)] bg-transparent text-[var(--btn-inverse-fg)] hover:border-[var(--btn-inverse-border-hover)] hover:bg-[var(--btn-inverse-bg-hover)]"
@@ -48,7 +49,7 @@ export function CTA({ heading, body, primary, secondary }: CTAProps) {
   return (
     <section
       data-theme="inverse"
-      className="my-10 border-y border-border-inverse bg-inverse px-6 py-10 text-center sm:px-10 sm:py-14"
+      className="my-10 border-y border-border-inverse bg-[var(--bg-inverse)] px-6 py-10 text-center sm:px-10 sm:py-14"
     >
       <div className="mx-auto max-w-[var(--container-text)]">
         <span className="arka-label text-[var(--gold-400)]">LANGKAH BERIKUTNYA</span>
@@ -77,16 +78,20 @@ export function ContentCTA({ item }: { item: ContentItem }) {
     message: item.conversion.primaryCta.whatsappMessage,
   });
 
-  const primary: CTALink = whatsAppUrl
-    ? { label: item.conversion.primaryCta.label, href: whatsAppUrl, external: true }
-    : item.conversion.primaryCta;
+  const primary: CTALink = {
+    ...conversionSystem.consultation,
+  };
+
+  const secondary: CTALink | null = whatsAppUrl
+    ? { label: conversionSystem.whatsapp.label, href: whatsAppUrl, external: true }
+    : item.conversion.secondaryCta;
 
   return (
     <CTA
-      heading="Bahas kebutuhan proyek Anda"
-      body="Diskusikan ruang lingkup, target biaya, dan jadwal sebelum pekerjaan dimulai."
+      heading="Mulai dari kondisi proyek Anda sekarang"
+      body="Ceritakan tujuan, lokasi, dan kondisi awal proyek. Kami akan membantu menentukan percakapan dan langkah berikutnya yang relevan."
       primary={primary}
-      secondary={item.conversion.secondaryCta}
+      secondary={secondary}
     />
   );
 }

@@ -258,7 +258,7 @@ export const contentManifest: ContentItem[] = [
     "hero": {
       "eyebrow": "Construction • Renovation • Facility Care",
       "heading": "Bangunan Bukan Investasi Terbesar Anda. Yang Lebih Berharga Adalah Kendali Atas Proses Membangunnya.",
-      "summary": "Di ARKAVENA, kami membantu pemilik properti menjaga seluruh proses tetap transparan, terdokumentasi, dan berada dalam kendali hingga proyek selesai.",
+      "summary": "ARKAVENA adalah Project Control Partner untuk pembangunan, renovasi, dan perawatan properti di Jawa Timur. Kami membantu pemilik melihat progres, keputusan, perubahan, dan kondisi pekerjaan hingga proyek selesai.",
       "image": "/images/hero_home_v15.jpg",
       "imageAlt": "ARKAVENA Proyek Pembangunan Rumah Tinggal LT 2 Surabaya"
     },
@@ -274,8 +274,8 @@ export const contentManifest: ContentItem[] = [
     "conversion": {
       "goal": "consultation",
       "primaryCta": {
-        "label": "Diskusikan Proyek Anda",
-        "href": "/assessment",
+        "label": "Ceritakan proyek Anda",
+        "href": "/konsultasi-proyek",
         "whatsappMessage": null
       },
       "secondaryCta": {
@@ -1369,8 +1369,8 @@ export const contentManifest: ContentItem[] = [
     "status": "published",
     "title": "Jasa Bangun Rumah dengan Pengendalian Proyek yang Terukur",
     "slug": "bangun-rumah",
-    "description": "Jasa bangun rumah Arkavena dengan pengendalian ruang lingkup, biaya, cashflow, mutu, jadwal, dan risiko sesuai kebutuhan dan kontrak proyek.",
-    "excerpt": "Pendampingan pembangunan rumah dari penetapan ruang lingkup hingga serah terima dengan proses yang terukur dan terdokumentasi.",
+    "description": "Jasa bangun rumah Arkavena untuk pemilik yang ingin mengetahui apa yang dikerjakan, apa yang berubah, dan bagaimana proyek berkembang sampai serah terima.",
+    "excerpt": "Pembangunan rumah dengan keputusan, perubahan, progres, dan pemeriksaan pekerjaan yang tercatat sejak awal.",
     "seoTitle": "Jasa Bangun Rumah | Arkavena",
     "primaryKeyword": "jasa bangun rumah",
     "secondaryKeywords": [
@@ -1390,8 +1390,8 @@ export const contentManifest: ContentItem[] = [
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Bangun Rumah",
-      "heading": "Bangun Rumah dengan Ruang Lingkup dan Pengendalian yang Jelas",
-      "summary": "Arkavena membantu mengelola proses pembangunan rumah melalui perencanaan, pelaksanaan, pemantauan, dan pelaporan sesuai ruang lingkup proyek.",
+      "heading": "Bangun rumah tanpa kehilangan kendali.",
+      "summary": "Sebelum pekerjaan dimulai, kami membantu menetapkan apa yang dikerjakan, bagaimana progres diperiksa, dan bagaimana setiap perubahan diputuskan.",
       "image": "/images/services/bangun-rumah/hero.webp",
       "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
     },
@@ -1412,7 +1412,7 @@ export const contentManifest: ContentItem[] = [
     "conversion": {
       "goal": "consultation",
       "primaryCta": {
-        "label": "Konsultasikan Proyek",
+        "label": "Ceritakan proyek Anda",
         "href": "/konsultasi-proyek",
         "whatsappMessage": "Halo Arkavena, saya ingin berkonsultasi mengenai rencana pembangunan rumah."
       },
@@ -1490,7 +1490,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/layanan/bangun-rumah"
       }
     ],
-    "wordCount": 678,
+    "wordCount": 664,
     "readingMinutes": 3,
     "internalLinks": [
       "/panduan"
@@ -7245,10 +7245,10 @@ export const contentManifest: ContentItem[] = [
     "reviewedBy": null,
     "hero": {
       "eyebrow": "Panduan Building Maintenance",
-      "heading": "Apa Itu Building Maintenance? Menjaga Kondisi Aset, Bukan Facility Management Penuh",
-      "summary": "Building maintenance mencakup preventive, corrective, inspeksi, dan pelaporan untuk menjaga kondisi aset bangunan — pahami cakupan dan batasannya.",
-      "image": "/images/guides/apa-itu-building-maintenance/hero.webp",
-      "imageAlt": "Rumah tinggal dua lantai bergaya klasik modern, tampak depan siang hari"
+      "heading": "Building maintenance menjaga aset tetap bekerja.",
+      "summary": "Pahami pekerjaan yang termasuk, keputusan yang tetap berada pada pemilik aset, dan perbedaannya dari renovasi atau facility management penuh.",
+      "image": "/images/hero_facility_gedung_v5.jpg",
+      "imageAlt": "Bangunan komersial bertingkat yang memerlukan pengelolaan kondisi aset secara berkala"
     },
     "relationships": {
       "services": [
@@ -7272,7 +7272,7 @@ export const contentManifest: ContentItem[] = [
     "conversion": {
       "goal": "consultation",
       "primaryCta": {
-        "label": "Diskusikan Kebutuhan Perawatan Bangunan Anda",
+        "label": "Ceritakan kondisi bangunan Anda",
         "href": "/konsultasi-proyek",
         "whatsappMessage": "Halo Arkavena, saya ingin berdiskusi mengenai kebutuhan building maintenance untuk aset saya."
       },
@@ -7337,7 +7337,7 @@ export const contentManifest: ContentItem[] = [
         "path": "/panduan/apa-itu-building-maintenance"
       }
     ],
-    "wordCount": 491,
+    "wordCount": 485,
     "readingMinutes": 2,
     "internalLinks": [
       "/layanan/building-maintenance",

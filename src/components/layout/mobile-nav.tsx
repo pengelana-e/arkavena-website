@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowRight, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { conversionSystem } from '@/config/conversion';
 
 interface MobileNavProps {
   isOpen: boolean;
@@ -90,7 +91,7 @@ export function MobileNav({ isOpen, onClose, items }: MobileNavProps) {
           onClick={onClose}
           className="flex min-h-[54px] w-full items-center justify-center rounded-sm border border-transparent bg-[var(--btn-primary-bg)] px-[30px] py-4 font-display text-lg font-medium leading-tight text-[var(--btn-primary-fg)] no-underline"
         >
-          Konsultasikan proyek
+          {conversionSystem.consultation.label}
         </Link>
       </div>
     </div>

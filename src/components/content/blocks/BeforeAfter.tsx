@@ -1,5 +1,5 @@
 import * as React from "react";
-import Image from "next/image";
+import { ImageSlot } from "@/components/ds/media/ImageSlot";
 
 export interface BeforeAfterProps {
   before: { src: string; alt: string };
@@ -23,15 +23,19 @@ export function BeforeAfter({ before, after, caption }: BeforeAfterProps) {
             key={label}
             className="overflow-hidden border-b border-border bg-surface last:border-b-0 sm:border-b-0"
           >
-            <div className="relative aspect-[4/3]">
-              <Image
-                src={image.src}
-                alt={image.alt}
-                fill
-                sizes="(min-width: 640px) 50vw, 100vw"
-                className="object-cover"
-              />
-            </div>
+            <ImageSlot
+              name={`${label.toUpperCase()}_CONDITION`}
+              src={image.src}
+              alt={image.alt}
+              ratio="4:3"
+              ratioMobile="4:3"
+              chrome="none"
+              overlay="none"
+              tone="light"
+              intent={undefined}
+            >
+              {null}
+            </ImageSlot>
             <p className="px-5 py-3 font-mono text-3xs font-medium uppercase tracking-label text-text-muted">
               {label}
             </p>

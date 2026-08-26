@@ -4,7 +4,7 @@ import { contentModules } from "@/generated/content-modules.generated";
 import { mdxComponents } from "@/components/content/mdx-components";
 import { SectorTemplate } from "@/components/content/templates/SectorTemplate";
 import { JsonLd } from "@/components/seo/json-ld";
-import { bySlug, relatedFor, routableSlugs } from "@/lib/content/queries";
+import { relatedFor, routableBySlug, routableSlugs } from "@/lib/content/queries";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { buildJsonLdGraph } from "@/lib/seo/schema-builders";
 
@@ -20,7 +20,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const item = bySlug("sectors", "sector", slug);
+  const item = routableBySlug("sectors", "sector", slug);
   return item ? buildMetadata(item) : {};
 }
 
@@ -30,7 +30,7 @@ export default async function SectorPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const item = bySlug("sectors", "sector", slug);
+  const item = routableBySlug("sectors", "sector", slug);
   const loadModule = contentModules[`sectors/${slug}`];
 
   if (!item || !loadModule) notFound();

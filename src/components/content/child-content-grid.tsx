@@ -2,6 +2,7 @@ import * as React from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { collectionForType } from "@/config/collections";
+import { compactContentRecord } from "@/lib/content/presentation";
 import type { ContentItem } from "@/schemas/content-types";
 
 export interface ChildContentGridProps {
@@ -26,7 +27,7 @@ export function ChildContentGrid({ title, items }: ChildContentGridProps) {
         </p>
       </div>
       <ul className="content-index-grid list-none p-0">
-        {items.map((item, index) => (
+        {items.map((item) => (
           <li key={item.id}>
             <Link
               href={item.route}
@@ -34,7 +35,7 @@ export function ChildContentGrid({ title, items }: ChildContentGridProps) {
             >
               <span className="flex items-center justify-between gap-5 font-mono text-3xs uppercase tracking-label text-text-accent">
                 <span>{collectionForType(item.type).label}</span>
-                <span>{String(index + 1).padStart(2, "0")}</span>
+                <span className="text-text-muted">{compactContentRecord(item)}</span>
               </span>
               <span className="mt-7 block max-w-[var(--measure-card)] font-display text-[length:var(--step-h4)] font-semibold leading-snug tracking-snug text-text">
                 {item.title}

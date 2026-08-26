@@ -8,6 +8,7 @@ import { routeForContent } from "@/config/collections";
 import { SectionShell } from "@/components/ds/layout/SectionShell";
 import { SectionIntro } from "@/components/ds/layout/SectionIntro";
 import { ImageSlot } from "@/components/ds/media/ImageSlot";
+import { conversionSystem } from "@/config/conversion";
 import type { LandingItem } from "@/schemas/content-types";
 
 export function LandingTemplate({
@@ -38,8 +39,8 @@ export function LandingTemplate({
               <LandingCTA
                 campaign={item.landing.campaign}
                 pagePath={pagePath}
-                label={item.conversion.primaryCta.label}
-                href={item.conversion.primaryCta.href}
+                label={conversionSystem.consultation.label}
+                href={conversionSystem.consultation.href}
                 whatsappMessage={item.conversion.primaryCta.whatsappMessage}
               />
             </div>
@@ -54,8 +55,9 @@ export function LandingTemplate({
               overlay="soft"
               chrome="none"
               intent={undefined}
-              children={null}
-            />
+            >
+              {null}
+            </ImageSlot>
           </div>
         </div>
       </SectionShell>
@@ -72,6 +74,7 @@ export function LandingTemplate({
               ]}
             />
           }
+          variant="commercial"
         >
           {children}
         </ContentLayout>
@@ -81,7 +84,7 @@ export function LandingTemplate({
         <div className="content-editorial-grid">
           <SectionIntro
             eyebrow="KONSULTASI PROYEK"
-            title={item.conversion.primaryCta.label}
+            title={conversionSystem.consultation.label}
             lede="Sampaikan kondisi proyek Anda. Informasi ini membantu kami menyiapkan percakapan yang lebih terarah."
           />
           <LandingLeadForm

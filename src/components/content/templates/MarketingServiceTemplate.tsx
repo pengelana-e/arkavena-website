@@ -1,11 +1,13 @@
 import Link from "next/link";
-import { ArrowRight, Check, MessageCircle } from "lucide-react";
+import { Check } from "lucide-react";
 import { SectionShell } from "@/components/ds/layout/SectionShell";
 import { SectionIntro } from "@/components/ds/layout/SectionIntro";
 import { ImageSlot } from "@/components/ds/media/ImageSlot";
 import { FeatureItem } from "@/components/ds/surfaces/FeatureItem";
 import { RuledGrid } from "@/components/ds/surfaces/RuledGrid";
 import { StatBlock } from "@/components/ds/surfaces/StatBlock";
+import { ActionLink } from "@/components/content/blocks/CTA";
+import { conversionSystem } from "@/config/conversion";
 import { siteConfig } from "@/config/site";
 import { buildWhatsAppUrl, GENERIC_WHATSAPP_PREFILL } from "@/lib/contact/whatsapp";
 
@@ -44,7 +46,6 @@ export function MarketingServiceTemplate({
   differences,
   ctaTitle,
   ctaBody,
-  ctaLabel,
 }: MarketingServiceTemplateProps) {
   const whatsAppUrl = buildWhatsAppUrl({
     number: siteConfig.whatsApp,
@@ -74,13 +75,9 @@ export function MarketingServiceTemplate({
             <p className="mt-7 max-w-[var(--measure-lede)] text-[length:var(--step-lede)] leading-normal text-text-inverse-secondary">
               {summary}
             </p>
-            <Link
-              href="/assessment"
-              className="mt-9 inline-flex min-h-[54px] w-full items-center justify-center gap-3 rounded-sm border border-transparent bg-[var(--btn-primary-bg)] px-[30px] py-4 font-display text-lg font-medium text-[var(--btn-primary-fg)] no-underline transition-colors hover:bg-[var(--btn-primary-bg-hover)] sm:w-auto"
-            >
-              Diskusikan proyek Anda
-              <ArrowRight className="h-[18px] w-[18px]" strokeWidth={1.5} />
-            </Link>
+            <div className="mt-9">
+              <ActionLink link={conversionSystem.consultation} />
+            </div>
           </div>
           <div className="content-hero-media">
             <ImageSlot
@@ -92,8 +89,9 @@ export function MarketingServiceTemplate({
               overlay="soft"
               chrome="none"
               intent={undefined}
-              children={null}
-            />
+            >
+              {null}
+            </ImageSlot>
           </div>
         </div>
       </SectionShell>
@@ -166,20 +164,13 @@ export function MarketingServiceTemplate({
           Setiap perubahan pekerjaan dibahas, dicatat, dan disetujui tertulis sebelum dikerjakan — sehingga biaya akhir tidak menjadi kejutan di akhir proyek.
         </p>
         <div className="arka-cta-row mt-9 flex flex-wrap justify-center gap-4">
-          <Link
-            href="/assessment"
-            className="inline-flex min-h-[54px] w-full items-center justify-center rounded-sm border border-transparent bg-[var(--btn-primary-bg)] px-[30px] py-4 font-display text-lg font-medium text-[var(--btn-primary-fg)] no-underline sm:w-auto"
-          >
-            {ctaLabel}
-          </Link>
-          <Link
-            href={whatsAppUrl ?? "/konsultasi-proyek"}
-            target={whatsAppUrl ? "_blank" : undefined}
-            className="inline-flex min-h-[54px] w-full items-center justify-center gap-3 rounded-sm border border-[var(--btn-inverse-border)] px-[30px] py-4 font-display text-lg font-medium text-[var(--btn-inverse-fg)] no-underline hover:border-[var(--btn-inverse-border-hover)] hover:bg-[var(--btn-inverse-bg-hover)] sm:w-auto"
-          >
-            <MessageCircle className="h-[18px] w-[18px]" strokeWidth={1.5} />
-            Chat via WhatsApp
-          </Link>
+          <ActionLink link={conversionSystem.consultation} />
+          {whatsAppUrl && (
+            <ActionLink
+              inverse
+              link={{ label: conversionSystem.whatsapp.label, href: whatsAppUrl, external: true }}
+            />
+          )}
         </div>
       </SectionShell>
     </div>

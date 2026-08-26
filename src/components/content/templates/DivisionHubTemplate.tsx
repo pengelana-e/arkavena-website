@@ -1,8 +1,10 @@
 import Link from "next/link";
-import { ArrowRight, Check, MessageCircle } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { SectionShell } from "@/components/ds/layout/SectionShell";
 import { ImageSlot } from "@/components/ds/media/ImageSlot";
 import { FaqAccordion } from "@/components/home/faq-accordion";
+import { ActionLink } from "@/components/content/blocks/CTA";
+import { conversionSystem } from "@/config/conversion";
 import { siteConfig } from "@/config/site";
 import { buildWhatsAppUrl, GENERIC_WHATSAPP_PREFILL } from "@/lib/contact/whatsapp";
 
@@ -30,19 +32,23 @@ export function DivisionHubTemplate(props: DivisionHubTemplateProps) {
             <span className="font-mono text-2xs font-medium tracking-meta text-text-accent">{props.eyebrow}</span>
             <h1 className="mt-7 max-w-[var(--measure-title)] font-display text-[length:var(--step-h1)] font-semibold leading-tight tracking-tight text-text-inverse">{props.heading}</h1>
             <p className="mt-7 max-w-[var(--measure-lede)] text-[length:var(--step-lede)] leading-normal text-text-inverse-secondary">{props.summary}</p>
-            <div className="mt-9 flex flex-col gap-4 sm:flex-row">
-              <Link href="/assessment" className="inline-flex min-h-[54px] items-center justify-center gap-3 rounded-sm bg-[var(--btn-primary-bg)] px-[30px] py-4 font-display text-lg font-medium text-[var(--btn-primary-fg)] no-underline">Diskusikan proyek Anda <ArrowRight className="h-[18px] w-[18px]" strokeWidth={1.5}/></Link>
-              <Link href="#cara-kerja" className="inline-flex min-h-[54px] items-center justify-center rounded-sm border border-[var(--btn-inverse-border)] px-[30px] py-4 font-display text-lg font-medium text-[var(--btn-inverse-fg)] no-underline">Lihat cara kerja</Link>
+            <div className="arka-cta-row mt-9 flex flex-col gap-4 sm:flex-row">
+              <ActionLink link={conversionSystem.consultation} />
+              <ActionLink inverse link={{ ...conversionSystem.process, href: "#cara-kerja" }} />
             </div>
           </div>
-          <div className="content-hero-media"><ImageSlot name="DIVISION_HERO" src={props.image} alt={props.imageAlt} ratio="4:3" ratioMobile="4:3" overlay="soft" chrome="none" intent={undefined} children={null}/></div>
+          <div className="content-hero-media">
+            <ImageSlot name="DIVISION_HERO" src={props.image} alt={props.imageAlt} ratio="4:3" ratioMobile="4:3" overlay="soft" chrome="none" intent={undefined}>
+              {null}
+            </ImageSlot>
+          </div>
         </div>
       </SectionShell>
 
       <SectionShell ground="deep" rhythm="standard" seam>
         <div className="content-editorial-grid">
           <div><span className="font-mono text-2xs tracking-meta text-text-accent">RISIKO PROYEK</span><h2 className="mt-6 font-display text-[length:var(--step-h2)] font-semibold leading-tight tracking-tight text-text-inverse">{props.problemTitle}</h2><div className="mt-7 space-y-4 text-text-inverse-secondary">{props.problemLead.map((line) => <p key={line}>{line}</p>)}</div></div>
-          <div className="content-ruled-grid border-border-inverse md:grid-cols-2">{props.problems.map((item,index) => <article key={item.title} className="border-border-inverse p-7"><span className="font-mono text-3xs tracking-meta text-text-accent">{String(index+1).padStart(2,"0")}</span><h3 className="mt-5 font-display text-[length:var(--step-h4)] font-medium text-text-inverse">{item.title}</h3><p className="mt-3 text-sm leading-relaxed text-text-inverse-secondary">{item.description}</p></article>)}</div>
+          <div className="content-ruled-grid border-border-inverse md:grid-cols-2">{props.problems.map((item) => <article key={item.title} className="border-border-inverse p-7"><span className="font-mono text-3xs uppercase tracking-label text-text-accent">RISIKO</span><h3 className="mt-5 font-display text-[length:var(--step-h4)] font-medium text-text-inverse">{item.title}</h3><p className="mt-3 text-sm leading-relaxed text-text-inverse-secondary">{item.description}</p></article>)}</div>
         </div>
       </SectionShell>
 
@@ -60,7 +66,7 @@ export function DivisionHubTemplate(props: DivisionHubTemplateProps) {
 
       <SectionShell ground="alt" rhythm="standard" seam width="text"><span className="font-mono text-2xs tracking-meta text-text-accent">FAQ</span><h2 className="mt-6 mb-10 font-display text-[length:var(--step-h2)] font-semibold text-text">Pertanyaan umum</h2><FaqAccordion faqs={props.faqs}/></SectionShell>
 
-      <SectionShell ground="dark" rhythm="open" grid width="text" innerStyle={{textAlign:"center"}}><span className="font-mono text-2xs tracking-meta text-text-accent">DISKUSI PROYEK</span><h2 className="mx-auto mt-6 max-w-[var(--measure-title)] font-display text-[length:var(--step-h2)] font-semibold leading-tight text-text-inverse">{props.ctaTitle}</h2><p className="mx-auto mt-7 max-w-[var(--measure-lede)] text-[length:var(--step-lede)] text-text-inverse-secondary">{props.ctaBody}</p><div className="mt-9 flex flex-col justify-center gap-4 sm:flex-row"><Link href="/assessment" className="inline-flex min-h-[54px] items-center justify-center rounded-sm bg-[var(--btn-primary-bg)] px-[30px] py-4 font-display text-lg font-medium text-[var(--btn-primary-fg)] no-underline">{props.ctaLabel}</Link><Link href={whatsAppUrl ?? "/konsultasi-proyek"} target={whatsAppUrl ? "_blank":undefined} className="inline-flex min-h-[54px] items-center justify-center gap-3 rounded-sm border border-[var(--btn-inverse-border)] px-[30px] py-4 font-display text-lg font-medium text-[var(--btn-inverse-fg)] no-underline"><MessageCircle className="h-[18px] w-[18px]"/>Chat via WhatsApp</Link></div></SectionShell>
+      <SectionShell ground="dark" rhythm="open" grid width="text" innerStyle={{textAlign:"center"}}><span className="font-mono text-2xs tracking-meta text-text-accent">DISKUSI PROYEK</span><h2 className="mx-auto mt-6 max-w-[var(--measure-title)] font-display text-[length:var(--step-h2)] font-semibold leading-tight text-text-inverse">{props.ctaTitle}</h2><p className="mx-auto mt-7 max-w-[var(--measure-lede)] text-[length:var(--step-lede)] text-text-inverse-secondary">{props.ctaBody}</p><div className="arka-cta-row mt-9 flex flex-col justify-center gap-4 sm:flex-row"><ActionLink link={conversionSystem.consultation}/>{whatsAppUrl && <ActionLink inverse link={{ label: conversionSystem.whatsapp.label, href: whatsAppUrl, external: true }}/>}</div></SectionShell>
     </div>
   );
 }

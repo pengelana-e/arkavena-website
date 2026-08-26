@@ -73,7 +73,7 @@ export function ProjectTemplate({
       <ContentHeroSection item={item} />
 
       <SectionShell ground="light" rhythm="open" seam>
-        <ContentLayout rail={rail}>{children}</ContentLayout>
+        <ContentLayout rail={rail} variant="proof">{children}</ContentLayout>
       </SectionShell>
 
       {item.sources.length > 0 && (

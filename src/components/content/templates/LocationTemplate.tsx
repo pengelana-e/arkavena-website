@@ -49,7 +49,7 @@ export function LocationTemplate({
       <ContentHeroSection item={item} />
 
       <SectionShell ground="light" rhythm="open" seam>
-        <ContentLayout rail={rail}>{children}</ContentLayout>
+        <ContentLayout rail={rail} variant="commercial">{children}</ContentLayout>
       </SectionShell>
 
       {(item.faq.length > 0 || item.sources.length > 0) && (

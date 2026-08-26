@@ -153,7 +153,7 @@ export function LandingLeadForm({
         />
       </div>
       <Button type="submit" size="lg" isLoading={state === "submitting"}>
-        Konsultasikan Sekarang
+        Kirim kebutuhan proyek
       </Button>
     </form>
   );

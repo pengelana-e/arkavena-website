@@ -42,14 +42,41 @@ export function byId(id: string): ContentItem | undefined {
   return getManifest().find((item) => item.id === id);
 }
 
-/** Routable slugs. Archived content stops being built. */
+/**
+ * Draft and review content is visible while developing, but production only
+ * receives verified published routes. A protected preview deployment may opt
+ * in explicitly without weakening the production default.
+ */
+export function contentPreviewEnabled(): boolean {
+  return (
+    process.env.NODE_ENV === "development" ||
+    process.env.ARKAVENA_CONTENT_PREVIEW === "true"
+  );
+}
+
+export function isRoutableContent(item: ContentItem): boolean {
+  if (item.status === "archived") return false;
+  if (contentPreviewEnabled()) return true;
+  return item.status === "published" && item.ownerVerified;
+}
+
+/** Slugs that are allowed to become real Next.js routes in this environment. */
 export function routableSlugs(
   collection: CollectionName,
   type: ContentType
 ): string[] {
   return byCollection(collection, type)
-    .filter((item) => item.status !== "archived")
+    .filter(isRoutableContent)
     .map((item) => item.slug);
+}
+
+export function routableBySlug<T extends ContentType>(
+  collection: CollectionName,
+  type: T,
+  slug: string
+): ContentOfType<T> | undefined {
+  const item = bySlug(collection, type, slug);
+  return item && isRoutableContent(item) ? item : undefined;
 }
 
 /** Pages that may appear in listings, navigation and the sitemap. */

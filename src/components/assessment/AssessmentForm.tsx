@@ -1,11 +1,12 @@
 "use client";
-import React, { useState, useEffect, Suspense } from "react";
+import React, { useState, useEffect } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { useForm } from "react-hook-form";
+import { useForm, type FieldPath } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { ChevronRight, ArrowLeft, Loader2, CheckCircle, Home, Building } from "lucide-react";
+import { ChevronRight, ArrowLeft, CheckCircle, Home, Building } from "lucide-react";
 import { submitAssessment } from "@/app/assessment/actions";
+import { Button } from "@/components/ui/button";
 
 const formSchema = z.object({
   serviceType: z.enum(["residential", "facility"]),
@@ -51,7 +52,7 @@ export default function AssessmentForm() {
   const serviceType = watch("serviceType");
 
   const nextStep = async () => {
-    let fieldsToValidate: any[] = [];
+    let fieldsToValidate: FieldPath<FormData>[] = [];
     if (step === 1) fieldsToValidate = ["name", "whatsapp", "email"];
     if (step === 2) fieldsToValidate = ["city"];
     
@@ -93,7 +94,7 @@ export default function AssessmentForm() {
     <div className="mx-auto w-full max-w-3xl overflow-hidden border border-border bg-surface">
       {/* Progress Bar */}
       {step > 0 && (
-        <div className="w-full bg-white h-2">
+          <div className="h-2 w-full bg-surface-sunken">
           <div 
             className="h-1 bg-[var(--gold-500)] transition-all duration-300"
             style={{ width: `${(step / 5) * 100}%` }}
@@ -132,13 +133,15 @@ export default function AssessmentForm() {
                 </div>
               </div>
 
-              <button 
+              <Button
                 type="button" 
                 onClick={nextStep}
-                className="flex w-full items-center justify-center rounded-sm bg-[var(--navy-900)] py-4 font-display font-medium text-text-inverse transition-colors hover:bg-[var(--navy-800)]"
+                size="lg"
+                className="w-full"
+                iconRight={<ChevronRight className="h-5 w-5" />}
               >
-                Mulai Assessment <ChevronRight className="w-5 h-5 ml-2" />
-              </button>
+                Periksa kesiapan proyek
+              </Button>
             </div>
           )}
 
@@ -202,9 +205,9 @@ export default function AssessmentForm() {
                 >
                   <option value="">Pilih Anggaran</option>
                   <option value="<500m">&lt; Rp 500 Juta</option>
-                  <option value="500m-1b">Rp 500 Juta - Rp 1 Milyar</option>
-                  <option value="1b-3b">Rp 1 Milyar - Rp 3 Milyar</option>
-                  <option value=">3b">&gt; Rp 3 Milyar</option>
+                  <option value="500m-1b">Rp 500 juta–Rp 1 miliar</option>
+                  <option value="1b-3b">Rp 1–3 miliar</option>
+                  <option value=">3b">Di atas Rp 3 miliar</option>
                 </select>
               </div>
 
@@ -226,7 +229,7 @@ export default function AssessmentForm() {
               <CheckCircle className="w-16 h-16 text-[var(--signal-ok)] mx-auto mb-4" />
               <h2 className="mb-2 font-display text-[length:var(--step-h3)] font-semibold text-text">Konfirmasi pengiriman</h2>
               <p className="text-text-secondary mb-8">
-                Data Anda siap dikirim. Tim ARKAVENA akan meninjau dan menghubungi Anda maksimal 1x24 jam kerja.
+                Periksa kembali data proyek Anda sebelum dikirim untuk ditinjau oleh tim ARKAVENA.
               </p>
               
               {error && (
@@ -235,38 +238,36 @@ export default function AssessmentForm() {
                 </div>
               )}
               
-              <button 
+              <Button
                 type="submit" 
-                disabled={isSubmitting}
-                className="flex w-full items-center justify-center rounded-sm bg-[var(--gold-500)] py-4 font-display font-medium text-[var(--navy-950)] transition-colors hover:bg-[var(--gold-400)] disabled:opacity-50"
+                isLoading={isSubmitting}
+                size="lg"
+                className="w-full"
               >
-                {isSubmitting ? (
-                  <><Loader2 className="w-5 h-5 mr-2 animate-spin" /> Mengirim...</>
-                ) : (
-                  "Kirim Assessment"
-                )}
-              </button>
+                Kirim assessment
+              </Button>
             </div>
           )}
 
           {/* Navigation Controls */}
           {step > 0 && step < 3 && (
             <div className="flex justify-between mt-12 pt-6 border-t border-border">
-              <button 
+              <Button
                 type="button" 
                 onClick={prevStep}
-                className="text-text-secondary hover:text-text font-medium flex items-center"
+                variant="tertiary"
+                iconLeft={<ArrowLeft className="h-4 w-4" />}
               >
-                <ArrowLeft className="w-4 h-4 mr-1" /> Kembali
-              </button>
+                Kembali
+              </Button>
               
-              <button 
+              <Button
                 type="button" 
                 onClick={nextStep}
-                className="flex items-center rounded-sm bg-[var(--navy-900)] px-8 py-3 font-medium text-text-inverse transition-colors hover:bg-[var(--navy-800)]"
+                iconRight={<ChevronRight className="h-4 w-4" />}
               >
-                Lanjut <ChevronRight className="w-4 h-4 ml-1" />
-              </button>
+                Lanjut
+              </Button>
             </div>
           )}
 

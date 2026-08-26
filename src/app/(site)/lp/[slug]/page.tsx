@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { contentModules } from "@/generated/content-modules.generated";
 import { mdxComponents } from "@/components/content/mdx-components";
 import { LandingTemplate } from "@/components/content/templates/LandingTemplate";
-import { bySlug, routableSlugs } from "@/lib/content/queries";
+import { routableBySlug, routableSlugs } from "@/lib/content/queries";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const dynamicParams = false;
@@ -18,7 +18,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const item = bySlug("landing", "landing", slug);
+  const item = routableBySlug("landing", "landing", slug);
   return item ? buildMetadata(item) : {};
 }
 
@@ -32,7 +32,7 @@ export default async function LandingPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const item = bySlug("landing", "landing", slug);
+  const item = routableBySlug("landing", "landing", slug);
   const loadModule = contentModules[`landing/${slug}`];
 
   if (!item || !loadModule) notFound();

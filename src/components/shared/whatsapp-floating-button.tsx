@@ -5,6 +5,7 @@ import { MessageCircle } from "lucide-react";
 import { analytics } from "@/lib/analytics";
 import { siteConfig } from "@/config/site";
 import { buildWhatsAppUrl, GENERIC_WHATSAPP_PREFILL } from "@/lib/contact/whatsapp";
+import { conversionSystem } from "@/config/conversion";
 
 export function WhatsAppFloatingButton() {
   const whatsappUrl = buildWhatsAppUrl({
@@ -31,7 +32,7 @@ export function WhatsAppFloatingButton() {
     >
       <MessageCircle className="h-5 w-5 shrink-0 text-[var(--gold-400)]" strokeWidth={1.5} />
       <span className="hidden font-display text-sm font-medium sm:inline-block">
-        Chat via WhatsApp
+        {conversionSystem.whatsapp.label}
       </span>
     </a>
   );

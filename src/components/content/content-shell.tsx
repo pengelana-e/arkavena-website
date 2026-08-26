@@ -3,6 +3,8 @@ import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { ImageSlot } from "@/components/ds/media/ImageSlot";
 import { SectionShell } from "@/components/ds/layout/SectionShell";
+import { ActionLink } from "@/components/content/blocks/CTA";
+import { conversionSystem } from "@/config/conversion";
 import type { BreadcrumbEntry, ContentItem } from "@/schemas/content-types";
 
 export function ContentBreadcrumbs({
@@ -65,43 +67,157 @@ export function DraftBadge({ item }: { item: ContentItem }) {
   );
 }
 
+type HeroRecord = { label: string; value: React.ReactNode };
+type HeroPresentation = { src: string; alt: string };
+
+const PROJECT_STATUS: Record<string, string> = {
+  planned: "Direncanakan",
+  ongoing: "Berjalan",
+  completed: "Selesai",
+  maintained: "Dalam perawatan",
+};
+
+function heroPresentation(item: ContentItem): HeroPresentation {
+  if (!item.hero.image.includes("/images/placeholders/")) {
+    return { src: item.hero.image, alt: item.hero.imageAlt };
+  }
+
+  const context = `${item.title} ${item.hero.eyebrow}`.toLowerCase();
+  if (/(gudang|pabrik|industri)/.test(context)) {
+    return {
+      src: "/images/hero_facility_industri_v4.jpg",
+      alt: "Konteks bangunan industri untuk pembahasan perencanaan dan pengendalian pekerjaan",
+    };
+  }
+  if (/sekolah/.test(context)) {
+    return {
+      src: "/images/school_facility_v5.jpg",
+      alt: "Konteks fasilitas pendidikan untuk pembahasan kebutuhan bangunan sekolah",
+    };
+  }
+  return {
+    src: "/images/commercial_building_v5.jpg",
+    alt: "Konteks bangunan komersial untuk pembahasan perencanaan dan pengendalian proyek",
+  };
+}
+
+function heroRecords(item: ContentItem): HeroRecord[] {
+  switch (item.type) {
+    case "service":
+      return [
+        { label: "Layanan", value: item.service.serviceType },
+        { label: "Untuk", value: item.service.audience[0] },
+        { label: "Area", value: item.service.areaServed[0] },
+      ];
+    case "guide":
+      return [
+        { label: "Jenis dokumen", value: item.article.articleType === "pillar" ? "Panduan utama" : "Panduan" },
+        { label: "Waktu baca", value: `${item.readingMinutes} menit` },
+        { label: "Diperbarui", value: item.updatedAt },
+      ];
+    case "sector":
+      return [
+        { label: "Jenis bangunan", value: item.sector.buildingType },
+        { label: "Kebutuhan utama", value: item.sector.primaryUseCases[0] },
+        { label: "Fokus awal", value: item.sector.commonRisks[0] },
+      ];
+    case "location":
+      return [
+        { label: "Area", value: item.location.areaServedLabel },
+        { label: "Provinsi", value: item.location.province },
+        {
+          label: "Status informasi",
+          value: item.location.localFactsVerified ? "Fakta lokal terverifikasi" : "Menunggu verifikasi",
+        },
+      ];
+    case "project":
+      return [
+        { label: "Lokasi", value: item.project.location },
+        { label: "Tahun", value: item.project.year },
+        { label: "Status", value: PROJECT_STATUS[item.project.status] ?? item.project.status },
+      ];
+    default:
+      return [
+        { label: "Dokumen", value: item.hero.eyebrow },
+        { label: "Diperbarui", value: item.updatedAt },
+      ];
+  }
+}
+
+function ContentHeroActions({ item }: { item: ContentItem }) {
+  if (!(["service", "sector", "location"] as ContentItem["type"][]).includes(item.type)) {
+    return null;
+  }
+
+  return (
+    <div className="arka-cta-row content-hero-actions">
+      <ActionLink
+        link={conversionSystem.consultation}
+      />
+      <ActionLink
+        inverse
+        link={conversionSystem.process}
+      />
+    </div>
+  );
+}
+
 /**
- * Shared hero for every MDX-backed route. The 7/5 split keeps real imagery in
- * the page architecture instead of attaching it below a narrow article title.
+ * Shared content hero with meaningful family-specific records. Commercial
+ * pages surface a next action; guides retain editorial metadata; project data
+ * is presented as a record rather than decorative numbering.
  */
 export function ContentHero({ item }: { item: ContentItem }) {
+  const editorial = item.type === "guide";
+  const records = heroRecords(item).filter((record) => record.value);
+  const hero = heroPresentation(item);
+
   return (
-    <header className="content-hero-grid">
-      <div className="content-hero-copy">
-        <span className="arka-label text-[var(--gold-400)]">
-          {item.hero.eyebrow}
-        </span>
-        <h1 className="mt-7 max-w-[var(--measure-title)] font-display text-[length:var(--step-h1)] font-semibold leading-tight tracking-tight text-text-inverse">
-          {item.hero.heading}
-        </h1>
-        <p className="mt-7 max-w-[var(--measure-lede)] text-[length:var(--step-lede)] leading-normal text-text-inverse-secondary">
-          {item.hero.summary}
-        </p>
-        <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 border-t border-border-inverse pt-5 font-mono text-2xs tracking-meta text-text-inverse-muted">
-          <span>{item.collection.toUpperCase()}</span>
-          <span>{item.readingMinutes} menit baca</span>
-          {item.updatedAt && <span>Diperbarui {item.updatedAt}</span>}
+    <header className={editorial ? "content-hero content-hero--editorial" : "content-hero"}>
+      <div className="content-hero-grid">
+        <div className="content-hero-copy">
+          <span className="arka-label text-[var(--gold-400)]">
+            {item.hero.eyebrow}
+          </span>
+          <h1 className="content-hero-title">
+            {item.hero.heading}
+          </h1>
+          <p className="content-hero-lede">
+            {item.hero.summary}
+          </p>
+          <ContentHeroActions item={item} />
         </div>
+        <figure className="content-hero-media">
+          <ImageSlot
+            name={`${item.type.toUpperCase()}_HERO_IMAGE`}
+            src={hero.src}
+            alt={hero.alt}
+            ratio={editorial ? "3:2" : "4:3"}
+            ratioMobile="3:2"
+            chrome="none"
+            overlay="soft"
+            tone="dark"
+            intent={undefined}
+          >
+            {null}
+          </ImageSlot>
+          <figcaption className="content-image-caption">
+            <span>{hero.alt}</span>
+          </figcaption>
+        </figure>
       </div>
-      <div className="content-hero-media">
-        <ImageSlot
-          name={`${item.type.toUpperCase()}_HERO_IMAGE`}
-          src={item.hero.image}
-          alt={item.hero.imageAlt}
-          ratio="4:3"
-          ratioMobile="4:3"
-          chrome="none"
-          overlay="soft"
-          tone="dark"
-          intent={undefined}
-          children={null}
-        />
-      </div>
+      <dl
+        className="content-hero-records"
+        aria-label="Ringkasan halaman"
+        style={{ gridTemplateColumns: `repeat(${Math.min(records.length, 3)}, minmax(0, 1fr))` }}
+      >
+        {records.map((record) => (
+          <div key={record.label}>
+            <dt>{record.label}</dt>
+            <dd>{record.value}</dd>
+          </div>
+        ))}
+      </dl>
     </header>
   );
 }
@@ -111,8 +227,8 @@ export function ContentHeroSection({ item }: { item: ContentItem }) {
     <SectionShell
       ground="dark"
       rhythm="open"
-      grid
-      innerStyle={{ paddingTop: "calc(var(--rhythm-section-open) + 72px)" }}
+      grid={item.type !== "guide"}
+      innerStyle={{ paddingTop: "calc(var(--rhythm-section-tight) + 72px)" }}
     >
       <DraftBadge item={item} />
       <ContentBreadcrumbs trail={item.breadcrumb} inverse />
@@ -124,9 +240,11 @@ export function ContentHeroSection({ item }: { item: ContentItem }) {
 export function ContentLayout({
   rail,
   children,
+  variant = "default",
 }: {
   rail?: React.ReactNode;
   children: React.ReactNode;
+  variant?: "default" | "commercial" | "guide" | "proof";
 }) {
   return (
     <div className="content-editorial-grid">
@@ -139,7 +257,7 @@ export function ContentLayout({
           )}
         </div>
       </aside>
-      <article className="mdx-body">{children}</article>
+      <article className={`mdx-body mdx-body--${variant}`}>{children}</article>
     </div>
   );
 }

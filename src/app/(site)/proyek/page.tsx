@@ -4,7 +4,7 @@ import { contentModules } from "@/generated/content-modules.generated";
 import { mdxComponents } from "@/components/content/mdx-components";
 import { PageTemplate } from "@/components/content/templates/PageTemplate";
 import { JsonLd } from "@/components/seo/json-ld";
-import { bySlug, publicListing } from "@/lib/content/queries";
+import { publicListing, routableBySlug } from "@/lib/content/queries";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { buildJsonLdGraph } from "@/lib/seo/schema-builders";
 
@@ -16,12 +16,12 @@ const SLUG = "proyek";
  * §8.8). Not linked from primary navigation — see header.tsx.
  */
 export async function generateMetadata(): Promise<Metadata> {
-  const item = bySlug("pages", "page", SLUG);
+  const item = routableBySlug("pages", "page", SLUG);
   return item ? buildMetadata(item) : {};
 }
 
 export default async function ProyekHubPage() {
-  const item = bySlug("pages", "page", SLUG);
+  const item = routableBySlug("pages", "page", SLUG);
   const loadModule = contentModules[`pages/${SLUG}`];
 
   if (!item || !loadModule) notFound();

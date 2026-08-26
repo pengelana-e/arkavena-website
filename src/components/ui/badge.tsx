@@ -7,7 +7,7 @@ export interface BadgeProps extends React.HTMLAttributes<HTMLDivElement> {
 
 export function Badge({ className, variant = 'default', ...props }: BadgeProps) {
   const variants = {
-    default: 'bg-inverse text-white',
+    default: 'bg-[var(--bg-inverse)] text-text-inverse',
     success: 'bg-[var(--signal-ok)]/10 text-[var(--signal-ok)] border border-[var(--signal-ok)]/20',
     warning: 'bg-[var(--signal-hold)]/10 text-[var(--signal-hold)] border border-[var(--signal-hold)]/20',
     error: 'bg-[var(--signal-risk)]/10 text-[var(--signal-risk)] border border-[var(--signal-risk)]/20',

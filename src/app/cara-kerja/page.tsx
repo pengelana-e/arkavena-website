@@ -4,19 +4,19 @@ import { contentModules } from "@/generated/content-modules.generated";
 import { mdxComponents } from "@/components/content/mdx-components";
 import { PageTemplate } from "@/components/content/templates/PageTemplate";
 import { JsonLd } from "@/components/seo/json-ld";
-import { bySlug } from "@/lib/content/queries";
+import { routableBySlug } from "@/lib/content/queries";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { buildJsonLdGraph } from "@/lib/seo/schema-builders";
 
 const SLUG = "cara-kerja";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const item = bySlug("pages", "page", SLUG);
+  const item = routableBySlug("pages", "page", SLUG);
   return item ? buildMetadata(item) : {};
 }
 
 export default async function CaraKerjaPage() {
-  const item = bySlug("pages", "page", SLUG);
+  const item = routableBySlug("pages", "page", SLUG);
   const loadModule = contentModules[`pages/${SLUG}`];
 
   if (!item || !loadModule) notFound();

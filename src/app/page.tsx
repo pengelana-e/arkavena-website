@@ -55,28 +55,28 @@ export default function HomePage() {
       
       {/* 1. HERO */}
       <section data-theme="inverse" style={{ position: 'relative', background: 'var(--navy-900)', overflow: 'hidden' }}>
-        <div style={{ display: 'grid' }}>
+        <div style={{ display: 'grid', minWidth: 0 }}>
           <ImageSlot 
             name="HERO_PROJECT_IMAGE" 
             src="/images/hero_home_v15.jpg"
             alt="ARKAVENA Proyek Pembangunan Rumah Tinggal LT 2 Surabaya"
             ratio="21:9" ratioMobile="4:5" focal="62% 44%" overlay="strong"
             intent="Structure mid-build, workers active, real city context behind" chrome="none"
-            style={{ gridArea: '1 / 1', width: '100%', height: '100%', minHeight: '100%' }} 
+            style={{ gridArea: '1 / 1', width: '100%', height: '100%', minHeight: '100%', minWidth: 0 }}
           />
-          <div style={{ gridArea: '1 / 1', position: 'relative', zIndex: 1, width: '100%', maxWidth: 'var(--container)', marginInline: 'auto', paddingInline: 'var(--gutter-page)', paddingBlock: 'var(--rhythm-section-open)' }}>
+          <div style={{ gridArea: '1 / 1', position: 'relative', zIndex: 1, width: '100%', minWidth: 0, maxWidth: 'var(--container)', boxSizing: 'border-box', marginInline: 'auto', paddingInline: 'var(--gutter-page)', paddingBlock: 'var(--rhythm-section-open)' }}>
             <span className="arka-label" style={{ color: 'var(--gold-400)' }}>CONSTRUCTION &bull; RENOVATION &bull; FACILITY CARE</span>
             <h1 style={{ marginTop: 'var(--space-9)', fontFamily: 'var(--font-display)', fontWeight: 'var(--weight-semibold)', fontSize: 'var(--step-hero)', lineHeight: 'var(--leading-hero)', letterSpacing: 'var(--tracking-hero)', color: 'var(--bone-050)', maxWidth: '24ch' }}>
               Bangunan bukan investasi terbesar Anda.<br /><span style={{ fontWeight: 'var(--weight-medium)', color: 'var(--navy-200)' }}>Yang lebih berharga adalah kendali atas proses membangunnya.</span>
             </h1>
             <p style={{ marginTop: 'var(--rhythm-stack)', fontSize: 'var(--step-lede)', lineHeight: 'var(--leading-normal)', color: 'var(--bone-200)', maxWidth: 'var(--measure-lede)' }}>
-              Kami membantu pemilik properti menjaga seluruh proses tetap transparan, terdokumentasi, dan berada dalam kendali hingga proyek selesai.
+              ARKAVENA adalah Project Control Partner untuk pembangunan, renovasi, dan perawatan properti di Jawa Timur.
             </p>
             <div className="arka-cta-row" style={{ marginTop: 'var(--rhythm-block)', display: 'flex', gap: 'var(--space-5)', flexWrap: 'wrap' }}>
-              <Link href="/assessment">
-                <Button variant="primary" size="lg">Diskusikan proyek Anda</Button>
+              <Link href="/konsultasi-proyek">
+                <Button variant="primary" size="lg">Ceritakan proyek Anda</Button>
               </Link>
-              <Link href="/#cara-kerja">
+              <Link href="/cara-kerja">
                 <Button variant="inverse" size="lg" iconRight={<Icon name="arrow-right" size={18}/>}>Lihat cara kami bekerja</Button>
               </Link>
             </div>
@@ -107,16 +107,13 @@ export default function HomePage() {
         </div>
         <div style={{ marginTop: 'var(--rhythm-block)', borderTop: '1px solid var(--border)' }}>
           {[
-            ['01', 'Pembangunan & Renovasi Hunian', 'Residensial', 'Rumah tinggal, perumahan, dan bangunan kos di Malang, Lamongan, Solo, Surabaya, dan Sidoarjo — dikerjakan sejak 2018.'],
-            ['02', 'Perawatan & Perbaikan Fasilitas', 'Facility Care', 'Perawatan berkala, perbaikan atap dan kebocoran, serta pekerjaan minor terjadwal untuk bangunan yang tetap beroperasi.']
-          ].map(([n, title, scope, body]) => (
-            <div key={n} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: 'var(--rhythm-stack) var(--space-10)', alignItems: 'start', paddingBlock: 'var(--rhythm-stack)', borderBottom: '1px solid var(--border)' }}>
-              <div style={{ display: 'flex', gap: 'var(--space-6)', alignItems: 'flex-start' }}>
-                <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-2xs)', letterSpacing: 'var(--tracking-meta)', color: 'var(--text-accent)', paddingTop: 4, flex: 'none' }}>{n}</span>
-                <div style={{ minWidth: 0 }}>
-                  <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 'var(--weight-semibold)', fontSize: 'var(--step-h3)', letterSpacing: 'var(--tracking-snug)', lineHeight: 'var(--leading-snug)' }}>{title}</h3>
-                  <span className="arka-meta" style={{ display: 'block', marginTop: 'var(--space-4)', textTransform: 'uppercase', letterSpacing: 'var(--tracking-label)', fontSize: 'var(--text-3xs)' }}>{scope}</span>
-                </div>
+            ['Pembangunan dan renovasi hunian', 'Residential', 'Rumah tinggal, perumahan, dan bangunan kos di Malang, Lamongan, Solo, Surabaya, dan Sidoarjo—dikerjakan sejak 2018.'],
+            ['Perawatan dan perbaikan fasilitas', 'Facility Care', 'Perawatan berkala, perbaikan atap dan kebocoran, serta pekerjaan minor terjadwal untuk bangunan yang tetap beroperasi.']
+          ].map(([title, scope, body]) => (
+            <div key={title} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: 'var(--rhythm-stack) var(--space-10)', alignItems: 'start', paddingBlock: 'var(--rhythm-stack)', borderBottom: '1px solid var(--border)' }}>
+              <div style={{ minWidth: 0 }}>
+                <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 'var(--weight-semibold)', fontSize: 'var(--step-h3)', letterSpacing: 'var(--tracking-snug)', lineHeight: 'var(--leading-snug)' }}>{title}</h3>
+                <span className="arka-meta" style={{ display: 'block', marginTop: 'var(--space-4)', textTransform: 'uppercase', letterSpacing: 'var(--tracking-label)', fontSize: 'var(--text-3xs)' }}>{scope}</span>
               </div>
               <p style={{ fontSize: 'var(--text-base)', lineHeight: 'var(--leading-relaxed)', color: 'var(--text-secondary)' }}>{body}</p>
             </div>
@@ -127,7 +124,7 @@ export default function HomePage() {
       {/* 3. PROOF (Rekam Jejak) */}
       <SectionShell ground="dark" rhythm="open" seam id="proyek">
         <div style={SPLIT}>
-          <SectionIntro eyebrow="PROYEK" title="Bukti Terbaik Bukan Klaim."
+          <SectionIntro eyebrow="PROYEK" title="Bukti terbaik bukan klaim."
             lede="Karena itu kami hanya mencantumkan pekerjaan yang benar-benar kami tangani — tanpa angka hasil atau testimoni yang belum diverifikasi." />
           <div style={{ paddingTop: 'var(--space-10)' }}>
             <span className="arka-meta" style={{ display: 'block', textTransform: 'uppercase', letterSpacing: 'var(--tracking-label)', fontSize: 'var(--text-3xs)', color: 'var(--gold-400)' }}>REKAM JEJAK SEJAK 2018</span>
@@ -158,7 +155,7 @@ export default function HomePage() {
       <SectionShell ground="light" rhythm="standard" grid id="cara-kerja">
         <div style={SPLIT}>
           <div>
-            <SectionIntro eyebrow="CARA KERJA" rule title="Cara Kami Menjaga Proyek Tetap Dalam Kendali"
+            <SectionIntro eyebrow="CARA KERJA" rule title="Cara kami menjaga proyek tetap dalam kendali"
               lede="Tanpa dokumentasi dan pengendalian yang konsisten, proyek yang seharusnya sederhana dapat berubah menjadi sumber stres." />
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--rhythm-stack)' }}>
@@ -174,7 +171,7 @@ export default function HomePage() {
       <SectionShell ground="alt" rhythm="tight" id="projectview">
         <div style={SPLIT}>
           <div>
-            <SectionIntro eyebrow="PROJECTVIEW" size="h3" title="Transparansi Proyek Dalam Satu Dashboard"
+            <SectionIntro eyebrow="PROJECTVIEW" size="h3" title="Transparansi proyek dalam satu dashboard"
               lede="Pantau perkembangan pekerjaan, laporan progres, riwayat keputusan, dan penyesuaian biaya secara real-time dari mana saja." />
             <p style={{ marginTop: 'var(--rhythm-stack)', fontSize: 'var(--text-sm)', lineHeight: 'var(--leading-relaxed)', color: 'var(--text-secondary)' }}>
               Ini bukan produk perangkat lunak yang kami jual. Ini alat kerja yang mengurangi ketidakpastian Anda selama proyek berjalan.
@@ -189,7 +186,7 @@ export default function HomePage() {
       {/* 6. FAQ */}
       <SectionShell ground="light" rhythm="standard">
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-          <SectionIntro align="center" title="Pertanyaan Yang Sering Ditanyakan" />
+          <SectionIntro align="center" title="Pertanyaan yang sering ditanyakan" />
           <div style={{ marginTop: 'var(--rhythm-block)' }}>
             <FaqAccordion faqs={faqs} />
           </div>
@@ -201,15 +198,15 @@ export default function HomePage() {
         <div style={{ maxWidth: '800px', margin: '0 auto', textAlign: 'center' }}>
           <SectionIntro 
             align="center"
-            title="Setiap Proyek Dimulai Dari Keputusan Yang Tepat." 
+            title="Setiap proyek dimulai dari keputusan yang tepat."
             lede="Jika Anda sedang merencanakan pembangunan, renovasi, atau pengelolaan fasilitas, mari mulai dengan sebuah percakapan."
           />
           <div className="arka-cta-row" style={{ marginTop: 'var(--rhythm-block)', display: 'flex', gap: 'var(--space-5)', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link href="/assessment">
-              <Button variant="primary" size="lg">Jadwalkan Diskusi Proyek</Button>
+            <Link href="/konsultasi-proyek">
+              <Button variant="primary" size="lg">Ceritakan proyek Anda</Button>
             </Link>
             <Link href={whatsappUrl ?? '/konsultasi-proyek'} target={whatsappUrl ? '_blank' : undefined}>
-              <Button variant="inverse" size="lg" iconLeft={<Icon name="message-circle" size={18}/>}>Hubungi Kami via WhatsApp</Button>
+              <Button variant="inverse" size="lg" iconLeft={<Icon name="message-circle" size={18}/>}>Chat melalui WhatsApp</Button>
             </Link>
           </div>
         </div>

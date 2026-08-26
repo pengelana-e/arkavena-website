@@ -1,154 +1,168 @@
-import { Metadata } from 'next';
-import Link from 'next/link';
-import Image from 'next/image';
-import { Button } from '@/components/ui/button';
-import { SectionShell } from '@/components/ds/layout/SectionShell';
-import { FadeIn } from '@/components/shared/fade-in';
-import { CheckCircle2, ShieldCheck, FileText, Activity } from 'lucide-react';
+import type { Metadata } from "next";
+import { Activity, CheckCircle2, FileText, ShieldCheck } from "lucide-react";
+import { SectionShell } from "@/components/ds/layout/SectionShell";
+import { ImageSlot } from "@/components/ds/media/ImageSlot";
+import { ActionLink } from "@/components/content/blocks/CTA";
+import { conversionSystem } from "@/config/conversion";
 
 export const metadata: Metadata = {
-  title: 'Trust Center — ARKAVENA',
-  description: 'Struktur kontrak, standar mutu, kepatuhan keselamatan (HSE), serta kebijakan garansi dan retensi yang mengatur operasional ARKAVENA.',
+  title: "Trust Center — ARKAVENA",
+  description:
+    "Struktur kontrak, standar mutu, kepatuhan keselamatan (HSE), serta kebijakan garansi dan retensi yang mengatur operasional ARKAVENA.",
 };
+
+const navigation = [
+  { href: "#kontrak", label: "Struktur kontrak" },
+  { href: "#kualitas", label: "Standar mutu" },
+  { href: "#keselamatan", label: "HSE dan keselamatan" },
+  { href: "#garansi", label: "Garansi dan retensi" },
+];
 
 export default function TrustCenterPage() {
   return (
-    <>
-      {/* SECTION 01: HERO */}
-      <SectionShell ground="dark" rhythm="open" seam className="relative overflow-hidden" innerStyle={{ paddingTop: "calc(var(--rhythm-section-open) + 72px)" }}>
-        <div className="absolute inset-0">
-          <Image
-            src="/images/hero_trust_v5.jpg"
-            alt="Inspeksi Standar & Kualitas Struktur ARKAVENA"
-            fill
-            className="pointer-events-none object-cover opacity-25"
-            priority
-            sizes="100vw"
-          />
-        </div>
-        <div className="relative z-10">
-          <FadeIn>
-            <div className="max-w-4xl">
-              <span className="mb-8 inline-block font-mono text-2xs font-medium tracking-meta text-text-accent">
-                Trust & Compliance
-              </span>
-              <h1 className="mb-8 font-display text-[length:var(--step-h1)] font-semibold leading-tight tracking-tight text-text-inverse">
-                Kepercayaan dibangun
-                <br /><span className="text-text-inverse-secondary">dengan transparansi dan kepatuhan.</span>
-              </h1>
-              <div className="text-xl text-text-inverse-secondary leading-relaxed font-inter max-w-3xl space-y-6">
-                <p>Pusat informasi mengenai skema kontrak, standar mutu pekerjaan, kepatuhan keselamatan (HSE), serta kebijakan garansi dan retensi kami.</p>
-              </div>
-            </div>
-          </FadeIn></div></SectionShell>
-
-      {/* SECTION 02: CONTENT */}
-      <SectionShell ground="light" seam rhythm="open">
-          <div className="grid lg:grid-cols-12 gap-16">
-            
-            {/* SIDEBAR NAVIGATION */}
-            <div className="lg:col-span-4">
-              <FadeIn>
-                <div className="sticky top-32">
-                  <h3 className="text-2xs font-bold tracking-widest uppercase text-text-secondary mb-6 border-b border-border pb-4">
-                    Navigasi Kebijakan
-                  </h3>
-                  <ul className="space-y-4 font-medium text-text-secondary">
-                    <li><a href="#sertifikasi" className="hover:text-text transition-colors">Struktur Kontrak</a></li>
-                    <li><a href="#kualitas" className="hover:text-text transition-colors">Standar Mutu (Quality)</a></li>
-                    <li><a href="#keselamatan" className="hover:text-text transition-colors">HSE & Keselamatan</a></li>
-                    <li><a href="#garansi" className="hover:text-text transition-colors">Garansi & Retensi</a></li>
-                  </ul>
-                </div>
-              </FadeIn>
-            </div>
-
-            {/* MAIN CONTENT */}
-            <div className="lg:col-span-8 space-y-24">
-              
-              <FadeIn delay={100}>
-                <div id="sertifikasi" className="scroll-mt-32">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="border border-border p-3 text-text-accent">
-                      <FileText className="w-6 h-6 text-text" />
-                    </div>
-                    <h2 className="font-display text-[length:var(--step-h3)] font-semibold text-text tracking-tight">Struktur kontrak</h2>
-                  </div>
-                  <div className="text-lg text-text-secondary leading-relaxed space-y-6 mb-8">
-                    <p>ARKAVENA menyediakan dua skema kontrak, disesuaikan dengan kebutuhan administrasi masing-masing klien. Skema mana yang berlaku ditentukan sejak tahap penawaran dan tercantum jelas di kontrak &mdash; bukan disepakati di tengah jalan.</p>
-                  </div>
-                  <div className="grid sm:grid-cols-2 gap-6">
-                    <div className="border border-border bg-surface p-6">
-                      <h4 className="text-2xs font-bold tracking-widest uppercase text-text-secondary mb-2">Skema A</h4>
-                      <p className="mb-2 font-display text-lg font-medium text-text">Kontrak langsung</p>
-                      <p className="text-sm text-text-secondary">Untuk pemilik properti perorangan yang tidak memerlukan faktur pajak. Pekerjaan dikontrakkan langsung tanpa komponen PPN, sehingga nilai yang dibayarkan klien lebih efisien.</p>
-                    </div>
-                    <div className="border border-border bg-surface p-6">
-                      <h4 className="text-2xs font-bold tracking-widest uppercase text-text-secondary mb-2">Skema B</h4>
-                      <p className="mb-2 font-display text-lg font-medium text-text">Kontrak badan usaha</p>
-                      <p className="text-sm text-text-secondary">Untuk perusahaan, yayasan, dan institusi yang memerlukan faktur pajak dan dokumen pengadaan formal. Dijalankan melalui entitas badan usaha ARKAVENA.</p>
-                    </div>
-                  </div>
-                  <div className="mt-6 border-l-2 border-[var(--gold-500)] bg-[var(--bg-inverse)] p-6">
-                    <p className="text-sm text-white/70 leading-relaxed">
-                      Kami menyampaikan skema yang berlaku untuk proyek Anda sejak percakapan pertama, sebelum angka penawaran dibahas. Bila kebutuhan administrasi Anda tidak dapat kami penuhi, kami menyampaikannya di awal &mdash; bukan setelah negosiasi berjalan.
-                    </p>
-                  </div>
-                </div>
-              </FadeIn>
-
-              <FadeIn delay={150}>
-                <div id="kualitas" className="scroll-mt-32">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="border border-border p-3 text-text-accent">
-                      <ShieldCheck className="w-6 h-6 text-text" />
-                    </div>
-                    <h2 className="font-display text-[length:var(--step-h3)] font-semibold text-text tracking-tight">Manajemen mutu dan material</h2>
-                  </div>
-                  <div className="text-lg text-text-secondary leading-relaxed space-y-6">
-                    <p>Setiap penerimaan material utama di lapangan wajib melalui pemeriksaan kesesuaian dengan Rencana Anggaran Biaya (RAB) dan spesifikasi teknis.</p>
-                    <p>Kami menerapkan <strong>Quality Hold Points</strong>, di mana pekerjaan tidak bisa dilanjutkan ke tahap berikutnya sebelum tahap kritis (misalnya pembesian sebelum pengecoran) diinspeksi dan disetujui bersama.</p>
-                  </div>
-                </div>
-              </FadeIn>
-
-              <FadeIn delay={200}>
-                <div id="keselamatan" className="scroll-mt-32">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="border border-border p-3 text-text-accent">
-                      <Activity className="w-6 h-6 text-text" />
-                    </div>
-                    <h2 className="font-display text-[length:var(--step-h3)] font-semibold text-text tracking-tight">Health, Safety, and Environment (HSE)</h2>
-                  </div>
-                  <div className="text-lg text-text-secondary leading-relaxed space-y-6">
-                    <p>Keselamatan bukan sekadar prioritas, tetapi nilai fundamental dalam setiap operasional kami.</p>
-                    <p>Kami mewajibkan penggunaan Alat Pelindung Diri (APD) standar bagi seluruh pekerja dan staf di lapangan. Untuk proyek komersial dan industri, kami mematuhi sistem izin kerja (Permit to Work) sesuai dengan prosedur dan regulasi fasilitas klien secara ketat.</p>
-                  </div>
-                </div>
-              </FadeIn>
-
-              <FadeIn delay={250}>
-                <div id="garansi" className="scroll-mt-32">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="border border-border p-3 text-text-accent">
-                      <CheckCircle2 className="w-6 h-6 text-text" />
-                    </div>
-                    <h2 className="font-display text-[length:var(--step-h3)] font-semibold text-text tracking-tight">Kebijakan garansi dan retensi</h2>
-                  </div>
-                  <div className="text-lg text-text-secondary leading-relaxed space-y-6">
-                    <p>Setiap penyelesaian proyek konstruksi disertai dengan Masa Pemeliharaan (Defect Liability Period) yang diatur secara transparan dalam kontrak.</p>
-                    <p>Sesuai standar industri, sebagian nilai pembayaran ditahan sebagai jaminan retensi. Jaminan ini akan dicairkan hanya setelah masa pemeliharaan selesai dan seluruh cacat fisik (defect) yang timbul telah diperbaiki dengan memuaskan.</p>
-                  </div>
-                </div>
-              </FadeIn>
-
-            </div>
+    <div className="bg-bg">
+      <SectionShell
+        ground="dark"
+        rhythm="open"
+        grid
+        innerStyle={{ paddingTop: "calc(var(--rhythm-section-open) + 72px)" }}
+      >
+        <div className="content-hero-grid">
+          <div className="content-hero-copy">
+            <span className="arka-label text-[var(--gold-400)]">TRUST CENTER</span>
+            <h1 className="content-hero-title">
+              Kepercayaan dibangun dengan aturan kerja yang dapat diperiksa.
+            </h1>
+            <p className="content-hero-lede">
+              Pusat informasi mengenai struktur kontrak, standar mutu, keselamatan kerja, serta kebijakan garansi dan retensi ARKAVENA.
+            </p>
           </div>
-        </SectionShell>
-    </>
+          <figure className="content-hero-media">
+            <ImageSlot
+              name="TRUST_CONTROL_IMAGE"
+              src="/images/hero_trust_v5.jpg"
+              alt="Inspeksi standar dan kualitas struktur ARKAVENA"
+              ratio="4:3"
+              ratioMobile="3:2"
+              overlay="soft"
+              chrome="none"
+              intent={undefined}
+            >
+              {null}
+            </ImageSlot>
+            <figcaption className="content-image-caption">
+              Inspeksi menjadi bagian dari rekam pengendalian mutu.
+            </figcaption>
+          </figure>
+        </div>
+        <dl className="content-hero-records" aria-label="Cakupan Trust Center">
+          <div><dt>Komersial</dt><dd>Struktur kontrak</dd></div>
+          <div><dt>Teknis</dt><dd>Mutu dan HSE</dd></div>
+          <div><dt>Pascaproyek</dt><dd>Garansi dan retensi</dd></div>
+        </dl>
+      </SectionShell>
+
+      <SectionShell ground="light" rhythm="open" seam>
+        <div className="content-editorial-grid items-start">
+          <aside className="content-rail" aria-label="Navigasi kebijakan">
+            <div className="content-rail-stack lg:sticky lg:top-32">
+              <p className="arka-label">NAVIGASI KEBIJAKAN</p>
+              <ul className="content-ruled-list">
+                {navigation.map((item) => (
+                  <li key={item.href}>
+                    <a
+                      href={item.href}
+                      className="block border-0 px-5 py-4 text-sm font-medium text-text-secondary no-underline transition-colors hover:bg-surface-alt hover:text-text"
+                    >
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </aside>
+
+          <div className="trust-policy-stack">
+            <section id="kontrak" className="trust-policy-section scroll-mt-32">
+              <div className="trust-policy-heading">
+                <FileText aria-hidden="true" />
+                <div>
+                  <span className="arka-label">KOMERSIAL</span>
+                  <h2>Struktur kontrak</h2>
+                </div>
+              </div>
+              <p className="arka-lede">
+                ARKAVENA menyediakan dua skema kontrak, disesuaikan dengan kebutuhan administrasi masing-masing klien. Skema yang berlaku ditentukan sejak tahap penawaran dan tercantum dalam kontrak.
+              </p>
+              <div className="content-ruled-grid mt-8 sm:grid-cols-2">
+                <article className="p-6">
+                  <span className="arka-label">SKEMA A</span>
+                  <h3 className="mt-4 font-display text-[length:var(--step-h4)] font-medium text-text">Kontrak langsung</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-text-secondary">
+                    Untuk pemilik properti perorangan yang tidak memerlukan faktur pajak. Pekerjaan dikontrakkan langsung tanpa komponen PPN.
+                  </p>
+                </article>
+                <article className="p-6">
+                  <span className="arka-label">SKEMA B</span>
+                  <h3 className="mt-4 font-display text-[length:var(--step-h4)] font-medium text-text">Kontrak badan usaha</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-text-secondary">
+                    Untuk perusahaan, yayasan, dan institusi yang memerlukan faktur pajak dan dokumen pengadaan formal.
+                  </p>
+                </article>
+              </div>
+              <p className="mt-6 border-l-2 border-[var(--gold-500)] bg-[var(--bg-inverse)] p-6 text-sm leading-relaxed text-text-inverse-secondary">
+                Skema yang berlaku disampaikan sejak percakapan awal. Jika kebutuhan administrasi tidak dapat dipenuhi, hal tersebut disampaikan sebelum negosiasi berjalan lebih jauh.
+              </p>
+            </section>
+
+            <section id="kualitas" className="trust-policy-section scroll-mt-32">
+              <div className="trust-policy-heading">
+                <ShieldCheck aria-hidden="true" />
+                <div><span className="arka-label">QUALITY CONTROL</span><h2>Manajemen mutu dan material</h2></div>
+              </div>
+              <div className="space-y-5 text-[length:var(--step-lede)] leading-normal text-text-secondary">
+                <p>Setiap penerimaan material utama di lapangan diperiksa kesesuaiannya dengan Rencana Anggaran Biaya dan spesifikasi teknis.</p>
+                <p>Quality Hold Points menahan pekerjaan pada tahap kritis sampai pemeriksaan yang diperlukan selesai.</p>
+              </div>
+            </section>
+
+            <section id="keselamatan" className="trust-policy-section scroll-mt-32">
+              <div className="trust-policy-heading">
+                <Activity aria-hidden="true" />
+                <div><span className="arka-label">HSE</span><h2>Health, Safety, and Environment</h2></div>
+              </div>
+              <div className="space-y-5 text-[length:var(--step-lede)] leading-normal text-text-secondary">
+                <p>Penggunaan Alat Pelindung Diri diwajibkan bagi pekerja dan staf di lapangan.</p>
+                <p>Untuk proyek komersial dan industri, sistem izin kerja mengikuti prosedur dan regulasi fasilitas klien.</p>
+              </div>
+            </section>
+
+            <section id="garansi" className="trust-policy-section scroll-mt-32">
+              <div className="trust-policy-heading">
+                <CheckCircle2 aria-hidden="true" />
+                <div><span className="arka-label">PASCAPROYEK</span><h2>Kebijakan garansi dan retensi</h2></div>
+              </div>
+              <div className="space-y-5 text-[length:var(--step-lede)] leading-normal text-text-secondary">
+                <p>Masa Pemeliharaan atau Defect Liability Period diatur dalam kontrak setiap proyek konstruksi.</p>
+                <p>Ketentuan retensi dan pencairannya mengikuti kesepakatan kontrak setelah kewajiban perbaikan pada masa pemeliharaan diselesaikan.</p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </SectionShell>
+
+      <SectionShell ground="dark" rhythm="standard" grid seam width="text" innerStyle={{ textAlign: "center" }}>
+        <span className="arka-label text-[var(--gold-400)]">LANGKAH BERIKUTNYA</span>
+        <h2 className="mx-auto mt-6 max-w-[var(--measure-title)] font-display text-[length:var(--step-h2)] font-semibold leading-tight text-text-inverse">
+          Bahas kebutuhan kontrak dan kontrol proyek sejak awal.
+        </h2>
+        <p className="mx-auto mt-6 max-w-[var(--measure-lede)] text-[length:var(--step-lede)] leading-normal text-text-inverse-secondary">
+          Ceritakan jenis proyek dan kebutuhan administrasi Anda agar pembahasan dimulai dari struktur kerja yang tepat.
+        </p>
+        <div className="mt-9 flex justify-center">
+          <ActionLink link={conversionSystem.consultation} />
+        </div>
+      </SectionShell>
+    </div>
   );
 }
-
-
-
-
