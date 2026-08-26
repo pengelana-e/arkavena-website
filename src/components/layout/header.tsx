@@ -38,7 +38,7 @@ export function Header() {
         className={cn(
           'fixed inset-x-0 top-0 z-40 border-b border-border-inverse transition-colors duration-200',
           isHome && !isScrolled
-            ? 'bg-[rgb(14_22_38_/_0.82)] backdrop-blur-md'
+            ? 'bg-[rgb(14_22_38_/_0.92)] backdrop-blur-md'
             : 'bg-[rgb(14_22_38_/_0.96)] backdrop-blur-md'
         )}
       >

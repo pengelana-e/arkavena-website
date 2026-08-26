@@ -41,6 +41,20 @@
   --font-body: var(--font-body);
   --font-mono: var(--font-mono);
 
+  /* Project-specific typography utilities must be registered with Tailwind.
+     Defining the raw CSS variables alone does not generate these classes. */
+  --text-3xs: 11px;
+  --text-3xs--line-height: 1.45;
+  --text-2xs: 12px;
+  --text-2xs--line-height: 1.5;
+  --leading-hero: 1.08;
+  --tracking-hero: -0.028em;
+  --tracking-snug: -0.011em;
+  --tracking-label: 0.15em;
+  --tracking-meta: 0.05em;
+  --shadow-overlay: 0 24px 64px -16px rgb(8 13 24 / 0.35), 0 0 0 1px rgb(22 35 59 / 0.10);
+  --opacity-38: 0.38;
+
   --radius-xs: var(--radius-xs);
   --radius-sm: var(--radius-sm);
   --radius-md: var(--radius-md);
@@ -152,6 +166,14 @@
   margin: var(--rhythm-block) 0 0;
   border-top: 1px solid var(--border-inverse);
   border-bottom: 1px solid var(--border-inverse);
+}
+
+.content-hero-records--1 {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.content-hero-records--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .content-hero-records > div {

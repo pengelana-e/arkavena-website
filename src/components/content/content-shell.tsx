@@ -207,9 +207,8 @@ export function ContentHero({ item }: { item: ContentItem }) {
         </figure>
       </div>
       <dl
-        className="content-hero-records"
+        className={`content-hero-records content-hero-records--${Math.min(records.length, 3)}`}
         aria-label="Ringkasan halaman"
-        style={{ gridTemplateColumns: `repeat(${Math.min(records.length, 3)}, minmax(0, 1fr))` }}
       >
         {records.map((record) => (
           <div key={record.label}>

@@ -105,7 +105,13 @@ const typography: MDXComponents = {
   ),
   code: (props) => (
     <code
-      className="rounded-xs bg-surface-sunken px-1.5 py-0.5 font-mono text-sm text-text"
+      className="break-words rounded-xs bg-surface-sunken px-1.5 py-0.5 font-mono text-sm text-text"
+      {...props}
+    />
+  ),
+  pre: (props) => (
+    <pre
+      className="my-8 max-w-full overflow-x-auto border border-border bg-surface-sunken p-5 font-mono text-sm leading-relaxed text-text [&>code]:bg-transparent [&>code]:p-0"
       {...props}
     />
   ),

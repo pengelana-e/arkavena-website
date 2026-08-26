@@ -55,7 +55,7 @@ export function ProjectViewPreview() {
           </div>
           <div className="min-w-0">
             <h3 className="text-white font-medium text-sm truncate">Simulasi Renovasi Rumah Tinggal</h3>
-            <p className="text-white/40 text-xs">Contoh tampilan ProjectView</p>
+            <p className="text-xs text-text-inverse-secondary">Contoh tampilan ProjectView</p>
           </div>
         </div>
         <Link
@@ -81,20 +81,20 @@ export function ProjectViewPreview() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           {/* 2. CATATAN & FOTO LAPANGAN */}
           <div className="border border-border-inverse bg-white/[0.03] p-5 md:col-span-2">
-            <h4 className="text-white/40 font-medium mb-4 text-xs uppercase tracking-wider">
+            <h4 className="mb-4 text-xs font-medium uppercase tracking-wider text-text-inverse-secondary">
               Catatan Lapangan Terbaru
             </h4>
             <div className="space-y-4">
               {linimasa.map((item, i) => (
                 <div key={i} className="flex gap-3">
                   <div className="mt-0.5 shrink-0">
-                    {item.tipe === 'progres' && <CheckCircle2 size={14} className="text-white/40" />}
-                    {item.tipe === 'mutu' && <ShieldCheck size={14} className="text-white/40" />}
-                    {item.tipe === 'foto' && <Camera size={14} className="text-white/40" />}
+                    {item.tipe === 'progres' && <CheckCircle2 size={14} className="text-text-inverse-secondary" />}
+                    {item.tipe === 'mutu' && <ShieldCheck size={14} className="text-text-inverse-secondary" />}
+                    {item.tipe === 'foto' && <Camera size={14} className="text-text-inverse-secondary" />}
                   </div>
                   <div>
                     <p className="text-xs text-white/70 leading-relaxed">{item.judul}</p>
-                    <p className="text-[11px] text-white/30 mt-0.5">{item.waktu}</p>
+                    <p className="mt-0.5 text-[11px] text-text-inverse-secondary">{item.waktu}</p>
                   </div>
                 </div>
               ))}
@@ -124,7 +124,7 @@ export function ProjectViewPreview() {
 
             {/* 4. TERMIN PEMBAYARAN */}
             <div className="border border-border-inverse bg-white/[0.03] p-5">
-              <h4 className="text-white/40 font-medium mb-3 text-xs uppercase tracking-wider">
+              <h4 className="mb-3 text-xs font-medium uppercase tracking-wider text-text-inverse-secondary">
                 Termin Pembayaran
               </h4>
               <div className="space-y-3">
@@ -133,7 +133,7 @@ export function ProjectViewPreview() {
                     <span className="text-white/60">{t.nama}</span>
                     <span
                       className={
-                        t.lunas ? 'text-emerald-400 font-medium shrink-0' : 'text-white/40 shrink-0'
+                        t.lunas ? 'text-emerald-400 font-medium shrink-0' : 'shrink-0 text-text-inverse-secondary'
                       }
                     >
                       {t.status}
@@ -145,7 +145,7 @@ export function ProjectViewPreview() {
           </div>
         </div>
 
-        <p className="text-[11px] text-white/30 leading-relaxed">
+        <p className="text-[11px] leading-relaxed text-text-inverse-secondary">
           Tidak ada persentase progres, angka operasional, atau rincian harga di tampilan
           klien &mdash; yang Anda butuhkan adalah kejelasan, bukan data mentah.
         </p>

@@ -1,3 +1,6 @@
+/* Foundations belong to Tailwind's base layer. Keeping them unlayered makes
+   element selectors override every utility, including inverse text colors. */
+@layer base {
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:var(--text-base);line-height:var(--leading-relaxed);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 h1,h2,h3,h4,h5{font-family:var(--font-display);margin:0;text-wrap:balance;color:var(--text)}
@@ -11,8 +14,10 @@ a:hover{color:var(--accent-strong);border-bottom-color:currentColor}
 [data-theme="inverse"] a:hover{color:var(--gold-300)}
 :focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
 img{max-width:100%;display:block}
+}
 
 /* ---- Brand utilities ---- */
+@layer components {
 .arka-label{font-family:var(--font-mono);font-size:var(--text-3xs);font-weight:var(--weight-medium);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--text-accent)}
 .arka-meta{font-family:var(--font-mono);font-size:var(--text-2xs);letter-spacing:var(--tracking-meta);color:var(--text-muted)}
 .arka-lede{font-size:var(--step-lede);line-height:var(--leading-normal);color:var(--text-secondary);max-width:var(--measure-lede)}
@@ -25,6 +30,7 @@ img{max-width:100%;display:block}
 @media (max-width:600px){
   .arka-cta-row{display:flex;flex-direction:column;gap:var(--space-4)}
   .arka-cta-row>*{width:100%}
+}
 }
 
 @media (prefers-reduced-motion:reduce){

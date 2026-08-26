@@ -75,7 +75,7 @@ export function Footer() {
               id="footer-email"
               type="email"
               placeholder="Masukkan alamat email"
-              className="min-h-[46px] rounded-sm border border-border-inverse bg-[rgb(255_255_255_/_0.04)] px-4 py-3 text-base text-text-inverse placeholder:text-text-inverse-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus-ring-inverse)]"
+              className="min-h-[46px] rounded-sm border border-border-inverse bg-[rgb(255_255_255_/_0.04)] px-4 py-3 text-base text-text-inverse placeholder:text-text-inverse-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus-ring-inverse)]"
             />
             <button
               type="submit"

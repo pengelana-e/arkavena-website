@@ -26,8 +26,8 @@
 /* Text */
 --text:var(--navy-900);
 --text-secondary:var(--stone-700);
---text-muted:var(--stone-600);
---text-accent:var(--gold-700);
+--text-muted:var(--stone-700);
+--text-accent:var(--gold-800);
 --text-inverse:var(--bone-050);
 --text-inverse-secondary:var(--navy-300);
 --text-inverse-muted:var(--navy-400);
