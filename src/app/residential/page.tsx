@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { DivisionHubTemplate } from "@/components/content/templates/DivisionHubTemplate";
 
-export const metadata: Metadata = { title: "Layanan Residential — ARKAVENA", description: "Kami tidak hanya membangun rumah. Kami mengelola seluruh perjalanannya agar proyek tetap dalam kendali." };
+export const metadata: Metadata = { alternates: { canonical: "https://bangun.arkavena.com/residential" }, title: "Layanan Residential — ARKAVENA", description: "Kami tidak hanya membangun rumah. Kami mengelola seluruh perjalanannya agar proyek tetap dalam kendali." };
 
 export default function ResidentialPage() {
   return <DivisionHubTemplate
