@@ -5,7 +5,7 @@ import { SectionShell } from "@/components/ds/layout/SectionShell";
 import AssessmentForm from "@/components/assessment/AssessmentForm";
 import { AssessmentLoadingFallback } from "@/components/assessment/AssessmentLoadingFallback";
 
-export const metadata: Metadata = { title: "Project Assessment — ARKAVENA", description: "Sebelum memulai proyek, pastikan proyek Anda sudah siap. Evaluasi kesiapan proyek Anda bersama ARKAVENA." };
+export const metadata: Metadata = { alternates: { canonical: "https://bangun.arkavena.com/assessment" }, title: "Project Assessment — ARKAVENA", description: "Sebelum memulai proyek, pastikan proyek Anda sudah siap. Evaluasi kesiapan proyek Anda bersama ARKAVENA." };
 
 const outcomes = ["Gambaran kesiapan proyek", "Area yang perlu dipersiapkan", "Potensi risiko", "Rekomendasi langkah berikutnya", "Kesempatan berdiskusi bersama tim ARKAVENA"];
 const scope = ["Apakah lahan sudah siap?", "Apakah desain sudah tersedia?", "Apakah anggaran sudah ditentukan?", "Apakah target waktu sudah jelas?", "Apa tantangan terbesar proyek Anda?"];
