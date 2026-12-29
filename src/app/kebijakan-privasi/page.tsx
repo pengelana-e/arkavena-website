@@ -4,6 +4,7 @@ import { LegalPageTemplate } from '@/components/content/templates/LegalPageTempl
 export const metadata: Metadata = {
   title: 'Kebijakan Privasi — ARKAVENA',
   description: 'Kebijakan privasi ARKAVENA dalam mengelola dan melindungi data Anda.',
+  alternates: { canonical: 'https://bangun.arkavena.com/kebijakan-privasi' },
 };
 
 export default function KebijakanPrivasiPage() {

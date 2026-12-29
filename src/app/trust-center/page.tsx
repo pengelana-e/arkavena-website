@@ -6,6 +6,7 @@ import { ActionLink } from "@/components/content/blocks/CTA";
 import { conversionSystem } from "@/config/conversion";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://bangun.arkavena.com/trust-center" },
   title: "Trust Center — ARKAVENA",
   description:
     "Struktur kontrak, standar mutu, kepatuhan keselamatan (HSE), serta kebijakan garansi dan retensi yang mengatur operasional ARKAVENA.",

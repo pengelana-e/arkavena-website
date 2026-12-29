@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   title: "Rekam Jejak Proyek — ARKAVENA",
   description:
     "Daftar proyek pembangunan dan perawatan properti yang dikerjakan tim ARKAVENA sejak 2018.",
+  alternates: { canonical: "https://bangun.arkavena.com/portfolio" },
 };
 
 const PROJECT_IMAGES: Record<string, string> = {

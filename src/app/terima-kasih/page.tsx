@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowLeft, Check, CheckCircle2 } from "lucide-react";
 import { SectionShell } from "@/components/ds/layout/SectionShell";
 
-export const metadata: Metadata = { title: "Terima Kasih | ARKAVENA", description: "Terima kasih telah menghubungi ARKAVENA Construction & Facility Care. Tim kami akan segera meninjau data Anda.", robots: { index: false, follow: true } };
+export const metadata: Metadata = { alternates: { canonical: "https://bangun.arkavena.com/terima-kasih" }, title: "Terima Kasih | ARKAVENA", description: "Terima kasih telah menghubungi ARKAVENA Construction & Facility Care. Tim kami akan segera meninjau data Anda.", robots: { index: false, follow: true } };
 
 export default function TerimaKasihPage() {
   return <div className="min-h-screen bg-[var(--bg-inverse-deep)]">

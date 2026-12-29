@@ -4,6 +4,7 @@ import { LegalPageTemplate } from '@/components/content/templates/LegalPageTempl
 export const metadata: Metadata = {
   title: 'Syarat & Ketentuan — ARKAVENA',
   description: 'Syarat dan ketentuan penggunaan situs web dan layanan ARKAVENA.',
+  alternates: { canonical: 'https://bangun.arkavena.com/syarat-ketentuan' },
 };
 
 export default function SyaratKetentuanPage() {
