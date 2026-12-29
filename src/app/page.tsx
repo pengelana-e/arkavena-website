@@ -21,6 +21,7 @@ export const metadata: Metadata = {
   title: 'ARKAVENA — Project Control Partner',
   description: 'Membangun, merenovasi, dan merawat fasilitas properti dengan sistem kerja terukur, transparan, dan terdokumentasi.',
   alternates: { canonical: siteConfig.domain },
+  openGraph: { type: 'website', locale: 'id_ID', siteName: siteConfig.brandName, title: `${siteConfig.brandName} – ${siteConfig.tagline}`, description: siteConfig.description, url: siteConfig.domain },
 };
 
 export default function HomePage() {
