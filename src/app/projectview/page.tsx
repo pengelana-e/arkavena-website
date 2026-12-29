@@ -9,6 +9,7 @@ import { conversionSystem } from "@/config/conversion";
 
 export const metadata: Metadata = {
   title: "ProjectView — ARKAVENA",
+  alternates: { canonical: "https://bangun.arkavena.com/projectview" },
   description:
     "Tetap mengetahui perkembangan proyek tanpa harus selalu berada di lokasi. ProjectView adalah bukti transparansi kami.",
 };
