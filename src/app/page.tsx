@@ -20,6 +20,7 @@ import { FeatureItem } from '@/components/ds/surfaces/FeatureItem';
 export const metadata: Metadata = {
   title: 'ARKAVENA — Project Control Partner',
   description: 'Membangun, merenovasi, dan merawat fasilitas properti dengan sistem kerja terukur, transparan, dan terdokumentasi.',
+  alternates: { canonical: siteConfig.domain },
 };
 
 export default function HomePage() {
