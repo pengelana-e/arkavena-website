@@ -17,7 +17,9 @@ const columns = [
   {
     title: 'Perusahaan',
     links: [
+      ['Profil Perusahaan ARKAVENA', 'https://arkavena.com/'],
       ['Tentang Kami', '/tentang'],
+      ['LinkedIn ARKAVENA', 'https://www.linkedin.com/company/arkavena/'],
       ['Trust Center', '/trust-center'],
       ['Hubungi Kami', '/kontak'],
     ],
